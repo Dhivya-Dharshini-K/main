@@ -1,0 +1,1501 @@
+customer_id,age,gender,location,order_time,day_of_week,food_item,food_category,order_amount,delivery_time_minutes,discount_used,payment_method,feedback_rating,previous_orders_count,last_order_days_ago,avg_order_value,is_weekend,festival_or_holiday,delivery_delay,customer_satisfaction,reordered
+CUST1000,32,Male,Chennai,Afternoon,Saturday,Biryani,Rice,663.69,26,1,UPI,1.1,48,14,573.69,1,0,0,1.9,1
+CUST1001,52,Female,Mysore,Evening,Saturday,Pizza,Fast Food,575.92,15,1,Credit Card,3.8,15,58,512.49,1,0,0,2.1,1
+CUST1002,40,Female,Mumbai,Evening,Monday,Dosa,South Indian,726.1,83,0,Cash,1.3,39,34,664.99,0,0,1,4.3,0
+CUST1003,20,Male,Mumbai,Evening,Tuesday,Thali,Veg,901.89,27,0,Cash,3.5,50,38,789.66,0,0,0,1.7,0
+CUST1004,56,Male,Pune,Morning,Saturday,Uttapam,South Indian,204.04,86,0,Debit Card,4.4,35,32,214.38,1,0,1,1.9,1
+CUST1005,54,Female,Mumbai,Evening,Wednesday,Samosa,Snacks,518.62,73,0,Credit Card,2.0,14,84,449.46,0,0,1,4.0,0
+CUST1006,26,Female,Madurai,Night,Wednesday,Samosa,Snacks,605.18,35,1,Cash,3.4,6,7,702.77,0,0,0,2.5,0
+CUST1007,18,Male,Mysore,Morning,Friday,Fried Rice,Chinese,692.83,58,0,Cash,1.6,44,69,625.61,0,1,1,4.8,0
+CUST1008,24,Female,Pune,Evening,Sunday,Sandwich,Fast Food,453.2,35,1,Wallet,4.7,41,65,526.28,1,0,0,3.0,1
+CUST1009,54,Male,Mumbai,Afternoon,Tuesday,Noodles,Chinese,799.55,83,1,Credit Card,3.6,6,63,671.22,0,0,1,2.1,0
+CUST1010,30,Female,Delhi,Evening,Friday,Pizza,Fast Food,541.17,81,1,Credit Card,1.9,26,86,554.91,0,0,1,1.1,0
+CUST1011,58,Male,Madurai,Afternoon,Monday,Pasta,Italian,839.35,24,1,Debit Card,3.7,15,9,733.79,0,0,0,3.2,0
+CUST1012,48,Female,Madurai,Morning,Thursday,Thali,Veg,163.22,69,1,UPI,3.7,13,13,167.85,0,0,1,1.2,0
+CUST1013,46,Male,Chennai,Morning,Tuesday,Pasta,Italian,265.46,24,1,Wallet,1.4,28,24,294.98,0,0,0,4.9,0
+CUST1014,31,Female,Hyderabad,Night,Thursday,Burger,Fast Food,436.19,48,1,Cash,2.1,4,22,365.28,0,0,0,1.6,0
+CUST1015,38,Male,Coimbatore,Afternoon,Saturday,Thali,Veg,506.51,82,0,Wallet,1.3,4,75,433.75,1,0,1,1.3,1
+CUST1016,54,Male,Hyderabad,Afternoon,Monday,Samosa,Snacks,106.45,89,1,Debit Card,4.7,38,77,127.82,0,1,1,3.7,1
+CUST1017,37,Female,Pune,Evening,Tuesday,Samosa,Snacks,111.68,87,1,UPI,3.2,21,10,106.52,0,0,1,1.5,1
+CUST1018,46,Female,Chennai,Afternoon,Wednesday,Pasta,Italian,501.84,85,0,UPI,4.8,40,84,470.26,0,0,1,2.1,0
+CUST1019,31,Female,Mysore,Night,Wednesday,Idli,South Indian,492.62,77,0,UPI,1.4,14,88,543.97,0,0,1,4.3,1
+CUST1020,34,Male,Mumbai,Evening,Tuesday,Misal Pav,Street Food,472.12,16,0,Credit Card,3.2,48,57,486.18,0,0,0,3.3,1
+CUST1021,20,Female,Bangalore,Afternoon,Wednesday,Butter Chicken,Non-Veg,231.03,86,1,Cash,4.9,14,88,274.67,0,0,1,4.7,1
+CUST1022,39,Female,Bangalore,Afternoon,Thursday,Burger,Fast Food,319.72,28,0,UPI,4.4,43,32,286.76,0,0,0,1.8,0
+CUST1023,32,Male,Mumbai,Night,Sunday,Noodles,Chinese,219.03,23,1,Debit Card,2.4,2,85,235.19,1,0,0,3.7,0
+CUST1024,34,Male,Mumbai,Morning,Monday,Biryani,Rice,131.68,59,1,Debit Card,2.7,38,34,126.78,0,1,1,2.5,0
+CUST1025,51,Male,Pune,Evening,Saturday,Butter Chicken,Non-Veg,158.77,57,1,UPI,3.9,24,56,148.98,1,0,1,3.0,0
+CUST1026,26,Male,Mumbai,Morning,Saturday,Samosa,Snacks,812.03,37,1,Debit Card,2.6,27,86,758.25,1,0,0,2.2,1
+CUST1027,46,Female,Madurai,Evening,Saturday,Poha,Snacks,511.61,36,1,Debit Card,3.1,44,28,457.82,1,0,0,1.4,0
+CUST1028,30,Male,Hyderabad,Night,Wednesday,Paratha,North Indian,268.69,24,1,Wallet,1.8,2,6,271.39,0,0,0,3.0,1
+CUST1029,24,Female,Coimbatore,Morning,Sunday,Misal Pav,Street Food,714.83,74,0,Credit Card,4.7,15,23,662.88,1,0,1,2.8,0
+CUST1030,46,Female,Mysore,Evening,Friday,Wrap,Fast Food,799.01,75,1,Credit Card,4.4,36,58,728.05,0,0,1,4.1,1
+CUST1031,36,Male,Hyderabad,Afternoon,Thursday,Fried Rice,Chinese,329.0,32,0,Cash,3.8,18,43,323.8,0,0,0,1.3,0
+CUST1032,44,Female,Mysore,Evening,Thursday,Vada Pav,Street Food,615.75,88,0,UPI,4.8,50,75,762.24,0,0,1,4.0,0
+CUST1033,56,Male,Delhi,Night,Saturday,Wrap,Fast Food,289.38,64,0,Cash,3.9,32,29,291.05,1,0,1,4.7,0
+CUST1034,60,Male,Mysore,Night,Thursday,Biryani,Rice,458.73,38,0,Cash,2.3,6,83,400.03,0,0,0,2.3,0
+CUST1035,44,Female,Delhi,Morning,Sunday,Fried Rice,Chinese,115.36,59,0,UPI,4.1,6,61,113.57,1,1,1,4.0,0
+CUST1036,26,Female,Hyderabad,Morning,Friday,Biryani,Rice,438.96,47,1,Credit Card,3.4,43,15,494.78,0,0,0,4.1,1
+CUST1037,37,Female,Pune,Morning,Friday,Dosa,South Indian,164.88,46,0,Debit Card,4.4,26,26,153.2,0,0,0,4.2,1
+CUST1038,41,Male,Coimbatore,Night,Friday,Dal Makhani,North Indian,386.24,77,0,Debit Card,3.5,33,83,338.86,0,0,1,3.8,0
+CUST1039,52,Female,Mysore,Night,Wednesday,Upma,South Indian,703.09,56,1,UPI,2.1,30,56,678.01,0,0,1,2.0,0
+CUST1040,49,Female,Madurai,Evening,Thursday,Paratha,North Indian,278.08,58,0,Wallet,3.8,12,63,248.48,0,0,1,3.2,0
+CUST1041,49,Male,Hyderabad,Afternoon,Tuesday,Paneer Tikka,Veg,550.1,17,0,Credit Card,2.6,45,61,552.13,0,0,0,2.2,0
+CUST1042,53,Female,Kochi,Afternoon,Friday,Wrap,Fast Food,385.32,44,0,Credit Card,2.3,23,90,417.62,0,0,0,1.8,0
+CUST1043,51,Female,Pune,Morning,Friday,Dhokla,Snacks,290.27,53,0,Wallet,1.5,7,25,307.37,0,1,1,4.9,0
+CUST1044,24,Male,Bangalore,Night,Sunday,Upma,South Indian,418.37,38,1,Debit Card,4.8,37,37,428.58,1,0,0,1.5,1
+CUST1045,21,Male,Kochi,Afternoon,Friday,Paneer Tikka,Veg,637.56,46,0,Cash,3.4,10,73,764.39,0,0,0,4.1,0
+CUST1046,45,Female,Kochi,Evening,Sunday,Noodles,Chinese,168.32,27,1,Credit Card,3.5,37,80,142.16,1,0,0,3.6,1
+CUST1047,44,Female,Bangalore,Afternoon,Monday,Wrap,Fast Food,348.75,51,1,Cash,1.3,45,77,428.94,0,0,1,4.7,0
+CUST1048,45,Male,Madurai,Evening,Sunday,Paratha,North Indian,643.74,33,0,Credit Card,4.2,35,29,553.34,1,1,0,2.8,1
+CUST1049,50,Female,Pune,Morning,Thursday,Uttapam,South Indian,599.42,56,1,UPI,1.4,29,11,518.63,0,1,1,5.0,0
+CUST1050,29,Female,Pune,Night,Monday,Thali,Veg,373.22,89,1,Cash,4.9,34,84,409.56,0,0,1,2.4,1
+CUST1051,49,Female,Chennai,Night,Wednesday,Burger,Fast Food,682.92,73,0,Debit Card,2.3,43,52,669.5,0,0,1,4.5,0
+CUST1052,44,Male,Coimbatore,Afternoon,Sunday,Paratha,North Indian,389.49,71,1,Credit Card,2.1,13,67,353.25,1,0,1,4.7,1
+CUST1053,56,Male,Kochi,Morning,Monday,Dosa,South Indian,255.76,67,0,UPI,2.8,46,21,317.53,0,1,1,3.6,1
+CUST1054,48,Female,Pune,Evening,Saturday,Sandwich,Fast Food,463.26,80,1,Credit Card,4.5,16,59,485.89,1,0,1,4.1,0
+CUST1055,36,Female,Mumbai,Night,Wednesday,Sandwich,Fast Food,795.92,34,1,Cash,2.4,38,75,799.23,0,1,0,2.8,1
+CUST1056,32,Female,Hyderabad,Morning,Tuesday,Uttapam,South Indian,672.29,63,0,Credit Card,3.0,3,41,621.29,0,0,1,1.5,0
+CUST1057,24,Female,Mumbai,Night,Sunday,Dosa,South Indian,410.95,34,0,Debit Card,2.4,1,19,386.99,1,1,0,3.6,0
+CUST1058,49,Male,Mysore,Morning,Wednesday,Samosa,Snacks,283.84,51,1,UPI,2.7,40,9,264.34,0,0,1,4.0,0
+CUST1059,19,Male,Chennai,Afternoon,Tuesday,Vada Pav,Street Food,290.07,33,0,Cash,3.3,21,8,305.36,0,0,0,1.7,1
+CUST1060,55,Male,Delhi,Afternoon,Saturday,Poha,Snacks,537.69,16,1,Cash,4.6,15,60,546.53,1,0,0,1.3,0
+CUST1061,34,Female,Madurai,Evening,Saturday,Noodles,Chinese,912.57,28,0,Wallet,2.4,20,26,799.56,1,1,0,5.0,1
+CUST1062,21,Female,Delhi,Morning,Monday,Fried Rice,Chinese,493.94,39,1,Credit Card,3.5,19,30,524.95,0,0,0,2.2,0
+CUST1063,36,Female,Madurai,Evening,Saturday,Dal Makhani,North Indian,190.15,84,1,Debit Card,3.1,48,54,222.95,1,0,1,4.3,1
+CUST1064,25,Female,Kochi,Night,Saturday,Noodles,Chinese,558.99,65,1,Wallet,2.5,5,19,627.91,1,1,1,1.1,0
+CUST1065,34,Female,Kochi,Afternoon,Saturday,Dal Makhani,North Indian,157.12,18,1,Wallet,2.3,41,48,175.84,1,0,0,3.6,0
+CUST1066,25,Male,Kochi,Night,Wednesday,Uttapam,South Indian,312.14,27,0,Wallet,1.5,3,5,313.06,0,0,0,2.5,0
+CUST1067,27,Female,Mysore,Night,Friday,Pav Bhaji,Street Food,715.21,50,0,Debit Card,1.9,42,13,683.59,0,0,0,4.8,0
+CUST1068,59,Female,Chennai,Morning,Wednesday,Paratha,North Indian,348.02,73,0,Credit Card,3.6,4,51,293.12,0,0,1,1.2,0
+CUST1069,53,Male,Bangalore,Afternoon,Tuesday,Thali,Veg,597.68,33,1,Wallet,1.0,38,28,669.14,0,0,0,5.0,1
+CUST1070,26,Male,Bangalore,Morning,Saturday,Dosa,South Indian,412.99,48,0,Cash,3.1,23,31,512.2,1,1,0,2.9,0
+CUST1071,32,Male,Mysore,Night,Monday,Thali,Veg,457.22,18,0,Cash,4.4,47,85,465.02,0,0,0,3.7,1
+CUST1072,27,Male,Kochi,Night,Monday,Paneer Tikka,Veg,555.36,56,0,Wallet,3.1,9,36,537.02,0,0,1,3.0,0
+CUST1073,53,Male,Chennai,Evening,Saturday,Upma,South Indian,696.78,73,0,UPI,2.3,28,58,721.66,1,1,1,3.7,0
+CUST1074,23,Male,Bangalore,Evening,Thursday,Paratha,North Indian,589.56,31,1,Wallet,4.8,28,13,621.21,0,0,0,3.7,1
+CUST1075,56,Female,Delhi,Evening,Monday,Dhokla,Snacks,446.57,76,0,UPI,2.4,23,14,504.54,0,1,1,1.5,1
+CUST1076,57,Male,Hyderabad,Evening,Sunday,Pav Bhaji,Street Food,617.31,38,0,Debit Card,4.7,39,85,680.62,1,0,0,1.0,0
+CUST1077,58,Male,Madurai,Morning,Thursday,Paratha,North Indian,242.55,58,0,Debit Card,3.9,6,68,250.59,0,0,1,4.5,1
+CUST1078,46,Female,Madurai,Night,Saturday,Butter Chicken,Non-Veg,372.28,80,0,Cash,1.4,32,78,409.43,1,0,1,3.1,0
+CUST1079,31,Female,Hyderabad,Night,Friday,Samosa,Snacks,581.44,30,0,Cash,1.7,14,18,634.91,0,0,0,3.1,1
+CUST1080,43,Male,Mysore,Night,Sunday,Paratha,North Indian,350.6,55,1,Wallet,2.6,28,3,421.83,1,0,1,2.2,1
+CUST1081,47,Female,Mumbai,Evening,Sunday,Burger,Fast Food,620.18,90,1,UPI,2.6,6,56,691.14,1,1,1,4.0,1
+CUST1082,51,Male,Bangalore,Afternoon,Friday,Paneer Tikka,Veg,409.15,33,0,Credit Card,2.0,50,45,345.77,0,0,0,3.4,0
+CUST1083,47,Female,Chennai,Morning,Sunday,Burger,Fast Food,657.14,56,1,Debit Card,1.6,44,73,550.09,1,0,1,2.9,0
+CUST1084,22,Female,Pune,Night,Monday,Thali,Veg,119.7,51,0,UPI,3.5,30,58,126.33,0,0,1,2.9,0
+CUST1085,30,Female,Coimbatore,Morning,Sunday,Vada Pav,Street Food,533.53,72,0,Debit Card,4.9,39,61,450.96,1,0,1,3.0,1
+CUST1086,51,Male,Hyderabad,Evening,Thursday,Uttapam,South Indian,709.12,58,1,UPI,4.2,24,48,742.56,0,1,1,1.3,1
+CUST1087,60,Male,Delhi,Morning,Wednesday,Noodles,Chinese,435.07,59,0,Cash,1.5,22,11,507.92,0,0,1,2.2,0
+CUST1088,51,Male,Mumbai,Night,Saturday,Idli,South Indian,374.47,61,0,Credit Card,2.4,42,86,396.38,1,0,1,1.8,0
+CUST1089,24,Male,Bangalore,Afternoon,Wednesday,Paneer Tikka,Veg,747.15,63,0,Credit Card,4.3,43,44,713.47,0,1,1,3.9,1
+CUST1090,46,Female,Mumbai,Night,Saturday,Paratha,North Indian,236.28,75,1,Credit Card,2.5,49,58,263.8,1,0,1,2.8,1
+CUST1091,28,Male,Delhi,Morning,Friday,Sandwich,Fast Food,583.72,76,1,Wallet,4.7,39,18,711.1,0,0,1,2.1,0
+CUST1092,45,Male,Pune,Night,Friday,Vada Pav,Street Food,843.09,68,0,Wallet,2.5,15,58,719.24,0,0,1,5.0,0
+CUST1093,59,Female,Coimbatore,Night,Monday,Chole Bhature,North Indian,147.98,75,1,Credit Card,4.0,10,18,126.81,0,1,1,2.8,1
+CUST1094,27,Female,Chennai,Morning,Wednesday,Biryani,Rice,226.06,45,1,Wallet,2.8,8,37,266.35,0,0,0,4.3,0
+CUST1095,33,Male,Mysore,Evening,Saturday,Biryani,Rice,95.15,88,1,UPI,3.1,19,55,101.1,1,0,1,1.3,0
+CUST1096,48,Male,Mysore,Morning,Friday,Sandwich,Fast Food,709.21,17,0,UPI,2.4,41,50,786.73,0,0,0,4.1,0
+CUST1097,39,Male,Mumbai,Night,Monday,Idli,South Indian,458.47,38,1,UPI,3.9,50,88,425.24,0,0,0,1.1,1
+CUST1098,50,Female,Hyderabad,Evening,Wednesday,Butter Chicken,Non-Veg,305.42,39,0,UPI,4.5,35,61,277.32,0,1,0,2.1,0
+CUST1099,42,Female,Delhi,Morning,Saturday,Samosa,Snacks,553.44,81,0,UPI,3.9,12,64,584.45,1,0,1,2.7,0
+CUST1100,23,Female,Bangalore,Morning,Wednesday,Wrap,Fast Food,327.46,69,0,Cash,2.4,43,38,314.55,0,0,1,3.9,0
+CUST1101,21,Male,Madurai,Night,Wednesday,Pav Bhaji,Street Food,386.36,35,1,Credit Card,4.4,43,82,384.35,0,0,0,1.1,1
+CUST1102,20,Male,Mumbai,Evening,Thursday,Dal Makhani,North Indian,725.06,24,1,Wallet,2.5,44,58,764.18,0,1,0,3.6,1
+CUST1103,51,Female,Chennai,Night,Saturday,Biryani,Rice,256.08,72,0,Wallet,2.1,36,16,283.24,1,0,1,1.8,1
+CUST1104,46,Male,Chennai,Afternoon,Tuesday,Vada Pav,Street Food,615.05,85,1,Debit Card,4.4,44,41,567.49,0,1,1,4.2,1
+CUST1105,49,Male,Chennai,Night,Sunday,Pizza,Fast Food,494.06,85,0,UPI,1.3,24,71,500.59,1,0,1,5.0,0
+CUST1106,54,Male,Mysore,Afternoon,Sunday,Pav Bhaji,Street Food,538.64,81,0,Wallet,3.6,9,41,549.64,1,0,1,4.1,1
+CUST1107,27,Female,Mysore,Morning,Sunday,Butter Chicken,Non-Veg,353.15,59,1,Wallet,4.6,11,21,325.86,1,0,1,2.0,0
+CUST1108,57,Male,Mysore,Evening,Tuesday,Fried Rice,Chinese,256.57,34,0,Wallet,3.9,33,83,218.05,0,0,0,4.4,0
+CUST1109,54,Female,Coimbatore,Evening,Monday,Paneer Tikka,Veg,615.62,18,1,Wallet,2.2,42,27,636.87,0,1,0,2.9,0
+CUST1110,21,Male,Delhi,Evening,Thursday,Noodles,Chinese,387.01,33,0,Debit Card,3.9,29,54,438.98,0,0,0,4.9,1
+CUST1111,33,Female,Mumbai,Night,Friday,Sandwich,Fast Food,355.15,21,0,Cash,4.5,8,35,414.72,0,0,0,2.0,0
+CUST1112,30,Male,Bangalore,Afternoon,Friday,Chole Bhature,North Indian,491.48,78,0,Cash,3.0,32,66,426.77,0,0,1,1.9,0
+CUST1113,59,Female,Coimbatore,Evening,Thursday,Noodles,Chinese,89.12,32,1,Debit Card,4.1,19,69,105.72,0,0,0,1.2,1
+CUST1114,22,Female,Mysore,Evening,Wednesday,Pizza,Fast Food,579.12,30,0,UPI,2.6,33,58,635.08,0,0,0,3.2,0
+CUST1115,50,Male,Bangalore,Afternoon,Friday,Pizza,Fast Food,182.85,75,1,Credit Card,3.4,3,5,195.93,0,0,1,2.3,0
+CUST1116,37,Female,Bangalore,Morning,Friday,Samosa,Snacks,512.1,53,1,UPI,2.5,33,66,472.64,0,0,1,4.9,0
+CUST1117,59,Male,Coimbatore,Morning,Thursday,Poha,Snacks,441.46,63,0,Credit Card,1.1,47,7,508.47,0,0,1,1.8,0
+CUST1118,44,Female,Delhi,Evening,Thursday,Idli,South Indian,598.48,86,0,Cash,3.1,48,8,594.04,0,0,1,4.8,1
+CUST1119,59,Female,Mysore,Afternoon,Friday,Chole Bhature,North Indian,210.8,86,0,Debit Card,4.1,40,62,234.58,0,0,1,3.8,0
+CUST1120,35,Female,Kochi,Evening,Friday,Dal Makhani,North Indian,546.04,65,1,Credit Card,2.2,8,74,573.64,0,1,1,4.8,1
+CUST1121,31,Male,Kochi,Morning,Wednesday,Upma,South Indian,812.22,32,0,Wallet,2.0,35,35,753.12,0,0,0,3.7,0
+CUST1122,48,Male,Hyderabad,Afternoon,Monday,Butter Chicken,Non-Veg,105.72,35,1,Cash,2.9,44,18,103.63,0,0,0,4.0,1
+CUST1123,23,Male,Pune,Night,Monday,Upma,South Indian,643.18,37,1,UPI,5.0,35,5,739.26,0,1,0,4.2,1
+CUST1124,56,Male,Pune,Night,Monday,Butter Chicken,Non-Veg,441.67,82,1,Credit Card,4.4,22,37,418.04,0,0,1,2.1,0
+CUST1125,34,Male,Mumbai,Evening,Saturday,Burger,Fast Food,671.26,39,0,Cash,4.3,1,44,653.54,1,0,0,1.3,0
+CUST1126,33,Male,Bangalore,Evening,Thursday,Idli,South Indian,291.74,57,0,Wallet,1.0,17,50,264.86,0,0,1,3.8,1
+CUST1127,50,Female,Chennai,Night,Wednesday,Vada Pav,Street Food,643.53,62,1,Credit Card,4.8,45,16,547.1,0,0,1,1.6,0
+CUST1128,48,Male,Madurai,Morning,Thursday,Dal Makhani,North Indian,598.32,25,1,Wallet,3.8,49,32,576.24,0,0,0,4.7,1
+CUST1129,27,Male,Mysore,Morning,Tuesday,Sandwich,Fast Food,438.81,89,1,Wallet,2.8,21,67,409.29,0,0,1,2.8,0
+CUST1130,37,Male,Kochi,Morning,Monday,Thali,Veg,737.55,89,0,Cash,2.4,26,33,671.52,0,0,1,3.2,1
+CUST1131,29,Male,Chennai,Night,Monday,Shawarma,Non-Veg,830.63,68,0,Cash,2.8,50,83,784.83,0,0,1,2.5,0
+CUST1132,25,Male,Mysore,Night,Saturday,Idli,South Indian,513.04,43,1,UPI,4.9,35,51,470.19,1,1,0,3.7,1
+CUST1133,47,Female,Mysore,Morning,Sunday,Samosa,Snacks,266.75,29,0,Cash,3.5,10,36,231.94,1,0,0,2.0,1
+CUST1134,21,Male,Madurai,Evening,Thursday,Butter Chicken,Non-Veg,341.04,42,1,UPI,1.6,48,6,381.59,0,0,0,1.9,0
+CUST1135,38,Male,Madurai,Afternoon,Friday,Chole Bhature,North Indian,796.71,67,0,UPI,3.2,20,19,789.99,0,0,1,3.5,0
+CUST1136,60,Female,Kochi,Afternoon,Wednesday,Butter Chicken,Non-Veg,565.86,53,0,Wallet,2.9,34,41,587.42,0,1,1,2.2,0
+CUST1137,44,Male,Kochi,Afternoon,Friday,Butter Chicken,Non-Veg,259.59,25,1,Debit Card,1.4,25,32,278.5,0,0,0,1.2,1
+CUST1138,30,Male,Madurai,Morning,Monday,Poha,Snacks,661.28,16,0,Credit Card,4.8,31,27,708.63,0,1,0,4.0,0
+CUST1139,43,Male,Hyderabad,Night,Friday,Uttapam,South Indian,612.17,83,1,Debit Card,2.0,36,42,642.86,0,0,1,2.9,0
+CUST1140,31,Female,Kochi,Night,Sunday,Misal Pav,Street Food,151.22,33,0,Wallet,4.7,21,53,132.0,1,0,0,2.2,1
+CUST1141,49,Female,Hyderabad,Night,Friday,Samosa,Snacks,820.57,77,1,Debit Card,1.7,17,63,776.56,0,1,1,1.7,0
+CUST1142,22,Male,Coimbatore,Night,Monday,Sandwich,Fast Food,441.92,44,0,Credit Card,1.0,49,1,388.67,0,1,0,2.5,0
+CUST1143,18,Female,Madurai,Afternoon,Saturday,Shawarma,Non-Veg,428.19,51,0,Cash,4.2,1,3,470.59,1,0,1,1.4,1
+CUST1144,34,Female,Bangalore,Morning,Tuesday,Pasta,Italian,183.84,73,1,Credit Card,2.2,18,51,155.31,0,0,1,3.6,0
+CUST1145,53,Female,Coimbatore,Morning,Thursday,Paneer Tikka,Veg,92.61,78,1,Debit Card,3.3,4,82,106.62,0,0,1,4.6,0
+CUST1146,54,Female,Hyderabad,Afternoon,Sunday,Pizza,Fast Food,802.01,50,1,Wallet,3.6,18,6,746.91,1,0,0,4.7,1
+CUST1147,43,Male,Hyderabad,Afternoon,Tuesday,Thali,Veg,507.97,64,1,Wallet,2.3,20,21,494.77,0,0,1,4.2,0
+CUST1148,21,Male,Chennai,Evening,Saturday,Sandwich,Fast Food,643.26,65,1,Debit Card,1.1,28,30,687.07,1,1,1,4.1,1
+CUST1149,45,Male,Hyderabad,Afternoon,Friday,Dal Makhani,North Indian,469.26,52,1,UPI,1.3,44,75,562.47,0,1,1,2.5,0
+CUST1150,24,Male,Bangalore,Night,Thursday,Dhokla,Snacks,454.32,28,0,Credit Card,2.7,1,40,411.32,0,0,0,1.4,1
+CUST1151,38,Female,Mysore,Afternoon,Friday,Paneer Tikka,Veg,433.18,86,1,Credit Card,3.3,1,38,389.67,0,0,1,3.7,0
+CUST1152,22,Male,Pune,Night,Wednesday,Noodles,Chinese,392.28,24,0,Credit Card,3.9,28,36,394.77,0,0,0,3.4,1
+CUST1153,43,Female,Chennai,Evening,Wednesday,Idli,South Indian,617.65,57,1,Wallet,1.5,40,49,662.85,0,0,1,3.4,0
+CUST1154,38,Female,Kochi,Night,Tuesday,Chole Bhature,North Indian,644.63,46,0,Debit Card,4.3,48,89,543.03,0,1,0,2.5,0
+CUST1155,53,Male,Hyderabad,Night,Friday,Thali,Veg,671.8,52,1,UPI,4.3,47,60,760.08,0,0,1,3.7,1
+CUST1156,45,Female,Pune,Evening,Wednesday,Pasta,Italian,786.9,66,1,Cash,3.2,5,58,793.49,0,0,1,3.8,0
+CUST1157,33,Female,Madurai,Night,Monday,Upma,South Indian,542.24,66,1,Debit Card,4.9,11,83,528.87,0,0,1,1.4,1
+CUST1158,55,Male,Hyderabad,Morning,Saturday,Sandwich,Fast Food,414.51,90,1,Credit Card,2.4,29,48,373.79,1,0,1,2.9,1
+CUST1159,27,Female,Chennai,Night,Sunday,Dosa,South Indian,369.63,76,0,UPI,2.8,20,44,418.73,1,1,1,2.3,0
+CUST1160,24,Male,Chennai,Night,Sunday,Biryani,Rice,470.78,57,1,Cash,1.9,48,32,461.2,1,0,1,3.5,1
+CUST1161,30,Female,Delhi,Afternoon,Monday,Samosa,Snacks,402.67,41,0,UPI,3.3,38,55,372.19,0,0,0,2.5,1
+CUST1162,51,Female,Chennai,Evening,Saturday,Fried Rice,Chinese,546.29,59,0,Cash,3.5,39,50,527.92,1,1,1,4.7,0
+CUST1163,25,Male,Bangalore,Afternoon,Monday,Chole Bhature,North Indian,190.07,32,1,Cash,1.7,24,89,198.95,0,0,0,3.2,0
+CUST1164,57,Male,Bangalore,Night,Wednesday,Burger,Fast Food,385.67,64,1,Wallet,3.6,23,2,439.23,0,1,1,3.7,1
+CUST1165,19,Male,Kochi,Night,Tuesday,Shawarma,Non-Veg,296.8,36,1,Wallet,4.0,19,5,292.4,0,0,0,3.2,1
+CUST1166,41,Male,Chennai,Morning,Sunday,Fried Rice,Chinese,576.97,28,1,Credit Card,2.2,49,57,482.45,1,0,0,2.8,1
+CUST1167,33,Male,Chennai,Afternoon,Sunday,Vada Pav,Street Food,666.5,69,0,Credit Card,4.1,48,76,582.39,1,1,1,4.2,1
+CUST1168,38,Female,Mysore,Evening,Friday,Fried Rice,Chinese,328.26,27,0,Cash,4.7,19,74,287.14,0,0,0,4.5,1
+CUST1169,33,Female,Bangalore,Morning,Tuesday,Pasta,Italian,457.55,68,0,UPI,3.5,32,19,504.2,0,0,1,2.6,0
+CUST1170,18,Male,Mumbai,Night,Thursday,Vada Pav,Street Food,587.35,23,1,Cash,1.9,47,59,544.39,0,0,0,4.3,1
+CUST1171,26,Female,Mumbai,Morning,Wednesday,Noodles,Chinese,518.51,73,0,Credit Card,2.8,22,88,633.58,0,0,1,5.0,0
+CUST1172,35,Male,Bangalore,Afternoon,Wednesday,Upma,South Indian,261.16,36,0,Debit Card,3.9,42,47,275.27,0,0,0,2.7,1
+CUST1173,26,Male,Chennai,Night,Tuesday,Biryani,Rice,330.57,58,1,Cash,3.8,34,88,411.55,0,0,1,1.3,0
+CUST1174,37,Male,Chennai,Afternoon,Wednesday,Dosa,South Indian,588.01,23,1,UPI,3.4,25,18,549.1,0,0,0,2.8,0
+CUST1175,31,Male,Bangalore,Afternoon,Friday,Pav Bhaji,Street Food,649.16,64,0,Cash,2.3,7,18,626.71,0,0,1,2.0,0
+CUST1176,56,Female,Hyderabad,Night,Friday,Wrap,Fast Food,135.27,53,0,Wallet,3.0,50,89,118.78,0,0,1,2.2,1
+CUST1177,49,Male,Hyderabad,Afternoon,Thursday,Shawarma,Non-Veg,928.08,31,0,Wallet,2.7,34,2,790.82,0,0,0,4.1,0
+CUST1178,34,Male,Chennai,Night,Friday,Biryani,Rice,732.9,51,1,Wallet,4.1,3,8,764.08,0,0,1,3.8,1
+CUST1179,23,Female,Mysore,Morning,Friday,Wrap,Fast Food,885.93,34,1,Cash,3.3,6,66,744.65,0,0,0,2.2,0
+CUST1180,45,Male,Hyderabad,Afternoon,Tuesday,Butter Chicken,Non-Veg,486.04,37,0,Credit Card,3.8,30,79,526.18,0,0,0,3.0,0
+CUST1181,26,Female,Mysore,Morning,Wednesday,Dhokla,Snacks,519.52,69,0,UPI,2.1,47,16,640.0,0,0,1,3.0,0
+CUST1182,41,Male,Coimbatore,Morning,Sunday,Shawarma,Non-Veg,776.55,29,0,Wallet,1.0,17,14,725.99,1,0,0,2.0,1
+CUST1183,20,Female,Delhi,Morning,Tuesday,Idli,South Indian,319.32,55,0,UPI,3.3,15,42,273.78,0,1,1,3.0,0
+CUST1184,20,Female,Bangalore,Evening,Sunday,Pasta,Italian,783.49,54,0,Wallet,2.8,5,60,706.22,1,0,1,1.8,0
+CUST1185,41,Female,Pune,Evening,Friday,Dhokla,Snacks,624.13,46,0,Cash,1.1,50,26,612.72,0,0,0,3.5,0
+CUST1186,42,Female,Coimbatore,Morning,Monday,Chole Bhature,North Indian,421.55,77,1,Credit Card,3.8,7,27,470.87,0,0,1,1.2,0
+CUST1187,47,Male,Mysore,Afternoon,Saturday,Pav Bhaji,Street Food,478.71,65,0,Wallet,1.2,38,13,453.8,1,1,1,1.9,1
+CUST1188,38,Female,Mumbai,Morning,Saturday,Samosa,Snacks,310.29,32,1,Wallet,1.4,29,35,263.53,1,1,0,1.7,1
+CUST1189,31,Female,Delhi,Morning,Friday,Dosa,South Indian,242.1,35,1,Debit Card,4.3,20,60,285.51,0,0,0,1.9,0
+CUST1190,40,Female,Bangalore,Afternoon,Saturday,Paneer Tikka,Veg,518.96,37,0,Cash,4.4,33,7,574.03,1,0,0,1.4,1
+CUST1191,32,Male,Bangalore,Morning,Monday,Dosa,South Indian,379.36,25,1,Debit Card,4.7,13,52,360.57,0,0,0,1.1,1
+CUST1192,39,Male,Kochi,Night,Monday,Idli,South Indian,158.43,70,1,Cash,3.0,3,60,135.45,0,1,1,3.7,0
+CUST1193,27,Male,Hyderabad,Morning,Wednesday,Burger,Fast Food,563.21,78,1,Wallet,2.9,40,80,531.88,0,0,1,2.1,1
+CUST1194,58,Male,Hyderabad,Evening,Sunday,Upma,South Indian,484.84,59,1,Wallet,2.3,25,46,435.78,1,0,1,1.7,1
+CUST1195,21,Female,Hyderabad,Morning,Sunday,Biryani,Rice,764.05,35,0,Credit Card,2.1,34,46,636.79,1,0,0,4.1,0
+CUST1196,29,Male,Madurai,Evening,Wednesday,Samosa,Snacks,353.33,60,1,UPI,3.8,16,76,322.6,0,1,1,4.8,0
+CUST1197,49,Female,Madurai,Afternoon,Sunday,Pizza,Fast Food,104.1,43,0,Cash,1.0,12,63,126.57,1,1,0,4.2,1
+CUST1198,55,Male,Bangalore,Evening,Monday,Chole Bhature,North Indian,792.45,24,0,Cash,3.3,50,15,692.54,0,0,0,2.2,1
+CUST1199,49,Female,Bangalore,Night,Thursday,Dhokla,Snacks,685.92,60,0,Wallet,4.3,12,72,585.49,0,0,1,2.2,0
+CUST1200,54,Female,Bangalore,Afternoon,Saturday,Burger,Fast Food,127.69,43,1,UPI,4.7,50,73,122.67,1,0,0,2.3,1
+CUST1201,23,Female,Mumbai,Morning,Tuesday,Chole Bhature,North Indian,257.03,23,0,UPI,3.9,29,2,285.65,0,0,0,2.5,0
+CUST1202,40,Female,Bangalore,Morning,Thursday,Pav Bhaji,Street Food,672.47,43,0,UPI,4.2,7,62,652.11,0,1,0,2.2,1
+CUST1203,42,Male,Chennai,Morning,Wednesday,Paneer Tikka,Veg,559.84,26,0,Wallet,4.6,47,10,482.93,0,0,0,2.7,1
+CUST1204,39,Male,Madurai,Morning,Tuesday,Pav Bhaji,Street Food,640.27,84,0,Debit Card,2.2,13,53,588.04,0,0,1,1.2,0
+CUST1205,45,Male,Kochi,Morning,Monday,Idli,South Indian,533.33,27,0,Credit Card,3.6,19,85,537.56,0,0,0,2.9,1
+CUST1206,34,Male,Delhi,Night,Thursday,Shawarma,Non-Veg,352.12,63,0,Cash,1.2,42,70,371.27,0,1,1,2.9,1
+CUST1207,60,Male,Pune,Night,Monday,Thali,Veg,346.3,90,0,UPI,4.4,6,86,340.65,0,0,1,4.9,0
+CUST1208,23,Female,Kochi,Night,Tuesday,Thali,Veg,523.79,88,1,Wallet,1.6,46,5,451.47,0,0,1,1.7,0
+CUST1209,23,Female,Hyderabad,Night,Tuesday,Pizza,Fast Food,211.25,55,1,UPI,1.3,13,81,203.51,0,0,1,3.2,0
+CUST1210,57,Female,Mysore,Morning,Sunday,Vada Pav,Street Food,210.2,89,1,UPI,4.7,8,54,204.75,1,0,1,4.1,0
+CUST1211,49,Female,Mumbai,Morning,Wednesday,Pav Bhaji,Street Food,251.08,66,0,Debit Card,3.8,3,23,292.79,0,0,1,4.0,0
+CUST1212,37,Female,Mumbai,Evening,Wednesday,Biryani,Rice,752.57,44,0,Cash,4.1,18,63,700.76,0,1,0,2.1,1
+CUST1213,44,Female,Chennai,Night,Thursday,Pizza,Fast Food,797.82,80,1,UPI,2.2,49,67,707.03,0,0,1,1.5,0
+CUST1214,30,Male,Madurai,Morning,Tuesday,Biryani,Rice,489.66,40,0,Cash,3.0,16,5,419.51,0,0,0,3.7,1
+CUST1215,48,Female,Kochi,Afternoon,Thursday,Poha,Snacks,620.1,26,0,Cash,1.2,23,21,686.36,0,0,0,4.4,0
+CUST1216,19,Male,Hyderabad,Evening,Saturday,Fried Rice,Chinese,575.54,16,0,Wallet,4.2,31,17,553.16,1,0,0,3.9,0
+CUST1217,47,Female,Pune,Evening,Thursday,Pav Bhaji,Street Food,314.07,65,1,UPI,3.0,14,60,311.5,0,1,1,3.2,0
+CUST1218,22,Female,Pune,Morning,Saturday,Noodles,Chinese,298.36,53,0,Wallet,4.1,18,82,327.6,1,0,1,4.2,0
+CUST1219,26,Male,Madurai,Afternoon,Saturday,Samosa,Snacks,721.42,68,1,UPI,3.3,42,64,798.23,1,0,1,2.4,0
+CUST1220,60,Female,Mysore,Evening,Sunday,Upma,South Indian,786.05,86,0,UPI,2.9,33,39,691.79,1,0,1,3.9,0
+CUST1221,32,Female,Bangalore,Morning,Wednesday,Paratha,North Indian,455.35,62,0,Debit Card,2.9,15,40,394.33,0,0,1,2.9,0
+CUST1222,30,Male,Madurai,Night,Friday,Thali,Veg,454.52,34,0,Credit Card,2.4,44,49,470.89,0,0,0,1.6,0
+CUST1223,58,Male,Bangalore,Afternoon,Monday,Misal Pav,Street Food,137.91,41,1,Credit Card,3.3,21,82,140.61,0,0,0,3.0,0
+CUST1224,45,Female,Chennai,Afternoon,Friday,Idli,South Indian,300.21,40,1,UPI,4.6,28,62,368.32,0,0,0,1.1,1
+CUST1225,37,Male,Hyderabad,Night,Saturday,Pasta,Italian,417.26,23,1,Debit Card,4.8,7,50,452.34,1,1,0,3.9,0
+CUST1226,39,Female,Mumbai,Afternoon,Saturday,Pav Bhaji,Street Food,250.48,66,0,Credit Card,3.9,23,25,215.42,1,1,1,1.8,1
+CUST1227,59,Male,Mysore,Morning,Monday,Burger,Fast Food,282.93,21,1,UPI,3.6,25,82,279.05,0,0,0,1.2,1
+CUST1228,48,Male,Kochi,Afternoon,Monday,Samosa,Snacks,466.17,68,1,Wallet,2.1,14,89,580.02,0,0,1,2.7,0
+CUST1229,25,Male,Mysore,Evening,Friday,Dhokla,Snacks,584.82,81,1,Debit Card,3.8,32,26,526.3,0,0,1,1.6,0
+CUST1230,18,Male,Hyderabad,Morning,Thursday,Uttapam,South Indian,833.35,78,0,UPI,4.1,43,12,734.82,0,0,1,3.9,1
+CUST1231,36,Female,Pune,Evening,Tuesday,Upma,South Indian,147.77,20,1,Debit Card,4.2,30,7,169.87,0,0,0,2.7,1
+CUST1232,59,Male,Coimbatore,Evening,Sunday,Biryani,Rice,858.36,49,1,UPI,2.5,22,46,726.17,1,0,0,1.7,1
+CUST1233,48,Female,Kochi,Night,Sunday,Fried Rice,Chinese,193.2,22,1,Credit Card,1.4,42,22,179.14,1,0,0,4.2,0
+CUST1234,57,Male,Bangalore,Evening,Thursday,Poha,Snacks,436.08,67,1,UPI,2.0,44,17,438.16,0,0,1,1.0,0
+CUST1235,54,Male,Mysore,Night,Saturday,Misal Pav,Street Food,498.26,27,1,Credit Card,2.9,43,44,463.37,1,0,0,1.6,0
+CUST1236,28,Female,Madurai,Afternoon,Monday,Butter Chicken,Non-Veg,151.9,45,0,Debit Card,1.2,32,22,152.41,0,0,0,3.2,0
+CUST1237,54,Female,Hyderabad,Night,Thursday,Paneer Tikka,Veg,349.97,78,1,UPI,1.4,6,64,412.95,0,0,1,1.1,0
+CUST1238,50,Male,Chennai,Night,Friday,Poha,Snacks,392.65,21,1,Cash,2.3,42,86,419.35,0,0,0,3.9,1
+CUST1239,32,Male,Kochi,Morning,Monday,Dosa,South Indian,807.42,52,1,Debit Card,3.8,22,46,680.92,0,0,1,4.6,0
+CUST1240,30,Male,Delhi,Morning,Wednesday,Dosa,South Indian,467.2,58,0,Cash,1.2,26,28,419.93,0,0,1,4.1,0
+CUST1241,18,Male,Madurai,Afternoon,Tuesday,Sandwich,Fast Food,682.48,80,1,Credit Card,3.8,36,56,687.17,0,1,1,3.9,1
+CUST1242,38,Female,Delhi,Night,Friday,Paratha,North Indian,818.92,50,0,Debit Card,4.9,27,78,741.14,0,0,0,4.2,1
+CUST1243,53,Female,Madurai,Afternoon,Saturday,Uttapam,South Indian,477.87,52,1,Credit Card,4.9,46,71,542.81,1,0,1,3.0,0
+CUST1244,53,Female,Mumbai,Morning,Monday,Uttapam,South Indian,823.74,83,0,Cash,4.2,38,74,759.87,0,0,1,1.1,1
+CUST1245,28,Female,Coimbatore,Night,Wednesday,Pizza,Fast Food,167.02,52,0,Wallet,1.1,44,33,202.5,0,0,1,1.4,0
+CUST1246,42,Male,Mysore,Morning,Saturday,Pasta,Italian,321.18,63,0,Debit Card,4.9,33,90,301.35,1,0,1,1.1,1
+CUST1247,32,Female,Madurai,Morning,Sunday,Misal Pav,Street Food,502.59,39,0,Credit Card,4.9,49,76,482.63,1,1,0,1.7,1
+CUST1248,35,Female,Mysore,Evening,Thursday,Dosa,South Indian,458.93,57,1,Credit Card,1.2,9,21,508.79,0,0,1,3.4,0
+CUST1249,54,Female,Madurai,Night,Wednesday,Paratha,North Indian,553.29,81,0,Wallet,1.6,5,41,467.78,0,0,1,1.4,0
+CUST1250,36,Male,Hyderabad,Afternoon,Wednesday,Paratha,North Indian,564.98,16,0,Debit Card,2.8,49,80,471.35,0,0,0,4.8,0
+CUST1251,42,Female,Mumbai,Morning,Sunday,Samosa,Snacks,118.08,62,1,Wallet,2.8,35,37,117.29,1,1,1,2.2,0
+CUST1252,28,Male,Mumbai,Afternoon,Monday,Sandwich,Fast Food,260.37,42,1,Cash,4.3,41,9,247.55,0,1,0,3.2,1
+CUST1253,27,Male,Delhi,Afternoon,Sunday,Upma,South Indian,104.92,37,1,Wallet,1.3,30,43,126.52,1,1,0,4.6,1
+CUST1254,19,Female,Kochi,Morning,Thursday,Upma,South Indian,501.22,23,1,Wallet,1.2,44,16,474.38,0,0,0,2.4,0
+CUST1255,36,Female,Pune,Evening,Wednesday,Paratha,North Indian,548.72,35,1,Credit Card,4.0,25,51,675.49,0,0,0,4.8,1
+CUST1256,27,Male,Mumbai,Evening,Friday,Biryani,Rice,479.68,85,1,Debit Card,1.8,3,1,500.9,0,1,1,1.8,0
+CUST1257,57,Female,Mysore,Morning,Tuesday,Idli,South Indian,254.15,21,1,Wallet,2.8,13,15,226.95,0,0,0,2.2,1
+CUST1258,39,Female,Chennai,Evening,Saturday,Pizza,Fast Food,469.43,23,1,Debit Card,2.9,9,86,558.83,1,0,0,3.5,1
+CUST1259,38,Female,Madurai,Evening,Friday,Idli,South Indian,355.73,70,0,Debit Card,1.5,11,1,319.25,0,0,1,4.5,1
+CUST1260,24,Male,Mumbai,Morning,Wednesday,Misal Pav,Street Food,143.57,32,1,Credit Card,2.1,42,78,157.38,0,0,0,3.9,0
+CUST1261,55,Female,Mysore,Afternoon,Monday,Upma,South Indian,202.79,48,1,Wallet,2.9,50,76,248.93,0,1,0,2.5,1
+CUST1262,47,Male,Madurai,Afternoon,Sunday,Dhokla,Snacks,480.9,36,1,Credit Card,2.8,26,47,451.52,1,0,0,3.3,0
+CUST1263,40,Male,Bangalore,Evening,Saturday,Dhokla,Snacks,237.5,44,0,Credit Card,3.1,15,63,262.22,1,0,0,2.6,0
+CUST1264,51,Female,Coimbatore,Morning,Saturday,Butter Chicken,Non-Veg,519.21,63,1,Debit Card,3.4,48,34,505.04,1,0,1,3.1,0
+CUST1265,40,Female,Hyderabad,Evening,Thursday,Sandwich,Fast Food,120.61,71,0,UPI,3.1,31,78,104.62,0,0,1,1.8,0
+CUST1266,60,Male,Mumbai,Night,Saturday,Poha,Snacks,599.71,76,1,Wallet,1.6,27,43,604.18,1,1,1,1.1,1
+CUST1267,50,Male,Madurai,Morning,Tuesday,Thali,Veg,125.69,38,1,Cash,3.4,37,19,139.14,0,0,0,4.5,0
+CUST1268,48,Female,Pune,Evening,Tuesday,Paneer Tikka,Veg,708.73,89,1,Credit Card,3.5,11,29,681.25,0,0,1,1.7,0
+CUST1269,42,Female,Kochi,Afternoon,Friday,Poha,Snacks,112.6,79,1,Credit Card,3.4,9,14,111.59,0,0,1,2.9,0
+CUST1270,23,Female,Coimbatore,Evening,Friday,Wrap,Fast Food,742.88,15,1,Cash,3.1,43,17,731.39,0,0,0,4.5,0
+CUST1271,42,Female,Delhi,Morning,Sunday,Pasta,Italian,488.28,47,1,Credit Card,4.6,38,90,503.28,1,0,0,2.1,0
+CUST1272,18,Male,Delhi,Evening,Tuesday,Fried Rice,Chinese,319.8,55,1,UPI,1.6,34,1,362.52,0,0,1,2.0,0
+CUST1273,43,Male,Madurai,Evening,Friday,Dal Makhani,North Indian,644.1,62,1,Cash,2.0,27,71,648.65,0,0,1,3.3,0
+CUST1274,60,Male,Delhi,Evening,Tuesday,Dhokla,Snacks,445.52,35,0,Wallet,2.6,48,30,412.62,0,1,0,4.2,0
+CUST1275,18,Male,Coimbatore,Morning,Thursday,Burger,Fast Food,728.76,23,0,Debit Card,1.3,10,61,748.1,0,1,0,3.9,0
+CUST1276,56,Male,Delhi,Morning,Saturday,Poha,Snacks,534.82,40,1,Wallet,2.1,50,23,548.2,1,0,0,4.1,1
+CUST1277,41,Male,Hyderabad,Night,Tuesday,Poha,Snacks,653.56,50,1,Debit Card,3.7,42,1,782.95,0,0,0,3.3,1
+CUST1278,53,Female,Chennai,Afternoon,Friday,Paneer Tikka,Veg,306.27,73,1,Wallet,1.0,23,36,258.41,0,0,1,2.6,1
+CUST1279,25,Female,Chennai,Night,Wednesday,Sandwich,Fast Food,268.8,63,1,Credit Card,4.0,35,74,275.1,0,0,1,3.7,0
+CUST1280,42,Male,Coimbatore,Evening,Monday,Shawarma,Non-Veg,241.72,60,1,UPI,3.8,44,90,260.95,0,0,1,2.0,1
+CUST1281,48,Female,Mumbai,Afternoon,Friday,Paneer Tikka,Veg,658.96,39,1,Credit Card,1.9,23,28,726.02,0,1,0,4.5,1
+CUST1282,27,Male,Hyderabad,Night,Sunday,Pasta,Italian,610.53,15,1,Wallet,4.8,8,11,573.07,1,0,0,2.5,1
+CUST1283,50,Female,Madurai,Morning,Thursday,Fried Rice,Chinese,532.16,82,1,Cash,4.8,26,29,625.12,0,0,1,3.0,1
+CUST1284,47,Female,Bangalore,Evening,Monday,Vada Pav,Street Food,95.74,89,0,Debit Card,3.5,45,2,108.27,0,0,1,1.7,1
+CUST1285,29,Female,Pune,Afternoon,Friday,Shawarma,Non-Veg,433.05,61,1,Debit Card,2.8,28,27,393.37,0,0,1,4.9,0
+CUST1286,53,Female,Chennai,Night,Wednesday,Dhokla,Snacks,239.21,34,1,UPI,1.7,25,26,202.09,0,1,0,1.5,0
+CUST1287,49,Female,Mysore,Evening,Saturday,Wrap,Fast Food,574.14,27,1,UPI,1.9,17,72,700.95,1,0,0,2.9,0
+CUST1288,41,Female,Kochi,Evening,Wednesday,Dhokla,Snacks,365.11,40,1,Wallet,1.7,23,3,388.23,0,0,0,2.4,0
+CUST1289,23,Female,Kochi,Night,Saturday,Misal Pav,Street Food,502.18,36,1,Debit Card,2.7,40,37,424.63,1,0,0,4.4,1
+CUST1290,59,Female,Bangalore,Night,Tuesday,Chole Bhature,North Indian,501.87,71,1,Debit Card,4.0,46,35,523.77,0,0,1,2.7,1
+CUST1291,34,Male,Coimbatore,Morning,Saturday,Idli,South Indian,316.79,75,1,UPI,4.1,14,22,377.93,1,0,1,1.4,0
+CUST1292,33,Female,Chennai,Evening,Thursday,Upma,South Indian,190.51,36,0,Debit Card,4.4,29,81,188.49,0,0,0,4.5,1
+CUST1293,52,Male,Mysore,Evening,Friday,Fried Rice,Chinese,461.36,87,1,Wallet,2.2,38,77,419.58,0,0,1,2.9,1
+CUST1294,34,Male,Chennai,Night,Wednesday,Vada Pav,Street Food,112.68,32,0,Cash,3.1,20,2,100.06,0,0,0,4.8,1
+CUST1295,56,Male,Coimbatore,Night,Thursday,Misal Pav,Street Food,348.79,86,1,Credit Card,1.7,1,71,361.55,0,0,1,4.3,1
+CUST1296,57,Female,Chennai,Evening,Saturday,Pav Bhaji,Street Food,696.64,67,0,UPI,1.7,19,84,620.05,1,0,1,1.4,0
+CUST1297,30,Female,Kochi,Night,Saturday,Fried Rice,Chinese,136.62,38,1,Debit Card,2.1,2,20,134.74,1,0,0,3.9,1
+CUST1298,44,Female,Bangalore,Night,Thursday,Biryani,Rice,474.07,57,0,Credit Card,1.2,32,48,424.58,0,0,1,1.3,0
+CUST1299,18,Male,Hyderabad,Morning,Sunday,Fried Rice,Chinese,439.53,46,1,UPI,1.8,50,32,369.36,1,0,0,3.1,0
+CUST1300,38,Male,Kochi,Morning,Saturday,Samosa,Snacks,633.63,30,0,Debit Card,1.8,41,6,621.31,1,1,0,4.5,1
+CUST1301,18,Male,Chennai,Night,Saturday,Pasta,Italian,205.0,16,1,Wallet,4.1,18,75,183.75,1,0,0,3.8,1
+CUST1302,57,Female,Chennai,Afternoon,Tuesday,Pasta,Italian,133.83,34,1,UPI,1.5,49,81,142.04,0,0,0,2.3,0
+CUST1303,42,Female,Mumbai,Afternoon,Saturday,Vada Pav,Street Food,224.74,71,1,Wallet,3.8,47,18,275.49,1,0,1,3.3,0
+CUST1304,56,Male,Mumbai,Night,Thursday,Dhokla,Snacks,191.48,48,1,Cash,1.0,5,68,208.52,0,0,0,3.9,0
+CUST1305,38,Male,Madurai,Evening,Sunday,Dal Makhani,North Indian,589.8,78,1,Credit Card,3.5,43,69,673.33,1,0,1,2.6,1
+CUST1306,26,Male,Chennai,Evening,Saturday,Sandwich,Fast Food,153.36,19,1,Cash,3.6,3,26,174.94,1,0,0,1.2,1
+CUST1307,23,Female,Chennai,Evening,Tuesday,Biryani,Rice,386.99,68,1,UPI,4.3,41,8,352.65,0,0,1,3.1,0
+CUST1308,24,Male,Pune,Afternoon,Tuesday,Paneer Tikka,Veg,413.51,82,1,Wallet,3.5,47,30,472.16,0,1,1,3.2,0
+CUST1309,47,Female,Chennai,Night,Saturday,Misal Pav,Street Food,667.81,79,0,Credit Card,3.1,7,22,654.72,1,0,1,4.7,0
+CUST1310,58,Female,Mysore,Evening,Sunday,Chole Bhature,North Indian,539.17,42,0,Wallet,4.7,47,42,525.89,1,0,0,2.4,1
+CUST1311,36,Male,Delhi,Morning,Saturday,Biryani,Rice,732.34,53,1,Credit Card,4.4,34,18,795.39,1,0,1,4.1,0
+CUST1312,54,Male,Pune,Evening,Friday,Wrap,Fast Food,364.18,48,0,Wallet,2.0,7,5,422.26,0,0,0,4.2,1
+CUST1313,38,Female,Delhi,Evening,Tuesday,Thali,Veg,729.41,88,1,UPI,3.4,12,63,677.99,0,0,1,1.1,0
+CUST1314,39,Female,Delhi,Night,Sunday,Paneer Tikka,Veg,637.15,44,1,Wallet,4.7,28,54,751.17,1,0,0,1.2,1
+CUST1315,50,Male,Mumbai,Afternoon,Friday,Wrap,Fast Food,685.25,72,1,Wallet,3.0,10,7,571.54,0,0,1,2.7,0
+CUST1316,54,Male,Bangalore,Night,Wednesday,Idli,South Indian,272.27,70,1,Credit Card,4.0,36,52,283.79,0,0,1,3.2,0
+CUST1317,51,Male,Madurai,Evening,Friday,Pizza,Fast Food,278.37,88,0,Cash,2.7,16,10,286.38,0,0,1,1.8,0
+CUST1318,40,Female,Coimbatore,Morning,Wednesday,Misal Pav,Street Food,477.61,44,0,Debit Card,1.6,40,19,408.32,0,0,0,1.4,1
+CUST1319,36,Male,Madurai,Afternoon,Sunday,Idli,South Indian,611.32,75,0,Credit Card,4.0,22,89,663.0,1,1,1,1.8,0
+CUST1320,27,Male,Pune,Evening,Thursday,Wrap,Fast Food,742.1,47,0,Debit Card,1.8,25,75,734.23,0,0,0,1.2,0
+CUST1321,60,Female,Coimbatore,Morning,Thursday,Paneer Tikka,Veg,351.49,64,0,Cash,3.0,7,3,304.75,0,0,1,4.6,0
+CUST1322,50,Female,Madurai,Morning,Monday,Wrap,Fast Food,149.42,54,0,Cash,4.0,36,3,127.83,0,0,1,2.4,1
+CUST1323,21,Female,Pune,Morning,Friday,Pasta,Italian,897.59,43,0,Cash,3.6,25,4,760.9,0,0,0,3.9,0
+CUST1324,33,Male,Madurai,Afternoon,Saturday,Upma,South Indian,686.5,84,0,Credit Card,3.3,28,40,736.81,1,0,1,4.5,1
+CUST1325,27,Male,Mysore,Evening,Thursday,Idli,South Indian,578.09,30,0,Credit Card,3.9,21,9,490.14,0,1,0,4.5,1
+CUST1326,58,Female,Delhi,Afternoon,Thursday,Noodles,Chinese,152.71,49,1,Wallet,1.9,10,25,174.74,0,0,0,1.9,1
+CUST1327,50,Female,Chennai,Morning,Sunday,Uttapam,South Indian,412.73,77,1,Credit Card,1.8,46,84,361.77,1,0,1,2.6,0
+CUST1328,30,Male,Pune,Night,Tuesday,Pav Bhaji,Street Food,894.46,77,1,Cash,4.6,5,23,748.97,0,0,1,2.6,1
+CUST1329,54,Male,Delhi,Night,Wednesday,Dhokla,Snacks,470.56,20,1,Credit Card,3.1,34,14,416.13,0,0,0,4.9,1
+CUST1330,21,Male,Delhi,Morning,Sunday,Sandwich,Fast Food,349.03,51,1,Cash,2.2,19,57,378.63,1,0,1,3.8,0
+CUST1331,50,Male,Kochi,Afternoon,Thursday,Upma,South Indian,815.83,32,0,Debit Card,2.8,12,75,756.49,0,0,0,2.8,0
+CUST1332,59,Male,Hyderabad,Afternoon,Monday,Vada Pav,Street Food,177.34,61,0,Cash,3.9,46,16,163.83,0,0,1,2.5,0
+CUST1333,27,Male,Bangalore,Afternoon,Friday,Chole Bhature,North Indian,523.83,54,0,Cash,2.2,10,23,638.41,0,1,1,1.5,0
+CUST1334,18,Female,Hyderabad,Night,Friday,Biryani,Rice,385.47,78,0,Wallet,3.6,32,64,480.45,0,0,1,2.6,1
+CUST1335,35,Male,Madurai,Evening,Tuesday,Biryani,Rice,216.27,19,0,UPI,3.7,4,24,203.78,0,1,0,2.3,1
+CUST1336,36,Male,Chennai,Night,Tuesday,Pav Bhaji,Street Food,286.75,53,0,Cash,4.3,30,75,352.13,0,0,1,4.4,1
+CUST1337,35,Female,Kochi,Night,Monday,Idli,South Indian,503.85,22,0,Wallet,4.9,34,53,467.25,0,0,0,3.9,0
+CUST1338,34,Female,Pune,Afternoon,Friday,Pav Bhaji,Street Food,497.73,78,1,Credit Card,4.5,9,79,493.84,0,1,1,3.8,0
+CUST1339,25,Male,Coimbatore,Afternoon,Monday,Dosa,South Indian,363.91,86,1,Credit Card,1.0,40,54,389.83,0,0,1,3.8,0
+CUST1340,38,Male,Chennai,Afternoon,Wednesday,Noodles,Chinese,319.44,87,1,UPI,4.3,8,88,333.3,0,0,1,2.3,0
+CUST1341,26,Female,Kochi,Morning,Sunday,Shawarma,Non-Veg,484.14,57,1,Cash,4.7,10,81,422.43,1,0,1,4.3,1
+CUST1342,54,Female,Mumbai,Afternoon,Friday,Wrap,Fast Food,710.35,18,0,Cash,3.5,23,9,778.73,0,0,0,3.3,1
+CUST1343,37,Female,Madurai,Evening,Sunday,Dosa,South Indian,242.11,45,0,Debit Card,1.9,46,5,290.05,1,0,0,1.7,1
+CUST1344,46,Male,Coimbatore,Evening,Tuesday,Misal Pav,Street Food,194.56,76,1,Wallet,2.2,31,65,207.85,0,1,1,1.6,0
+CUST1345,20,Female,Mysore,Evening,Tuesday,Paratha,North Indian,167.4,20,1,Wallet,4.5,25,67,181.09,0,0,0,2.9,1
+CUST1346,19,Female,Mysore,Evening,Saturday,Misal Pav,Street Food,284.7,50,1,Cash,3.7,41,27,324.62,1,0,0,1.6,1
+CUST1347,31,Female,Coimbatore,Evening,Friday,Poha,Snacks,341.11,51,1,Credit Card,1.3,36,41,289.74,0,0,1,3.2,1
+CUST1348,42,Male,Coimbatore,Evening,Saturday,Shawarma,Non-Veg,404.99,90,1,Cash,3.5,6,55,374.34,1,0,1,2.3,0
+CUST1349,54,Male,Mysore,Evening,Sunday,Paneer Tikka,Veg,420.19,74,1,Credit Card,1.6,6,90,427.79,1,0,1,4.7,0
+CUST1350,22,Female,Mumbai,Morning,Thursday,Chole Bhature,North Indian,495.23,51,1,Wallet,3.3,8,45,435.06,0,0,1,2.6,0
+CUST1351,37,Female,Chennai,Evening,Friday,Chole Bhature,North Indian,408.24,85,0,Cash,2.5,26,76,389.41,0,0,1,1.8,0
+CUST1352,52,Male,Delhi,Night,Friday,Pav Bhaji,Street Food,623.17,88,1,UPI,3.4,12,85,568.72,0,0,1,2.3,1
+CUST1353,22,Male,Kochi,Afternoon,Wednesday,Burger,Fast Food,608.94,78,1,UPI,1.4,44,77,639.94,0,1,1,4.5,0
+CUST1354,46,Female,Coimbatore,Night,Tuesday,Misal Pav,Street Food,443.13,55,0,Debit Card,4.7,25,79,504.55,0,0,1,3.9,0
+CUST1355,50,Female,Chennai,Evening,Monday,Thali,Veg,166.74,21,0,Wallet,4.3,9,38,143.69,0,0,0,1.4,1
+CUST1356,43,Female,Coimbatore,Night,Thursday,Pasta,Italian,374.26,42,1,Cash,1.6,46,49,384.22,0,0,0,4.4,1
+CUST1357,60,Male,Delhi,Night,Wednesday,Idli,South Indian,121.12,77,1,Credit Card,1.3,9,2,150.22,0,1,1,4.4,0
+CUST1358,50,Female,Madurai,Afternoon,Friday,Pav Bhaji,Street Food,328.79,69,1,Wallet,3.0,36,58,369.3,0,0,1,3.8,0
+CUST1359,20,Female,Mysore,Evening,Wednesday,Thali,Veg,177.9,25,0,Wallet,4.9,46,48,179.22,0,0,0,2.9,1
+CUST1360,60,Male,Madurai,Night,Tuesday,Paneer Tikka,Veg,492.65,21,1,Wallet,4.1,44,82,477.44,0,0,0,2.8,0
+CUST1361,36,Female,Madurai,Night,Wednesday,Dhokla,Snacks,609.45,53,1,Wallet,2.0,11,5,586.54,0,0,1,3.3,0
+CUST1362,49,Male,Pune,Evening,Friday,Dhokla,Snacks,171.26,47,0,Debit Card,2.1,9,65,153.8,0,0,0,1.1,1
+CUST1363,46,Female,Bangalore,Morning,Saturday,Thali,Veg,579.42,38,1,UPI,2.4,12,34,647.77,1,0,0,4.9,1
+CUST1364,42,Male,Bangalore,Evening,Sunday,Shawarma,Non-Veg,527.26,88,1,Debit Card,1.2,43,57,608.2,1,1,1,4.0,1
+CUST1365,48,Male,Bangalore,Night,Thursday,Vada Pav,Street Food,587.89,33,1,Cash,1.0,25,88,593.93,0,0,0,2.5,1
+CUST1366,52,Female,Mysore,Night,Monday,Paratha,North Indian,849.08,57,0,UPI,2.0,28,79,742.63,0,0,1,2.8,0
+CUST1367,30,Female,Hyderabad,Morning,Saturday,Dhokla,Snacks,735.85,16,1,UPI,1.0,44,89,795.25,1,0,0,3.1,0
+CUST1368,30,Male,Mumbai,Morning,Saturday,Pasta,Italian,193.19,42,1,UPI,3.8,2,80,164.36,1,0,0,1.3,0
+CUST1369,54,Male,Delhi,Evening,Sunday,Paratha,North Indian,210.16,24,1,Debit Card,4.1,8,90,228.98,1,1,0,2.0,0
+CUST1370,39,Male,Pune,Morning,Monday,Misal Pav,Street Food,185.87,40,1,Credit Card,3.6,17,34,224.55,0,0,0,1.6,0
+CUST1371,46,Female,Hyderabad,Afternoon,Saturday,Poha,Snacks,155.35,47,1,UPI,4.6,7,5,151.04,1,0,0,3.6,1
+CUST1372,39,Female,Coimbatore,Morning,Thursday,Paratha,North Indian,541.85,77,1,Cash,4.4,37,1,460.77,0,0,1,3.2,1
+CUST1373,40,Female,Kochi,Night,Friday,Dosa,South Indian,400.56,26,0,Debit Card,1.3,44,39,380.43,0,0,0,4.0,1
+CUST1374,42,Male,Hyderabad,Afternoon,Friday,Burger,Fast Food,314.39,60,1,Cash,3.9,20,90,373.07,0,0,1,1.1,1
+CUST1375,52,Female,Madurai,Morning,Thursday,Pasta,Italian,872.18,17,0,UPI,2.4,32,69,775.47,0,0,0,2.6,1
+CUST1376,52,Male,Mysore,Morning,Saturday,Vada Pav,Street Food,218.05,33,1,UPI,2.9,48,75,263.09,1,1,0,2.0,0
+CUST1377,37,Male,Coimbatore,Afternoon,Saturday,Burger,Fast Food,227.47,28,0,Wallet,4.2,30,79,219.48,1,0,0,1.3,1
+CUST1378,25,Male,Mumbai,Night,Saturday,Dhokla,Snacks,658.6,57,0,Debit Card,1.6,21,28,634.96,1,0,1,1.7,0
+CUST1379,20,Male,Bangalore,Afternoon,Tuesday,Vada Pav,Street Food,587.43,17,1,UPI,1.0,7,81,528.71,0,1,0,4.7,0
+CUST1380,48,Male,Madurai,Morning,Thursday,Noodles,Chinese,552.94,67,0,Credit Card,3.4,14,19,547.88,0,0,1,3.4,0
+CUST1381,37,Female,Madurai,Afternoon,Saturday,Paneer Tikka,Veg,429.96,82,1,Wallet,2.4,27,1,490.4,1,1,1,2.9,0
+CUST1382,27,Female,Hyderabad,Evening,Monday,Fried Rice,Chinese,247.64,21,1,Debit Card,1.8,32,23,211.83,0,0,0,2.3,0
+CUST1383,52,Male,Kochi,Night,Monday,Butter Chicken,Non-Veg,372.04,45,1,Wallet,3.3,11,4,439.54,0,0,0,1.8,0
+CUST1384,32,Male,Mumbai,Night,Sunday,Pasta,Italian,673.62,43,0,Wallet,2.9,16,53,708.92,1,0,0,1.6,0
+CUST1385,47,Male,Kochi,Afternoon,Thursday,Burger,Fast Food,689.64,31,0,Wallet,1.2,41,46,782.89,0,0,0,1.4,0
+CUST1386,36,Male,Delhi,Night,Sunday,Burger,Fast Food,756.83,85,1,UPI,2.6,41,79,733.9,1,0,1,4.4,1
+CUST1387,45,Male,Kochi,Night,Wednesday,Vada Pav,Street Food,359.11,90,1,Wallet,4.6,16,42,403.97,0,0,1,4.9,1
+CUST1388,45,Female,Kochi,Night,Sunday,Dhokla,Snacks,662.06,45,0,UPI,3.8,31,90,674.9,1,0,0,4.8,1
+CUST1389,19,Female,Pune,Night,Saturday,Pasta,Italian,209.79,88,1,UPI,4.9,43,40,213.26,1,1,1,4.1,0
+CUST1390,58,Female,Delhi,Evening,Sunday,Burger,Fast Food,106.09,64,1,Debit Card,3.1,46,82,100.95,1,1,1,2.7,1
+CUST1391,23,Female,Madurai,Night,Friday,Wrap,Fast Food,535.81,61,1,UPI,2.5,48,8,460.32,0,0,1,3.5,1
+CUST1392,53,Male,Bangalore,Afternoon,Friday,Upma,South Indian,225.76,76,1,Wallet,4.5,9,43,267.04,0,0,1,4.0,0
+CUST1393,45,Female,Mumbai,Evening,Wednesday,Dal Makhani,North Indian,354.1,79,1,UPI,2.9,4,9,360.97,0,0,1,2.8,0
+CUST1394,43,Male,Chennai,Morning,Thursday,Pizza,Fast Food,160.74,33,1,Credit Card,3.1,19,10,176.56,0,0,0,2.2,0
+CUST1395,46,Male,Mysore,Night,Thursday,Idli,South Indian,165.48,44,1,Wallet,3.6,19,25,144.06,0,0,0,3.3,0
+CUST1396,51,Female,Mumbai,Evening,Friday,Shawarma,Non-Veg,576.27,54,0,Debit Card,1.9,30,39,497.08,0,0,1,4.9,0
+CUST1397,28,Male,Coimbatore,Evening,Wednesday,Idli,South Indian,356.39,34,0,UPI,1.2,46,69,299.67,0,0,0,3.3,0
+CUST1398,20,Female,Mumbai,Night,Tuesday,Burger,Fast Food,366.8,35,1,UPI,4.7,23,19,361.04,0,0,0,4.7,0
+CUST1399,52,Female,Kochi,Night,Tuesday,Chole Bhature,North Indian,395.44,88,1,Wallet,3.9,42,38,431.74,0,0,1,2.4,1
+CUST1400,25,Female,Kochi,Afternoon,Tuesday,Butter Chicken,Non-Veg,472.73,60,0,UPI,3.4,2,52,532.27,0,0,1,3.3,0
+CUST1401,46,Male,Pune,Night,Monday,Pizza,Fast Food,218.91,80,1,Debit Card,2.6,33,51,236.12,0,0,1,2.5,0
+CUST1402,46,Male,Pune,Night,Wednesday,Dal Makhani,North Indian,598.17,71,0,Cash,3.9,14,57,619.07,0,0,1,1.6,0
+CUST1403,51,Female,Chennai,Night,Tuesday,Idli,South Indian,525.69,67,1,Debit Card,2.7,5,76,629.28,0,0,1,3.8,0
+CUST1404,36,Female,Bangalore,Morning,Tuesday,Pizza,Fast Food,630.54,86,1,Credit Card,1.1,3,39,684.21,0,1,1,1.6,0
+CUST1405,36,Female,Kochi,Morning,Saturday,Dosa,South Indian,777.31,18,0,Debit Card,3.0,12,63,734.76,1,0,0,3.4,1
+CUST1406,58,Female,Kochi,Afternoon,Thursday,Thali,Veg,394.9,17,1,Credit Card,3.3,45,16,361.24,0,1,0,2.3,0
+CUST1407,41,Female,Bangalore,Afternoon,Tuesday,Dal Makhani,North Indian,122.92,24,1,Credit Card,4.1,41,46,134.1,0,0,0,3.2,0
+CUST1408,41,Male,Pune,Night,Saturday,Fried Rice,Chinese,296.81,32,1,Debit Card,4.1,35,75,346.14,1,0,0,2.4,0
+CUST1409,30,Male,Chennai,Evening,Tuesday,Pizza,Fast Food,627.54,31,1,Cash,2.4,27,59,741.22,0,0,0,1.6,0
+CUST1410,29,Female,Madurai,Afternoon,Sunday,Sandwich,Fast Food,292.14,33,1,Debit Card,1.5,2,16,255.65,1,1,0,4.9,1
+CUST1411,45,Male,Chennai,Morning,Monday,Paneer Tikka,Veg,130.81,90,0,UPI,4.6,13,14,122.95,0,0,1,1.3,0
+CUST1412,30,Male,Chennai,Afternoon,Friday,Dosa,South Indian,103.4,50,1,Debit Card,2.4,43,45,120.48,0,0,0,3.0,1
+CUST1413,30,Female,Madurai,Afternoon,Monday,Misal Pav,Street Food,112.32,42,1,Cash,2.5,11,69,103.03,0,0,0,2.8,0
+CUST1414,50,Male,Bangalore,Evening,Thursday,Dal Makhani,North Indian,585.97,74,0,Credit Card,3.0,27,15,632.99,0,0,1,3.8,0
+CUST1415,42,Female,Coimbatore,Night,Wednesday,Paneer Tikka,Veg,661.36,71,0,Cash,2.2,30,77,615.32,0,0,1,1.8,1
+CUST1416,49,Male,Kochi,Morning,Wednesday,Paratha,North Indian,498.75,30,0,Cash,3.8,26,57,465.86,0,0,0,4.0,0
+CUST1417,39,Male,Bangalore,Night,Wednesday,Paneer Tikka,Veg,211.08,78,0,Wallet,3.4,39,52,185.93,0,1,1,2.4,0
+CUST1418,47,Male,Delhi,Night,Friday,Shawarma,Non-Veg,394.89,32,0,UPI,4.3,8,33,442.54,0,0,0,3.7,0
+CUST1419,37,Male,Delhi,Night,Saturday,Poha,Snacks,567.25,78,1,Credit Card,2.2,49,10,562.76,1,0,1,3.0,1
+CUST1420,20,Female,Mumbai,Evening,Friday,Wrap,Fast Food,473.67,71,1,UPI,1.7,8,50,415.08,0,0,1,4.5,1
+CUST1421,49,Male,Delhi,Afternoon,Wednesday,Idli,South Indian,452.93,84,1,Cash,3.2,37,87,443.39,0,0,1,3.0,0
+CUST1422,40,Female,Kochi,Evening,Thursday,Thali,Veg,97.92,61,0,Wallet,1.1,21,8,119.7,0,0,1,2.5,0
+CUST1423,33,Male,Mumbai,Morning,Wednesday,Pav Bhaji,Street Food,265.6,23,1,UPI,2.4,16,83,318.47,0,0,0,3.2,1
+CUST1424,35,Male,Delhi,Night,Friday,Thali,Veg,610.99,63,1,Debit Card,3.3,45,61,511.59,0,1,1,1.4,0
+CUST1425,60,Female,Mumbai,Afternoon,Friday,Shawarma,Non-Veg,367.81,40,1,UPI,4.4,11,79,309.66,0,1,0,2.1,1
+CUST1426,23,Male,Madurai,Morning,Sunday,Samosa,Snacks,299.1,82,1,Credit Card,2.4,38,44,291.36,1,0,1,3.6,1
+CUST1427,30,Female,Pune,Afternoon,Saturday,Pav Bhaji,Street Food,527.41,85,0,UPI,3.5,26,33,537.47,1,0,1,3.3,1
+CUST1428,57,Female,Kochi,Evening,Saturday,Fried Rice,Chinese,124.93,74,0,Credit Card,4.0,37,81,141.92,1,0,1,4.4,1
+CUST1429,35,Female,Chennai,Afternoon,Tuesday,Upma,South Indian,290.83,66,0,Credit Card,1.8,42,21,279.51,0,1,1,4.2,1
+CUST1430,20,Male,Kochi,Morning,Thursday,Wrap,Fast Food,176.61,50,1,Credit Card,3.6,11,35,195.5,0,0,0,4.9,1
+CUST1431,38,Female,Coimbatore,Morning,Sunday,Butter Chicken,Non-Veg,777.71,26,0,Credit Card,1.9,5,53,727.74,1,1,0,3.1,0
+CUST1432,33,Male,Mysore,Afternoon,Thursday,Fried Rice,Chinese,341.65,64,1,Credit Card,4.7,50,41,330.5,0,1,1,1.6,1
+CUST1433,55,Male,Pune,Evening,Thursday,Vada Pav,Street Food,427.32,55,1,Cash,3.7,32,69,362.29,0,0,1,4.5,0
+CUST1434,37,Male,Mumbai,Night,Saturday,Shawarma,Non-Veg,136.28,21,1,Credit Card,2.0,42,78,124.37,1,0,0,2.2,0
+CUST1435,33,Female,Mumbai,Afternoon,Monday,Paratha,North Indian,705.31,47,0,Credit Card,2.2,25,2,736.85,0,0,0,4.7,1
+CUST1436,49,Female,Delhi,Evening,Wednesday,Butter Chicken,Non-Veg,698.46,69,1,UPI,4.3,48,53,748.55,0,1,1,3.0,1
+CUST1437,38,Female,Madurai,Afternoon,Sunday,Dhokla,Snacks,669.2,38,1,Credit Card,1.0,45,4,633.38,1,0,0,3.5,1
+CUST1438,59,Male,Chennai,Evening,Tuesday,Dosa,South Indian,455.28,72,1,Credit Card,2.0,39,88,387.22,0,0,1,4.2,1
+CUST1439,42,Male,Delhi,Afternoon,Tuesday,Dal Makhani,North Indian,790.09,44,1,Cash,1.8,2,3,746.18,0,0,0,1.2,0
+CUST1440,41,Male,Madurai,Afternoon,Tuesday,Fried Rice,Chinese,111.02,73,1,Cash,1.5,37,16,109.88,0,0,1,1.8,0
+CUST1441,26,Female,Pune,Morning,Saturday,Noodles,Chinese,283.43,39,1,Cash,4.2,14,77,250.9,1,0,0,2.2,1
+CUST1442,59,Female,Madurai,Evening,Tuesday,Vada Pav,Street Food,491.84,65,1,Cash,3.8,6,2,428.22,0,0,1,1.3,0
+CUST1443,40,Male,Coimbatore,Morning,Tuesday,Chole Bhature,North Indian,431.6,65,1,Credit Card,4.9,1,33,453.18,0,0,1,3.3,0
+CUST1444,26,Male,Mysore,Evening,Wednesday,Shawarma,Non-Veg,364.42,55,0,Credit Card,3.0,21,68,403.05,0,1,1,4.0,0
+CUST1445,34,Female,Pune,Afternoon,Friday,Fried Rice,Chinese,384.36,34,1,Cash,1.2,28,22,320.88,0,1,0,1.2,1
+CUST1446,45,Male,Kochi,Afternoon,Tuesday,Fried Rice,Chinese,489.04,86,1,Cash,1.4,32,6,409.06,0,0,1,1.5,1
+CUST1447,50,Female,Pune,Morning,Sunday,Burger,Fast Food,527.01,15,1,Wallet,1.7,37,85,509.97,1,0,0,2.0,1
+CUST1448,25,Female,Chennai,Night,Monday,Chole Bhature,North Indian,632.16,56,0,UPI,2.8,24,76,750.4,0,0,1,2.8,0
+CUST1449,20,Female,Madurai,Night,Monday,Paratha,North Indian,218.2,51,0,UPI,4.0,21,73,190.52,0,0,1,1.4,1
+CUST1450,19,Male,Hyderabad,Evening,Sunday,Misal Pav,Street Food,590.1,34,0,Cash,4.2,11,50,645.64,1,0,0,4.6,1
+CUST1451,50,Male,Mumbai,Evening,Monday,Paratha,North Indian,713.01,87,1,UPI,4.0,32,58,719.79,0,1,1,3.5,1
+CUST1452,47,Male,Delhi,Night,Monday,Paneer Tikka,Veg,702.82,82,1,Wallet,1.3,42,88,599.54,0,0,1,2.7,0
+CUST1453,37,Male,Kochi,Night,Tuesday,Noodles,Chinese,251.33,24,1,Wallet,1.4,34,55,306.84,0,1,0,2.7,1
+CUST1454,23,Male,Madurai,Evening,Wednesday,Fried Rice,Chinese,472.56,65,0,Cash,4.5,8,85,424.02,0,0,1,2.3,0
+CUST1455,29,Male,Kochi,Morning,Sunday,Poha,Snacks,648.85,28,1,UPI,1.0,12,11,622.92,1,0,0,1.1,1
+CUST1456,56,Female,Kochi,Morning,Thursday,Uttapam,South Indian,700.44,65,1,UPI,1.5,20,80,669.19,0,1,1,1.8,0
+CUST1457,27,Male,Hyderabad,Night,Tuesday,Biryani,Rice,711.54,26,0,Cash,1.6,28,81,700.73,0,0,0,1.1,1
+CUST1458,49,Female,Bangalore,Morning,Saturday,Dhokla,Snacks,448.77,87,1,Cash,1.2,2,58,509.66,1,0,1,1.4,0
+CUST1459,55,Female,Delhi,Night,Sunday,Pav Bhaji,Street Food,381.81,77,0,UPI,3.1,3,63,379.78,1,0,1,3.3,0
+CUST1460,25,Female,Pune,Night,Thursday,Upma,South Indian,369.81,17,0,Credit Card,2.9,40,83,342.73,0,1,0,1.9,1
+CUST1461,60,Female,Mumbai,Afternoon,Sunday,Poha,Snacks,579.52,68,1,Debit Card,4.2,9,38,606.1,1,1,1,3.5,1
+CUST1462,30,Male,Chennai,Morning,Thursday,Paratha,North Indian,164.9,78,0,Credit Card,3.2,39,63,170.63,0,0,1,2.4,0
+CUST1463,50,Male,Bangalore,Evening,Sunday,Burger,Fast Food,420.31,30,1,Cash,2.0,5,44,401.43,1,1,0,4.1,0
+CUST1464,50,Male,Mysore,Morning,Tuesday,Fried Rice,Chinese,730.02,73,1,UPI,4.9,46,7,748.64,0,1,1,4.3,1
+CUST1465,31,Female,Chennai,Evening,Saturday,Burger,Fast Food,658.13,78,1,UPI,1.6,11,38,595.71,1,0,1,2.3,1
+CUST1466,18,Male,Hyderabad,Afternoon,Thursday,Vada Pav,Street Food,261.19,49,0,Cash,2.4,31,44,300.73,0,0,0,1.6,0
+CUST1467,44,Female,Delhi,Morning,Tuesday,Pasta,Italian,619.95,18,1,UPI,3.9,30,67,656.23,0,1,0,1.3,1
+CUST1468,20,Male,Bangalore,Evening,Monday,Pav Bhaji,Street Food,935.03,81,1,Cash,2.6,37,8,784.41,0,0,1,3.9,1
+CUST1469,51,Male,Mumbai,Evening,Sunday,Biryani,Rice,363.7,84,1,Wallet,3.6,45,52,412.33,1,0,1,4.6,0
+CUST1470,23,Male,Delhi,Morning,Tuesday,Misal Pav,Street Food,405.66,31,1,Wallet,2.1,35,43,373.0,0,1,0,3.0,1
+CUST1471,19,Female,Mumbai,Evening,Saturday,Misal Pav,Street Food,727.1,29,1,Debit Card,2.0,16,39,608.56,1,0,0,1.5,0
+CUST1472,18,Female,Chennai,Afternoon,Wednesday,Vada Pav,Street Food,793.6,87,1,Wallet,4.4,22,31,663.77,0,0,1,2.4,1
+CUST1473,51,Male,Madurai,Night,Tuesday,Paratha,North Indian,404.76,61,1,Credit Card,3.8,7,42,461.52,0,0,1,1.3,1
+CUST1474,41,Female,Bangalore,Night,Tuesday,Shawarma,Non-Veg,443.76,48,1,Cash,5.0,38,72,463.26,0,0,0,3.9,1
+CUST1475,47,Male,Bangalore,Evening,Friday,Idli,South Indian,596.69,42,1,UPI,4.0,46,66,704.29,0,0,0,4.7,1
+CUST1476,36,Male,Delhi,Afternoon,Monday,Dosa,South Indian,168.19,62,0,Cash,1.1,34,20,182.42,0,0,1,1.6,0
+CUST1477,49,Male,Coimbatore,Evening,Wednesday,Noodles,Chinese,395.03,68,1,Debit Card,3.3,8,71,344.05,0,0,1,4.1,0
+CUST1478,58,Female,Madurai,Night,Sunday,Idli,South Indian,487.43,56,0,Wallet,3.7,49,58,567.05,1,0,1,2.5,0
+CUST1479,46,Female,Mumbai,Morning,Monday,Wrap,Fast Food,764.7,88,1,Debit Card,3.2,42,12,706.17,0,1,1,3.6,1
+CUST1480,54,Male,Madurai,Afternoon,Friday,Wrap,Fast Food,364.85,83,0,UPI,2.1,49,61,451.85,0,0,1,2.0,0
+CUST1481,56,Female,Madurai,Evening,Monday,Vada Pav,Street Food,150.53,17,0,Credit Card,2.7,26,76,131.49,0,1,0,2.5,1
+CUST1482,29,Female,Chennai,Morning,Tuesday,Wrap,Fast Food,245.57,36,0,Debit Card,1.7,50,12,207.96,0,0,0,2.2,1
+CUST1483,25,Male,Bangalore,Morning,Wednesday,Pav Bhaji,Street Food,648.05,78,1,Wallet,2.5,13,31,626.49,0,0,1,2.1,0
+CUST1484,44,Male,Mysore,Afternoon,Monday,Pav Bhaji,Street Food,504.67,27,0,Wallet,3.6,2,35,487.85,0,0,0,2.2,0
+CUST1485,27,Female,Chennai,Morning,Friday,Upma,South Indian,657.14,69,1,Wallet,2.8,35,22,647.42,0,0,1,4.3,0
+CUST1486,18,Male,Madurai,Evening,Saturday,Noodles,Chinese,588.92,63,1,Credit Card,3.3,31,35,518.51,1,1,1,1.2,0
+CUST1487,25,Male,Madurai,Evening,Wednesday,Paneer Tikka,Veg,920.09,41,1,Debit Card,4.5,47,72,799.17,0,0,0,3.5,0
+CUST1488,38,Female,Kochi,Morning,Tuesday,Fried Rice,Chinese,718.37,32,1,UPI,3.4,14,59,771.29,0,0,0,4.6,0
+CUST1489,43,Male,Delhi,Night,Saturday,Wrap,Fast Food,125.33,71,1,Debit Card,4.9,42,84,154.27,1,0,1,4.3,1
+CUST1490,18,Male,Bangalore,Evening,Sunday,Misal Pav,Street Food,738.62,43,1,Debit Card,3.7,30,48,755.37,1,0,0,1.8,0
+CUST1491,49,Female,Pune,Evening,Tuesday,Uttapam,South Indian,481.31,41,0,Cash,1.4,3,36,444.99,0,0,0,3.3,0
+CUST1492,56,Male,Mysore,Evening,Saturday,Pizza,Fast Food,156.75,48,1,Credit Card,4.5,5,76,189.77,1,0,0,1.8,0
+CUST1493,47,Male,Mysore,Night,Wednesday,Poha,Snacks,605.45,56,1,Cash,2.1,28,83,571.17,0,0,1,3.0,0
+CUST1494,44,Female,Coimbatore,Night,Tuesday,Dhokla,Snacks,349.55,88,1,Credit Card,4.9,21,1,374.3,0,0,1,4.8,0
+CUST1495,58,Male,Hyderabad,Afternoon,Wednesday,Burger,Fast Food,325.75,57,1,Credit Card,1.4,2,62,402.36,0,0,1,4.8,0
+CUST1496,22,Female,Mumbai,Morning,Sunday,Sandwich,Fast Food,554.72,25,1,UPI,2.5,49,13,537.74,1,0,0,4.1,1
+CUST1497,45,Male,Kochi,Afternoon,Wednesday,Butter Chicken,Non-Veg,114.14,63,1,Wallet,4.0,7,87,139.05,0,0,1,4.5,0
+CUST1498,45,Male,Madurai,Morning,Thursday,Biryani,Rice,841.9,73,1,Wallet,1.8,22,84,756.31,0,0,1,1.0,0
+CUST1499,50,Female,Madurai,Evening,Friday,Pizza,Fast Food,458.1,38,0,UPI,1.2,23,54,436.98,0,0,0,3.3,0
+CUST1500,27,Male,Mumbai,Morning,Friday,Noodles,Chinese,478.68,16,1,Credit Card,1.2,31,40,522.33,0,1,0,2.7,1
+CUST1501,39,Male,Hyderabad,Evening,Tuesday,Upma,South Indian,699.38,57,1,Wallet,4.9,43,61,586.35,0,0,1,2.7,1
+CUST1502,18,Male,Kochi,Night,Thursday,Butter Chicken,Non-Veg,377.63,76,1,Debit Card,4.2,45,30,426.58,0,0,1,1.8,1
+CUST1503,19,Male,Coimbatore,Evening,Monday,Dal Makhani,North Indian,429.74,61,0,UPI,1.8,10,38,408.29,0,0,1,1.7,0
+CUST1504,29,Male,Bangalore,Morning,Sunday,Chole Bhature,North Indian,803.36,17,1,Credit Card,2.5,2,23,690.02,1,0,0,2.4,1
+CUST1505,60,Male,Kochi,Afternoon,Wednesday,Pasta,Italian,825.71,23,0,Credit Card,4.2,34,80,717.16,0,1,0,3.1,0
+CUST1506,33,Male,Mumbai,Evening,Thursday,Poha,Snacks,583.6,52,1,Debit Card,2.0,49,79,511.13,0,1,1,4.5,0
+CUST1507,48,Male,Madurai,Evening,Tuesday,Shawarma,Non-Veg,428.54,80,0,Wallet,2.9,11,66,371.68,0,0,1,3.8,0
+CUST1508,55,Female,Kochi,Evening,Thursday,Uttapam,South Indian,489.84,40,1,Credit Card,2.6,41,75,554.82,0,0,0,2.7,1
+CUST1509,26,Male,Bangalore,Night,Wednesday,Dal Makhani,North Indian,413.18,20,1,Wallet,2.3,19,57,463.17,0,0,0,2.9,1
+CUST1510,29,Female,Kochi,Morning,Wednesday,Chole Bhature,North Indian,520.65,25,0,Wallet,3.1,15,34,551.75,0,0,0,4.1,0
+CUST1511,52,Male,Chennai,Evening,Monday,Dosa,South Indian,515.33,50,0,Wallet,5.0,22,26,572.58,0,0,0,1.0,1
+CUST1512,59,Male,Mumbai,Afternoon,Thursday,Samosa,Snacks,506.78,34,1,Credit Card,1.9,31,84,458.85,0,1,0,2.9,0
+CUST1513,47,Female,Mysore,Morning,Thursday,Misal Pav,Street Food,672.35,68,0,Cash,4.4,6,41,692.06,0,0,1,2.5,0
+CUST1514,60,Female,Bangalore,Morning,Saturday,Noodles,Chinese,422.63,66,1,Wallet,2.2,22,29,393.4,1,0,1,3.3,1
+CUST1515,56,Female,Bangalore,Night,Wednesday,Idli,South Indian,630.74,64,0,UPI,2.3,25,27,764.08,0,0,1,3.6,0
+CUST1516,20,Female,Bangalore,Morning,Saturday,Dosa,South Indian,278.67,64,0,Credit Card,2.2,2,24,239.3,1,0,1,2.8,0
+CUST1517,44,Female,Coimbatore,Afternoon,Wednesday,Burger,Fast Food,184.19,23,0,Credit Card,1.5,11,15,190.4,0,1,0,2.2,0
+CUST1518,37,Male,Kochi,Afternoon,Friday,Burger,Fast Food,371.0,33,1,Cash,3.4,33,88,421.27,0,0,0,3.1,0
+CUST1519,23,Female,Kochi,Afternoon,Thursday,Vada Pav,Street Food,389.73,53,0,Credit Card,2.7,42,59,342.75,0,0,1,4.6,0
+CUST1520,54,Male,Kochi,Morning,Saturday,Samosa,Snacks,682.64,35,0,Wallet,2.2,26,90,761.98,1,0,0,3.8,0
+CUST1521,53,Male,Hyderabad,Morning,Thursday,Shawarma,Non-Veg,629.89,56,1,Credit Card,2.0,24,10,628.78,0,1,1,2.8,1
+CUST1522,30,Female,Kochi,Morning,Wednesday,Samosa,Snacks,298.46,32,0,Cash,2.9,3,2,275.42,0,0,0,1.3,0
+CUST1523,28,Male,Kochi,Morning,Thursday,Idli,South Indian,156.33,83,1,Credit Card,1.3,2,78,170.36,0,1,1,3.7,1
+CUST1524,52,Male,Mumbai,Evening,Tuesday,Burger,Fast Food,140.62,81,1,UPI,2.6,29,90,133.43,0,0,1,2.8,0
+CUST1525,33,Female,Coimbatore,Morning,Thursday,Misal Pav,Street Food,158.83,16,0,Credit Card,3.7,16,26,163.97,0,0,0,1.9,0
+CUST1526,50,Male,Bangalore,Morning,Tuesday,Dhokla,Snacks,432.16,41,1,Cash,4.8,21,42,493.44,0,0,0,1.9,1
+CUST1527,38,Male,Mumbai,Afternoon,Monday,Burger,Fast Food,348.03,50,1,Debit Card,1.2,25,28,421.14,0,0,0,2.6,0
+CUST1528,54,Male,Kochi,Evening,Saturday,Dosa,South Indian,620.03,64,1,Credit Card,2.3,17,13,519.91,1,0,1,4.9,1
+CUST1529,55,Female,Chennai,Morning,Monday,Chole Bhature,North Indian,489.71,90,1,UPI,1.9,25,66,548.41,0,0,1,2.2,0
+CUST1530,41,Female,Hyderabad,Night,Monday,Poha,Snacks,181.79,19,0,Wallet,5.0,19,26,206.17,0,0,0,4.0,1
+CUST1531,20,Female,Pune,Afternoon,Saturday,Chole Bhature,North Indian,557.6,57,0,Credit Card,3.2,42,37,625.39,1,0,1,4.2,0
+CUST1532,38,Male,Hyderabad,Afternoon,Sunday,Poha,Snacks,119.65,23,1,UPI,3.5,29,81,104.23,1,0,0,4.8,1
+CUST1533,31,Male,Bangalore,Afternoon,Friday,Thali,Veg,393.12,36,1,Credit Card,2.7,33,11,398.37,0,1,0,2.2,1
+CUST1534,23,Female,Hyderabad,Night,Sunday,Fried Rice,Chinese,212.34,79,1,Cash,4.0,26,49,217.44,1,0,1,1.1,1
+CUST1535,27,Male,Chennai,Afternoon,Wednesday,Misal Pav,Street Food,416.68,63,1,Cash,1.3,17,49,424.56,0,0,1,3.9,1
+CUST1536,41,Female,Hyderabad,Morning,Monday,Biryani,Rice,900.89,62,0,Debit Card,3.6,26,54,758.2,0,1,1,2.6,1
+CUST1537,45,Female,Chennai,Afternoon,Friday,Samosa,Snacks,454.65,62,1,Cash,4.7,50,45,456.73,0,0,1,2.0,1
+CUST1538,60,Male,Mumbai,Afternoon,Saturday,Upma,South Indian,449.16,47,0,Wallet,4.8,17,78,418.83,1,0,0,1.0,0
+CUST1539,23,Male,Delhi,Night,Saturday,Samosa,Snacks,613.52,53,1,Wallet,3.6,28,22,680.82,1,0,1,3.3,0
+CUST1540,40,Male,Chennai,Morning,Saturday,Dosa,South Indian,720.36,54,0,Credit Card,4.3,18,27,751.01,1,0,1,1.4,0
+CUST1541,45,Male,Delhi,Afternoon,Thursday,Sandwich,Fast Food,196.77,77,0,UPI,2.8,12,48,230.48,0,0,1,1.7,1
+CUST1542,44,Female,Bangalore,Morning,Tuesday,Misal Pav,Street Food,186.07,25,0,Cash,1.5,41,80,176.44,0,0,0,2.4,0
+CUST1543,18,Male,Kochi,Night,Saturday,Shawarma,Non-Veg,631.18,20,0,Wallet,4.2,18,1,565.73,1,0,0,3.4,0
+CUST1544,56,Female,Pune,Night,Thursday,Shawarma,Non-Veg,541.06,55,1,Debit Card,3.7,22,48,577.3,0,0,1,3.4,0
+CUST1545,43,Male,Mumbai,Night,Monday,Dosa,South Indian,188.31,46,0,Wallet,3.7,2,78,186.03,0,0,0,3.1,0
+CUST1546,58,Female,Coimbatore,Evening,Sunday,Upma,South Indian,513.32,77,1,Wallet,4.2,3,42,574.55,1,0,1,2.7,0
+CUST1547,24,Female,Kochi,Night,Sunday,Paratha,North Indian,202.79,81,1,Wallet,1.1,19,78,236.55,1,0,1,4.2,1
+CUST1548,25,Female,Mysore,Evening,Tuesday,Vada Pav,Street Food,237.65,26,0,UPI,1.6,43,70,268.63,0,1,0,4.6,0
+CUST1549,60,Male,Hyderabad,Morning,Wednesday,Dhokla,Snacks,785.77,77,0,Debit Card,4.5,43,18,745.92,0,0,1,3.6,0
+CUST1550,45,Male,Delhi,Morning,Saturday,Upma,South Indian,151.13,26,0,Wallet,4.7,15,34,180.98,1,0,0,3.3,1
+CUST1551,37,Male,Mumbai,Afternoon,Friday,Samosa,Snacks,222.48,69,0,Debit Card,4.2,38,69,232.9,0,0,1,3.1,0
+CUST1552,47,Female,Hyderabad,Morning,Thursday,Dosa,South Indian,686.0,73,0,Debit Card,1.6,10,38,686.05,0,0,1,3.4,0
+CUST1553,48,Male,Chennai,Afternoon,Sunday,Fried Rice,Chinese,563.66,57,0,Credit Card,4.4,32,38,592.9,1,0,1,3.8,1
+CUST1554,60,Male,Bangalore,Evening,Saturday,Shawarma,Non-Veg,362.98,75,1,Cash,2.6,2,71,374.6,1,0,1,2.1,0
+CUST1555,55,Male,Mysore,Afternoon,Monday,Samosa,Snacks,363.73,32,1,Cash,2.2,46,39,420.27,0,0,0,1.8,0
+CUST1556,54,Male,Hyderabad,Night,Saturday,Dhokla,Snacks,433.79,36,1,UPI,2.4,44,19,363.59,1,0,0,1.7,1
+CUST1557,27,Female,Mysore,Night,Wednesday,Upma,South Indian,175.59,53,1,Credit Card,3.6,16,5,183.16,0,0,1,4.1,0
+CUST1558,59,Female,Chennai,Afternoon,Thursday,Misal Pav,Street Food,527.67,30,0,UPI,3.0,18,81,557.24,0,1,0,1.1,0
+CUST1559,24,Male,Madurai,Afternoon,Wednesday,Shawarma,Non-Veg,864.84,53,1,UPI,2.3,25,62,799.97,0,0,1,2.6,0
+CUST1560,51,Female,Delhi,Morning,Sunday,Wrap,Fast Food,696.7,30,1,Credit Card,4.9,5,67,686.0,1,0,0,1.7,0
+CUST1561,38,Male,Bangalore,Morning,Friday,Biryani,Rice,533.24,26,1,UPI,1.3,3,17,502.56,0,0,0,3.0,0
+CUST1562,60,Male,Mysore,Night,Thursday,Burger,Fast Food,155.92,52,1,Cash,1.6,16,39,132.32,0,1,1,3.8,0
+CUST1563,24,Male,Mumbai,Evening,Friday,Poha,Snacks,213.09,42,1,Wallet,3.2,16,5,231.65,0,0,0,2.1,0
+CUST1564,42,Male,Delhi,Morning,Friday,Paneer Tikka,Veg,142.72,69,1,Credit Card,3.1,26,59,158.28,0,0,1,3.5,0
+CUST1565,59,Male,Hyderabad,Evening,Wednesday,Uttapam,South Indian,358.45,63,0,Wallet,2.0,27,20,321.45,0,0,1,1.5,1
+CUST1566,23,Female,Mysore,Afternoon,Monday,Pav Bhaji,Street Food,226.57,50,0,Cash,4.9,22,35,202.43,0,0,0,2.5,1
+CUST1567,37,Female,Chennai,Morning,Friday,Burger,Fast Food,354.17,51,1,Wallet,1.4,7,68,344.23,0,0,1,1.7,0
+CUST1568,52,Female,Delhi,Evening,Wednesday,Burger,Fast Food,152.16,80,1,Credit Card,1.6,31,76,189.3,0,1,1,1.2,0
+CUST1569,56,Female,Mumbai,Afternoon,Sunday,Uttapam,South Indian,272.55,74,1,Debit Card,4.8,46,59,228.17,1,0,1,2.2,0
+CUST1570,23,Male,Pune,Night,Sunday,Pav Bhaji,Street Food,659.42,22,0,Debit Card,3.2,5,31,761.41,1,0,0,4.2,1
+CUST1571,26,Female,Delhi,Afternoon,Friday,Paratha,North Indian,620.57,83,1,Cash,1.1,32,66,579.59,0,1,1,4.6,0
+CUST1572,33,Male,Delhi,Afternoon,Friday,Uttapam,South Indian,829.37,82,1,Credit Card,1.3,39,58,775.25,0,0,1,3.1,0
+CUST1573,25,Female,Delhi,Afternoon,Thursday,Shawarma,Non-Veg,777.93,30,0,Cash,2.2,44,32,682.21,0,0,0,1.0,0
+CUST1574,59,Male,Delhi,Morning,Wednesday,Pizza,Fast Food,571.04,15,1,Debit Card,2.2,30,80,693.85,0,1,0,1.0,0
+CUST1575,45,Female,Bangalore,Evening,Wednesday,Samosa,Snacks,545.35,67,0,Cash,1.0,13,11,470.37,0,0,1,1.9,0
+CUST1576,52,Female,Pune,Afternoon,Thursday,Dal Makhani,North Indian,545.83,32,0,Cash,1.0,7,57,559.4,0,1,0,1.4,0
+CUST1577,20,Male,Bangalore,Afternoon,Thursday,Samosa,Snacks,904.32,49,0,Cash,3.2,43,26,763.86,0,0,0,2.3,0
+CUST1578,42,Male,Delhi,Evening,Saturday,Sandwich,Fast Food,556.96,59,1,Credit Card,1.2,8,14,654.9,1,1,1,2.7,0
+CUST1579,49,Male,Coimbatore,Evening,Thursday,Pav Bhaji,Street Food,235.41,80,0,Debit Card,4.1,49,55,273.42,0,0,1,5.0,1
+CUST1580,24,Male,Delhi,Afternoon,Thursday,Pizza,Fast Food,464.33,30,0,UPI,2.1,13,76,540.24,0,0,0,4.7,1
+CUST1581,42,Female,Madurai,Night,Monday,Pizza,Fast Food,703.44,43,0,Cash,1.2,34,40,590.11,0,1,0,3.6,1
+CUST1582,44,Male,Pune,Morning,Wednesday,Dal Makhani,North Indian,181.83,56,0,Cash,2.1,21,7,227.23,0,1,1,2.7,1
+CUST1583,24,Male,Kochi,Evening,Wednesday,Dal Makhani,North Indian,544.78,61,1,Debit Card,4.0,44,71,639.32,0,0,1,2.0,1
+CUST1584,26,Male,Madurai,Morning,Monday,Samosa,Snacks,897.32,39,0,Cash,4.7,3,76,777.83,0,1,0,4.8,0
+CUST1585,30,Male,Pune,Evening,Thursday,Dhokla,Snacks,238.92,47,1,Wallet,4.9,3,17,234.19,0,1,0,2.8,0
+CUST1586,50,Male,Delhi,Afternoon,Thursday,Paneer Tikka,Veg,346.48,52,0,Wallet,1.2,11,77,291.9,0,0,1,4.0,0
+CUST1587,50,Female,Mysore,Morning,Monday,Sandwich,Fast Food,345.8,38,0,Wallet,1.9,36,50,380.59,0,0,0,4.5,0
+CUST1588,34,Female,Kochi,Morning,Saturday,Sandwich,Fast Food,608.21,36,0,Wallet,2.0,15,38,595.78,1,0,0,3.6,0
+CUST1589,21,Male,Pune,Afternoon,Wednesday,Idli,South Indian,192.11,62,0,Wallet,2.1,14,69,181.33,0,1,1,2.6,0
+CUST1590,40,Male,Mumbai,Night,Saturday,Butter Chicken,Non-Veg,265.91,83,1,Wallet,1.4,47,36,223.71,1,1,1,4.8,1
+CUST1591,32,Female,Madurai,Night,Tuesday,Wrap,Fast Food,569.59,65,0,Credit Card,3.9,18,27,507.16,0,1,1,2.5,0
+CUST1592,29,Male,Chennai,Night,Tuesday,Shawarma,Non-Veg,663.15,51,0,Credit Card,4.5,37,63,760.35,0,0,1,3.7,1
+CUST1593,59,Female,Bangalore,Morning,Thursday,Paneer Tikka,Veg,215.74,16,1,Cash,2.5,7,68,196.1,0,0,0,4.3,0
+CUST1594,35,Male,Coimbatore,Morning,Tuesday,Idli,South Indian,129.87,28,1,Debit Card,4.4,41,77,109.45,0,0,0,1.8,1
+CUST1595,39,Female,Madurai,Evening,Sunday,Vada Pav,Street Food,149.8,84,0,UPI,1.4,10,32,139.11,1,0,1,1.4,0
+CUST1596,19,Male,Delhi,Morning,Monday,Idli,South Indian,215.79,43,1,Cash,3.7,28,50,203.16,0,1,0,3.0,0
+CUST1597,57,Female,Hyderabad,Evening,Wednesday,Dosa,South Indian,871.66,20,1,Credit Card,2.7,8,47,746.32,0,0,0,3.4,0
+CUST1598,36,Female,Bangalore,Afternoon,Saturday,Paratha,North Indian,789.32,48,1,UPI,4.2,7,35,741.36,1,0,0,4.1,1
+CUST1599,48,Male,Bangalore,Night,Thursday,Samosa,Snacks,435.42,33,0,Credit Card,1.7,8,74,399.22,0,0,0,2.4,0
+CUST1600,58,Female,Kochi,Afternoon,Thursday,Uttapam,South Indian,710.3,85,1,Wallet,3.0,9,84,745.12,0,0,1,2.5,0
+CUST1601,32,Male,Delhi,Morning,Friday,Sandwich,Fast Food,122.16,17,0,Cash,4.8,16,47,102.01,0,0,0,1.2,1
+CUST1602,53,Female,Bangalore,Morning,Thursday,Noodles,Chinese,558.77,32,0,Credit Card,2.5,16,27,679.48,0,0,0,3.8,0
+CUST1603,22,Female,Coimbatore,Night,Monday,Uttapam,South Indian,114.6,25,0,UPI,3.3,39,21,121.13,0,0,0,1.6,1
+CUST1604,37,Female,Bangalore,Morning,Friday,Dhokla,Snacks,434.58,16,0,Credit Card,1.2,27,44,410.78,0,0,0,3.4,1
+CUST1605,47,Female,Bangalore,Afternoon,Thursday,Biryani,Rice,279.95,35,0,UPI,3.1,37,65,314.22,0,1,0,4.0,1
+CUST1606,53,Male,Coimbatore,Evening,Thursday,Pasta,Italian,460.71,66,1,Credit Card,1.2,45,60,434.19,0,0,1,3.6,1
+CUST1607,39,Male,Chennai,Afternoon,Monday,Dosa,South Indian,180.25,42,1,Debit Card,1.8,16,37,213.93,0,0,0,3.6,1
+CUST1608,54,Female,Pune,Afternoon,Friday,Paneer Tikka,Veg,377.02,16,1,Debit Card,4.8,3,7,320.21,0,0,0,2.3,1
+CUST1609,39,Female,Mumbai,Morning,Saturday,Idli,South Indian,191.7,34,0,Cash,2.9,48,65,170.7,1,0,0,2.2,1
+CUST1610,32,Male,Kochi,Evening,Saturday,Paneer Tikka,Veg,215.96,79,1,Wallet,3.6,44,84,198.6,1,0,1,2.8,1
+CUST1611,45,Male,Pune,Night,Friday,Dal Makhani,North Indian,328.09,24,1,Wallet,3.5,46,88,371.34,0,1,0,1.4,1
+CUST1612,23,Female,Pune,Morning,Sunday,Wrap,Fast Food,375.09,35,0,Wallet,2.5,7,59,319.6,1,1,0,1.3,0
+CUST1613,46,Male,Kochi,Afternoon,Thursday,Fried Rice,Chinese,417.65,51,1,Wallet,4.7,8,73,441.78,0,1,1,2.8,0
+CUST1614,44,Female,Madurai,Morning,Wednesday,Chole Bhature,North Indian,154.67,22,1,Credit Card,3.8,17,88,129.87,0,0,0,1.6,1
+CUST1615,22,Male,Delhi,Afternoon,Friday,Burger,Fast Food,534.06,74,1,Cash,1.4,25,60,568.41,0,0,1,3.9,0
+CUST1616,39,Male,Delhi,Afternoon,Thursday,Misal Pav,Street Food,793.14,75,0,Cash,1.2,21,44,797.51,0,0,1,4.8,1
+CUST1617,56,Female,Hyderabad,Night,Friday,Chole Bhature,North Indian,777.63,42,0,UPI,4.8,4,47,652.69,0,0,0,2.1,0
+CUST1618,23,Female,Chennai,Night,Monday,Idli,South Indian,716.94,48,0,UPI,1.4,46,58,709.9,0,0,0,2.4,0
+CUST1619,48,Female,Bangalore,Morning,Wednesday,Pizza,Fast Food,769.51,70,0,Wallet,2.6,35,89,648.7,0,1,1,3.2,0
+CUST1620,57,Male,Hyderabad,Night,Saturday,Paneer Tikka,Veg,929.25,55,0,Cash,4.7,21,86,790.46,1,0,1,4.5,1
+CUST1621,46,Male,Delhi,Afternoon,Friday,Fried Rice,Chinese,564.4,19,0,Credit Card,2.7,41,58,547.24,0,0,0,3.4,1
+CUST1622,18,Female,Hyderabad,Evening,Saturday,Pizza,Fast Food,287.32,30,1,Cash,2.7,24,3,311.36,1,0,0,2.4,1
+CUST1623,29,Female,Mysore,Night,Wednesday,Misal Pav,Street Food,232.33,84,1,Debit Card,4.4,28,48,223.83,0,0,1,3.5,0
+CUST1624,23,Male,Chennai,Morning,Sunday,Paneer Tikka,Veg,189.82,84,0,Cash,3.0,40,53,172.57,1,1,1,3.7,0
+CUST1625,42,Male,Hyderabad,Evening,Sunday,Pasta,Italian,719.65,74,1,Cash,1.0,13,61,765.39,1,0,1,4.1,0
+CUST1626,44,Male,Pune,Evening,Wednesday,Paratha,North Indian,99.59,62,1,Wallet,4.3,1,54,122.87,0,0,1,2.3,0
+CUST1627,30,Female,Delhi,Evening,Friday,Pasta,Italian,470.74,64,1,Credit Card,2.6,4,74,400.37,0,1,1,3.1,0
+CUST1628,25,Female,Chennai,Morning,Sunday,Uttapam,South Indian,841.75,35,1,Credit Card,1.4,49,81,741.67,1,0,0,2.7,0
+CUST1629,52,Male,Madurai,Afternoon,Monday,Idli,South Indian,128.72,73,1,Debit Card,1.7,37,49,117.7,0,0,1,2.2,0
+CUST1630,42,Female,Hyderabad,Morning,Sunday,Dhokla,Snacks,343.37,17,1,Wallet,4.5,43,7,292.48,1,1,0,2.8,1
+CUST1631,29,Male,Chennai,Night,Wednesday,Idli,South Indian,805.36,41,0,Cash,4.2,5,64,691.24,0,0,0,1.3,0
+CUST1632,38,Female,Chennai,Evening,Saturday,Pizza,Fast Food,359.04,87,1,UPI,1.5,11,24,309.13,1,0,1,5.0,1
+CUST1633,51,Female,Madurai,Evening,Friday,Poha,Snacks,531.82,81,1,Credit Card,1.9,8,25,524.28,0,0,1,1.5,0
+CUST1634,26,Female,Mumbai,Night,Tuesday,Idli,South Indian,200.39,85,1,Cash,4.0,18,62,239.47,0,0,1,2.7,0
+CUST1635,35,Female,Hyderabad,Night,Tuesday,Fried Rice,Chinese,678.16,36,1,Cash,2.7,7,75,655.21,0,0,0,2.7,0
+CUST1636,45,Male,Mumbai,Evening,Monday,Poha,Snacks,380.97,23,1,UPI,4.8,37,46,361.77,0,0,0,3.3,1
+CUST1637,29,Female,Mysore,Evening,Thursday,Dal Makhani,North Indian,290.52,62,0,Debit Card,1.5,28,24,350.42,0,0,1,3.8,0
+CUST1638,32,Male,Hyderabad,Morning,Friday,Vada Pav,Street Food,526.94,28,1,Wallet,4.8,25,37,521.26,0,0,0,3.3,0
+CUST1639,30,Male,Delhi,Night,Sunday,Chole Bhature,North Indian,120.77,30,0,Credit Card,3.4,32,64,132.75,1,0,0,1.9,1
+CUST1640,18,Female,Coimbatore,Morning,Sunday,Upma,South Indian,662.36,83,1,UPI,2.3,19,17,689.15,1,1,1,1.3,1
+CUST1641,40,Female,Delhi,Morning,Wednesday,Dhokla,Snacks,640.64,21,0,Cash,3.0,6,72,642.23,0,0,0,4.4,0
+CUST1642,18,Male,Chennai,Evening,Tuesday,Biryani,Rice,766.03,43,0,Credit Card,3.9,7,42,702.97,0,0,0,4.3,0
+CUST1643,20,Male,Coimbatore,Night,Sunday,Uttapam,South Indian,142.12,63,0,Credit Card,4.7,4,39,152.53,1,0,1,1.5,0
+CUST1644,44,Female,Bangalore,Night,Friday,Misal Pav,Street Food,416.94,76,1,Debit Card,2.3,43,16,465.23,0,1,1,1.9,1
+CUST1645,33,Male,Pune,Night,Monday,Uttapam,South Indian,152.27,42,0,Credit Card,2.9,45,10,152.6,0,0,0,1.8,1
+CUST1646,38,Female,Hyderabad,Night,Sunday,Thali,Veg,636.43,28,1,Credit Card,4.7,46,59,558.7,1,0,0,4.9,0
+CUST1647,22,Female,Mysore,Morning,Sunday,Pizza,Fast Food,685.21,88,1,Credit Card,2.8,28,22,580.39,1,0,1,4.0,1
+CUST1648,60,Female,Kochi,Night,Wednesday,Burger,Fast Food,186.51,60,1,Credit Card,2.6,23,34,182.83,0,0,1,3.0,1
+CUST1649,42,Female,Pune,Morning,Monday,Dal Makhani,North Indian,202.52,50,1,Cash,3.1,13,38,232.61,0,0,0,3.7,0
+CUST1650,20,Female,Chennai,Evening,Monday,Pasta,Italian,430.05,66,0,UPI,1.9,16,9,472.49,0,0,1,3.0,1
+CUST1651,56,Female,Hyderabad,Morning,Saturday,Dal Makhani,North Indian,166.19,76,1,Credit Card,1.7,47,1,165.97,1,0,1,1.7,1
+CUST1652,45,Female,Kochi,Night,Monday,Idli,South Indian,901.33,36,1,UPI,3.4,2,23,782.06,0,0,0,3.3,0
+CUST1653,19,Female,Hyderabad,Evening,Monday,Shawarma,Non-Veg,498.32,27,0,Debit Card,2.8,15,68,452.2,0,0,0,5.0,1
+CUST1654,40,Female,Kochi,Morning,Wednesday,Fried Rice,Chinese,803.46,76,0,Wallet,3.9,46,43,723.96,0,0,1,1.6,0
+CUST1655,19,Male,Hyderabad,Evening,Tuesday,Paratha,North Indian,737.37,26,0,Cash,3.6,37,90,781.3,0,0,0,4.5,0
+CUST1656,40,Female,Kochi,Evening,Tuesday,Sandwich,Fast Food,469.58,54,0,Wallet,3.1,26,76,392.11,0,0,1,4.3,1
+CUST1657,36,Male,Kochi,Afternoon,Sunday,Thali,Veg,643.33,34,1,Debit Card,3.5,1,64,749.06,1,0,0,2.2,1
+CUST1658,36,Male,Pune,Evening,Thursday,Biryani,Rice,305.33,15,0,Credit Card,2.4,4,63,314.08,0,0,0,4.1,0
+CUST1659,27,Male,Mysore,Night,Monday,Idli,South Indian,680.62,19,1,Debit Card,2.0,28,75,742.78,0,0,0,2.7,0
+CUST1660,29,Female,Chennai,Evening,Wednesday,Fried Rice,Chinese,567.37,40,0,Cash,3.2,44,42,663.07,0,0,0,2.2,1
+CUST1661,45,Male,Kochi,Night,Tuesday,Wrap,Fast Food,378.75,60,1,Cash,2.9,9,68,409.33,0,0,1,2.8,0
+CUST1662,26,Female,Coimbatore,Night,Thursday,Misal Pav,Street Food,390.18,84,1,Debit Card,1.2,16,75,458.54,0,0,1,1.5,0
+CUST1663,21,Male,Kochi,Evening,Sunday,Misal Pav,Street Food,721.75,57,1,Debit Card,3.3,4,35,680.93,1,0,1,4.5,1
+CUST1664,21,Male,Madurai,Evening,Friday,Paratha,North Indian,585.66,32,0,Credit Card,2.2,34,19,493.43,0,0,0,3.9,0
+CUST1665,22,Male,Kochi,Night,Saturday,Poha,Snacks,721.61,46,0,Cash,1.1,10,78,715.93,1,0,0,2.6,0
+CUST1666,33,Female,Pune,Afternoon,Thursday,Samosa,Snacks,433.16,30,1,UPI,1.7,40,88,407.39,0,1,0,1.7,0
+CUST1667,36,Male,Mysore,Night,Thursday,Pizza,Fast Food,325.02,64,1,UPI,2.9,38,64,357.14,0,0,1,1.6,0
+CUST1668,37,Male,Chennai,Night,Thursday,Thali,Veg,760.03,20,1,Debit Card,4.9,42,84,725.25,0,0,0,4.5,1
+CUST1669,50,Male,Coimbatore,Afternoon,Wednesday,Burger,Fast Food,308.13,34,0,Wallet,2.4,23,68,373.44,0,0,0,2.1,0
+CUST1670,59,Female,Pune,Evening,Monday,Samosa,Snacks,457.08,79,1,Wallet,2.0,25,61,524.09,0,1,1,3.4,0
+CUST1671,20,Male,Madurai,Afternoon,Sunday,Poha,Snacks,279.52,78,1,Cash,2.3,47,21,262.19,1,0,1,4.9,0
+CUST1672,42,Female,Hyderabad,Morning,Tuesday,Dosa,South Indian,446.86,24,1,Debit Card,3.4,5,8,528.33,0,0,0,4.7,1
+CUST1673,54,Male,Kochi,Afternoon,Tuesday,Samosa,Snacks,475.52,43,0,Credit Card,2.7,13,33,443.77,0,1,0,1.3,1
+CUST1674,18,Female,Chennai,Afternoon,Monday,Pizza,Fast Food,570.39,58,0,Wallet,3.0,50,53,497.81,0,1,1,3.3,0
+CUST1675,26,Male,Mumbai,Morning,Friday,Dal Makhani,North Indian,618.28,87,0,Wallet,2.2,29,55,537.83,0,1,1,3.0,1
+CUST1676,36,Female,Mysore,Evening,Monday,Chole Bhature,North Indian,169.5,51,0,Wallet,2.0,25,46,147.57,0,0,1,2.6,1
+CUST1677,34,Male,Chennai,Evening,Thursday,Thali,Veg,347.66,22,0,Wallet,4.3,3,44,394.98,0,1,0,4.7,0
+CUST1678,54,Male,Coimbatore,Evening,Thursday,Pasta,Italian,794.97,25,1,Cash,4.8,23,10,764.94,0,0,0,3.9,1
+CUST1679,45,Female,Kochi,Morning,Tuesday,Sandwich,Fast Food,94.55,40,1,Cash,3.7,20,30,115.01,0,0,0,3.2,1
+CUST1680,45,Male,Delhi,Morning,Tuesday,Uttapam,South Indian,191.04,62,0,Debit Card,2.7,8,57,182.59,0,0,1,2.0,0
+CUST1681,52,Male,Coimbatore,Evening,Thursday,Pasta,Italian,555.57,31,1,Debit Card,1.2,1,32,668.84,0,0,0,3.4,0
+CUST1682,60,Male,Pune,Afternoon,Friday,Idli,South Indian,180.37,41,1,Debit Card,4.6,43,10,153.46,0,0,0,2.8,1
+CUST1683,59,Male,Mumbai,Night,Friday,Misal Pav,Street Food,328.55,28,0,Cash,3.8,34,35,323.2,0,0,0,2.1,1
+CUST1684,53,Male,Bangalore,Night,Tuesday,Sandwich,Fast Food,677.4,19,1,Cash,3.6,8,48,607.44,0,0,0,4.8,1
+CUST1685,37,Male,Coimbatore,Afternoon,Wednesday,Fried Rice,Chinese,665.79,17,1,Cash,2.8,4,36,698.2,0,0,0,1.8,1
+CUST1686,20,Female,Delhi,Morning,Monday,Wrap,Fast Food,586.98,48,1,Wallet,1.9,2,78,628.13,0,0,0,2.4,0
+CUST1687,21,Male,Delhi,Evening,Sunday,Pav Bhaji,Street Food,899.37,51,1,Wallet,2.9,36,50,766.73,1,0,1,1.7,0
+CUST1688,35,Male,Hyderabad,Evening,Monday,Idli,South Indian,315.81,19,1,Debit Card,2.1,16,70,307.08,0,0,0,4.1,0
+CUST1689,60,Female,Madurai,Afternoon,Monday,Biryani,Rice,331.37,16,1,Debit Card,2.9,17,23,410.67,0,0,0,2.6,0
+CUST1690,22,Female,Chennai,Morning,Friday,Fried Rice,Chinese,579.22,78,0,Credit Card,1.6,12,34,636.18,0,0,1,1.9,0
+CUST1691,55,Female,Bangalore,Evening,Friday,Paratha,North Indian,496.37,48,1,UPI,3.7,3,71,602.15,0,1,0,3.2,1
+CUST1692,46,Male,Hyderabad,Night,Monday,Dal Makhani,North Indian,247.36,62,1,Cash,1.3,33,10,265.89,0,0,1,4.5,1
+CUST1693,44,Female,Mumbai,Morning,Sunday,Poha,Snacks,462.6,20,0,Credit Card,4.6,31,38,535.34,1,0,0,1.4,1
+CUST1694,50,Female,Mumbai,Afternoon,Saturday,Sandwich,Fast Food,554.09,34,0,UPI,4.8,14,49,681.51,1,0,0,3.3,0
+CUST1695,25,Male,Mysore,Afternoon,Thursday,Dhokla,Snacks,566.01,55,0,Wallet,2.2,39,61,561.44,0,0,1,2.3,0
+CUST1696,25,Male,Mumbai,Afternoon,Thursday,Pasta,Italian,332.4,79,0,Debit Card,3.6,29,53,353.32,0,0,1,2.8,0
+CUST1697,44,Male,Madurai,Afternoon,Friday,Idli,South Indian,615.46,30,0,Cash,3.0,39,34,657.1,0,0,0,3.3,0
+CUST1698,25,Female,Hyderabad,Morning,Thursday,Burger,Fast Food,590.76,27,0,UPI,4.3,17,71,597.97,0,0,0,3.8,0
+CUST1699,42,Female,Bangalore,Morning,Sunday,Sandwich,Fast Food,390.31,52,0,Debit Card,3.4,23,17,381.62,1,0,1,5.0,1
+CUST1700,45,Female,Mumbai,Morning,Thursday,Vada Pav,Street Food,645.18,90,1,Wallet,1.3,49,62,590.08,0,0,1,3.4,0
+CUST1701,50,Female,Kochi,Night,Wednesday,Samosa,Snacks,261.88,21,1,Wallet,3.3,50,13,262.58,0,0,0,2.1,1
+CUST1702,31,Female,Bangalore,Evening,Monday,Idli,South Indian,525.82,27,0,Credit Card,1.5,34,36,502.6,0,1,0,2.9,1
+CUST1703,24,Male,Bangalore,Morning,Wednesday,Noodles,Chinese,175.4,80,1,UPI,3.4,43,36,198.7,0,1,1,4.8,0
+CUST1704,19,Female,Hyderabad,Morning,Thursday,Biryani,Rice,780.87,71,1,Cash,2.2,14,37,759.26,0,1,1,3.9,0
+CUST1705,23,Male,Chennai,Evening,Thursday,Vada Pav,Street Food,170.9,25,1,Credit Card,3.9,18,86,181.52,0,0,0,1.6,1
+CUST1706,22,Female,Kochi,Morning,Saturday,Upma,South Indian,184.28,81,0,Wallet,3.6,3,56,170.31,1,0,1,4.8,0
+CUST1707,32,Male,Hyderabad,Morning,Friday,Idli,South Indian,231.86,78,0,Credit Card,3.5,17,61,206.0,0,0,1,4.8,0
+CUST1708,53,Male,Hyderabad,Night,Thursday,Biryani,Rice,136.73,63,1,Credit Card,3.6,46,23,127.17,0,0,1,3.1,0
+CUST1709,49,Female,Pune,Night,Wednesday,Pasta,Italian,441.08,43,0,Debit Card,2.7,39,46,480.39,0,0,0,2.3,0
+CUST1710,60,Male,Chennai,Afternoon,Thursday,Burger,Fast Food,322.32,76,1,Cash,3.4,23,90,378.66,0,1,1,1.1,1
+CUST1711,38,Female,Hyderabad,Afternoon,Monday,Pav Bhaji,Street Food,435.8,69,0,UPI,2.1,44,41,387.86,0,0,1,2.4,0
+CUST1712,28,Male,Pune,Morning,Thursday,Vada Pav,Street Food,210.41,57,0,Wallet,1.1,50,81,177.22,0,0,1,4.2,1
+CUST1713,22,Male,Mumbai,Afternoon,Sunday,Dal Makhani,North Indian,310.83,35,1,Cash,4.4,34,27,353.47,1,0,0,2.2,1
+CUST1714,33,Male,Mumbai,Evening,Thursday,Chole Bhature,North Indian,635.27,79,0,Cash,1.2,3,3,628.59,0,0,1,2.2,0
+CUST1715,42,Female,Hyderabad,Afternoon,Wednesday,Butter Chicken,Non-Veg,584.24,79,1,Cash,1.1,9,35,703.39,0,0,1,1.4,0
+CUST1716,37,Female,Delhi,Night,Sunday,Pizza,Fast Food,571.34,73,0,Debit Card,4.9,28,66,620.44,1,0,1,2.5,0
+CUST1717,36,Male,Hyderabad,Morning,Friday,Pav Bhaji,Street Food,867.59,62,1,UPI,2.8,25,3,795.21,0,0,1,2.6,1
+CUST1718,37,Female,Mumbai,Morning,Friday,Shawarma,Non-Veg,656.33,36,0,Cash,3.4,10,81,783.07,0,0,0,1.6,0
+CUST1719,32,Male,Kochi,Night,Saturday,Sandwich,Fast Food,255.57,58,1,UPI,2.3,50,64,276.42,1,1,1,4.5,1
+CUST1720,52,Female,Hyderabad,Night,Friday,Misal Pav,Street Food,260.93,76,1,UPI,4.7,21,84,265.02,0,0,1,3.8,1
+CUST1721,28,Male,Coimbatore,Night,Friday,Burger,Fast Food,123.48,36,1,Wallet,2.9,29,15,127.34,0,0,0,2.6,1
+CUST1722,35,Female,Delhi,Evening,Saturday,Noodles,Chinese,428.57,52,1,Credit Card,4.2,40,48,494.67,1,1,1,3.1,1
+CUST1723,26,Male,Kochi,Afternoon,Wednesday,Pizza,Fast Food,103.29,34,1,UPI,2.2,34,61,106.87,0,1,0,1.8,1
+CUST1724,47,Male,Kochi,Night,Monday,Chole Bhature,North Indian,629.08,59,1,Credit Card,2.1,5,45,545.44,0,0,1,3.3,0
+CUST1725,53,Male,Madurai,Night,Thursday,Misal Pav,Street Food,225.77,50,0,Wallet,1.4,5,76,206.7,0,1,0,2.3,0
+CUST1726,57,Female,Madurai,Afternoon,Wednesday,Poha,Snacks,90.94,42,0,Wallet,1.6,14,22,101.87,0,1,0,2.9,1
+CUST1727,46,Female,Chennai,Night,Tuesday,Butter Chicken,Non-Veg,329.01,30,0,Cash,2.5,43,61,328.96,0,0,0,3.8,0
+CUST1728,56,Male,Mysore,Evening,Friday,Chole Bhature,North Indian,741.3,70,1,Cash,3.8,11,82,683.52,0,0,1,3.7,0
+CUST1729,41,Female,Delhi,Afternoon,Wednesday,Upma,South Indian,331.8,86,1,Credit Card,2.5,50,86,342.19,0,0,1,4.7,0
+CUST1730,18,Female,Hyderabad,Evening,Wednesday,Vada Pav,Street Food,860.43,79,1,Wallet,2.1,22,13,737.73,0,0,1,3.6,1
+CUST1731,54,Male,Pune,Morning,Saturday,Fried Rice,Chinese,840.27,77,0,Wallet,4.2,46,61,798.06,1,0,1,2.5,0
+CUST1732,26,Male,Bangalore,Afternoon,Saturday,Uttapam,South Indian,146.89,22,0,Wallet,2.1,27,16,139.23,1,0,0,3.6,0
+CUST1733,28,Female,Mumbai,Evening,Sunday,Paratha,North Indian,729.01,22,0,Wallet,1.6,34,2,758.38,1,1,0,1.3,1
+CUST1734,44,Male,Pune,Morning,Tuesday,Poha,Snacks,325.52,30,0,Wallet,4.3,41,1,317.82,0,0,0,3.3,1
+CUST1735,29,Female,Chennai,Afternoon,Tuesday,Paneer Tikka,Veg,858.83,16,0,Debit Card,2.8,38,81,776.04,0,0,0,2.2,0
+CUST1736,37,Male,Hyderabad,Afternoon,Sunday,Dhokla,Snacks,192.3,55,1,Credit Card,2.1,25,37,224.6,1,0,1,1.7,1
+CUST1737,55,Female,Kochi,Afternoon,Monday,Fried Rice,Chinese,527.57,36,0,Wallet,2.5,23,83,466.13,0,0,0,5.0,1
+CUST1738,50,Female,Pune,Afternoon,Wednesday,Pizza,Fast Food,579.36,74,0,UPI,3.1,6,66,641.39,0,0,1,2.9,0
+CUST1739,55,Male,Mumbai,Morning,Friday,Dal Makhani,North Indian,163.45,16,0,Cash,2.3,21,90,173.23,0,0,0,1.7,0
+CUST1740,19,Female,Bangalore,Evening,Friday,Vada Pav,Street Food,555.61,66,1,Credit Card,2.0,40,59,515.5,0,0,1,3.4,0
+CUST1741,32,Male,Delhi,Evening,Monday,Noodles,Chinese,758.41,66,1,Credit Card,3.0,27,55,641.85,0,1,1,4.5,0
+CUST1742,26,Female,Mysore,Afternoon,Friday,Pizza,Fast Food,350.14,59,1,Credit Card,2.8,4,12,316.49,0,0,1,1.8,1
+CUST1743,31,Female,Pune,Night,Tuesday,Paneer Tikka,Veg,212.5,62,0,Credit Card,2.4,6,32,207.9,0,0,1,3.2,0
+CUST1744,47,Male,Hyderabad,Night,Saturday,Shawarma,Non-Veg,344.32,32,0,Debit Card,4.6,49,13,371.3,1,0,0,3.4,1
+CUST1745,55,Male,Mumbai,Night,Saturday,Shawarma,Non-Veg,200.9,61,0,UPI,3.4,15,78,224.71,1,0,1,4.7,0
+CUST1746,37,Female,Bangalore,Night,Tuesday,Shawarma,Non-Veg,321.62,34,0,Cash,3.7,6,44,368.85,0,0,0,1.1,0
+CUST1747,51,Male,Delhi,Afternoon,Tuesday,Burger,Fast Food,374.27,66,1,UPI,1.6,30,11,342.4,0,0,1,3.3,1
+CUST1748,60,Female,Kochi,Night,Thursday,Biryani,Rice,281.94,29,1,Cash,3.0,28,7,312.07,0,0,0,3.8,0
+CUST1749,45,Female,Mumbai,Night,Sunday,Dosa,South Indian,191.9,90,0,Wallet,4.3,44,11,205.27,1,0,1,2.7,1
+CUST1750,41,Male,Coimbatore,Afternoon,Sunday,Dosa,South Indian,347.86,52,1,UPI,3.2,39,88,358.51,1,0,1,2.2,0
+CUST1751,56,Male,Kochi,Afternoon,Wednesday,Chole Bhature,North Indian,452.3,37,0,UPI,1.5,23,5,471.89,0,0,0,3.5,1
+CUST1752,33,Female,Pune,Evening,Thursday,Dal Makhani,North Indian,267.92,27,0,UPI,2.4,3,10,328.61,0,0,0,2.7,1
+CUST1753,23,Female,Pune,Morning,Saturday,Dhokla,Snacks,598.54,80,1,Credit Card,3.8,8,25,499.63,1,0,1,2.5,0
+CUST1754,29,Female,Delhi,Afternoon,Saturday,Fried Rice,Chinese,126.67,38,1,Debit Card,1.0,33,86,132.02,1,0,0,1.1,1
+CUST1755,58,Female,Bangalore,Night,Wednesday,Fried Rice,Chinese,278.9,43,0,Debit Card,3.9,7,29,257.38,0,0,0,3.4,0
+CUST1756,53,Male,Mumbai,Afternoon,Thursday,Wrap,Fast Food,365.53,34,1,Cash,1.8,22,44,323.75,0,0,0,3.7,1
+CUST1757,23,Female,Coimbatore,Night,Sunday,Paratha,North Indian,173.85,82,0,Debit Card,4.0,36,45,158.16,1,0,1,3.7,1
+CUST1758,54,Female,Madurai,Afternoon,Tuesday,Thali,Veg,571.86,77,1,Cash,4.7,27,3,625.97,0,0,1,2.5,0
+CUST1759,25,Female,Chennai,Night,Thursday,Dosa,South Indian,760.19,66,1,Debit Card,4.0,12,21,636.81,0,0,1,4.6,1
+CUST1760,58,Female,Mumbai,Night,Monday,Upma,South Indian,420.78,66,1,Cash,2.1,33,69,472.76,0,0,1,1.6,0
+CUST1761,39,Female,Delhi,Morning,Monday,Noodles,Chinese,485.43,89,1,Cash,2.6,42,23,578.35,0,0,1,3.5,1
+CUST1762,44,Male,Madurai,Night,Monday,Sandwich,Fast Food,282.58,75,1,Debit Card,1.1,21,79,274.96,0,0,1,3.2,0
+CUST1763,33,Male,Bangalore,Night,Wednesday,Vada Pav,Street Food,298.92,18,0,Cash,2.8,31,26,325.91,0,0,0,5.0,0
+CUST1764,56,Female,Kochi,Night,Saturday,Sandwich,Fast Food,501.9,15,1,Cash,4.5,11,32,423.55,1,0,0,4.4,1
+CUST1765,56,Male,Delhi,Night,Saturday,Fried Rice,Chinese,559.79,65,1,UPI,2.5,29,62,679.43,1,0,1,2.7,1
+CUST1766,25,Male,Bangalore,Evening,Sunday,Fried Rice,Chinese,479.44,46,1,Credit Card,2.1,24,53,559.58,1,1,0,3.6,1
+CUST1767,39,Female,Kochi,Afternoon,Tuesday,Misal Pav,Street Food,324.88,48,1,Wallet,1.1,45,57,331.46,0,0,0,1.6,1
+CUST1768,36,Female,Hyderabad,Afternoon,Friday,Dal Makhani,North Indian,458.51,71,1,Credit Card,4.0,46,21,497.35,0,0,1,1.6,1
+CUST1769,31,Female,Delhi,Afternoon,Saturday,Fried Rice,Chinese,102.56,80,1,Wallet,2.6,10,75,108.45,1,0,1,4.9,0
+CUST1770,42,Female,Madurai,Morning,Wednesday,Sandwich,Fast Food,704.46,76,1,UPI,3.7,42,22,709.55,0,0,1,2.4,0
+CUST1771,25,Male,Hyderabad,Afternoon,Wednesday,Idli,South Indian,491.12,16,1,Wallet,4.6,23,64,421.53,0,0,0,2.5,1
+CUST1772,53,Male,Chennai,Afternoon,Friday,Chole Bhature,North Indian,446.62,47,1,Credit Card,3.8,4,58,496.69,0,0,0,1.9,0
+CUST1773,35,Male,Bangalore,Afternoon,Friday,Butter Chicken,Non-Veg,715.76,31,1,UPI,1.8,48,25,613.34,0,0,0,3.3,0
+CUST1774,21,Female,Kochi,Afternoon,Friday,Dosa,South Indian,201.06,25,1,UPI,3.2,41,10,237.5,0,1,0,3.4,1
+CUST1775,25,Female,Coimbatore,Evening,Thursday,Thali,Veg,265.27,73,1,Debit Card,4.0,50,83,236.36,0,1,1,3.0,1
+CUST1776,59,Female,Mysore,Afternoon,Friday,Shawarma,Non-Veg,249.66,86,1,Cash,1.4,17,69,274.32,0,0,1,3.0,0
+CUST1777,22,Female,Mysore,Afternoon,Thursday,Shawarma,Non-Veg,190.27,58,1,Wallet,4.3,44,39,166.2,0,0,1,4.1,0
+CUST1778,51,Female,Hyderabad,Night,Friday,Noodles,Chinese,323.62,88,1,Debit Card,1.6,7,88,310.04,0,0,1,4.1,0
+CUST1779,51,Female,Madurai,Evening,Tuesday,Paratha,North Indian,725.09,49,0,Debit Card,2.9,42,77,652.12,0,0,0,2.5,1
+CUST1780,45,Female,Mumbai,Afternoon,Wednesday,Dhokla,Snacks,122.27,22,1,Debit Card,3.6,49,54,103.97,0,0,0,4.9,0
+CUST1781,34,Female,Coimbatore,Night,Tuesday,Uttapam,South Indian,363.14,56,1,Credit Card,4.2,24,4,325.29,0,0,1,4.4,1
+CUST1782,55,Female,Hyderabad,Morning,Wednesday,Burger,Fast Food,441.64,77,0,Wallet,3.3,3,85,373.04,0,0,1,1.4,0
+CUST1783,36,Male,Pune,Afternoon,Wednesday,Wrap,Fast Food,594.48,67,1,Credit Card,3.4,31,18,716.59,0,0,1,3.2,0
+CUST1784,34,Female,Mumbai,Night,Friday,Thali,Veg,219.74,55,1,Debit Card,4.6,45,3,198.33,0,0,1,4.0,1
+CUST1785,39,Male,Mumbai,Night,Tuesday,Vada Pav,Street Food,306.36,17,0,Cash,2.7,44,34,278.75,0,0,0,4.2,0
+CUST1786,45,Male,Coimbatore,Morning,Wednesday,Sandwich,Fast Food,651.01,88,0,UPI,3.9,33,42,653.1,0,0,1,4.9,0
+CUST1787,23,Female,Mysore,Afternoon,Sunday,Burger,Fast Food,875.17,70,1,Cash,2.8,40,84,795.06,1,0,1,3.6,1
+CUST1788,45,Male,Madurai,Afternoon,Thursday,Chole Bhature,North Indian,320.79,64,0,Credit Card,2.3,26,74,305.67,0,0,1,2.0,0
+CUST1789,30,Female,Mumbai,Morning,Thursday,Wrap,Fast Food,229.4,41,0,UPI,1.1,46,74,206.82,0,0,0,4.1,0
+CUST1790,32,Male,Chennai,Morning,Sunday,Chole Bhature,North Indian,256.39,44,1,Credit Card,4.1,13,39,214.3,1,0,0,1.5,0
+CUST1791,19,Female,Kochi,Morning,Sunday,Dosa,South Indian,358.5,66,0,Cash,3.4,48,27,366.29,1,1,1,1.4,1
+CUST1792,31,Male,Madurai,Evening,Friday,Dhokla,Snacks,420.39,68,0,UPI,4.2,32,78,350.87,0,0,1,2.9,0
+CUST1793,44,Female,Kochi,Morning,Monday,Biryani,Rice,325.49,23,1,Debit Card,1.9,7,46,352.27,0,0,0,3.6,0
+CUST1794,38,Male,Kochi,Morning,Wednesday,Biryani,Rice,180.15,81,0,Cash,4.0,10,32,224.15,0,0,1,3.4,0
+CUST1795,28,Female,Pune,Morning,Friday,Dal Makhani,North Indian,896.0,38,0,UPI,4.1,12,23,755.4,0,0,0,3.0,1
+CUST1796,19,Female,Mumbai,Afternoon,Friday,Fried Rice,Chinese,142.41,67,0,Cash,4.1,2,61,123.96,0,0,1,1.6,1
+CUST1797,25,Female,Hyderabad,Night,Thursday,Paneer Tikka,Veg,709.57,32,1,UPI,2.2,30,54,699.3,0,1,0,4.6,1
+CUST1798,57,Male,Mumbai,Afternoon,Friday,Paratha,North Indian,711.97,40,0,Wallet,1.5,31,64,624.1,0,0,0,1.9,1
+CUST1799,57,Male,Chennai,Evening,Thursday,Uttapam,South Indian,300.82,53,0,Cash,3.7,16,29,275.47,0,0,1,4.0,1
+CUST1800,20,Female,Delhi,Afternoon,Saturday,Dal Makhani,North Indian,781.76,16,0,UPI,4.3,41,7,655.94,1,0,0,1.6,1
+CUST1801,30,Female,Madurai,Evening,Thursday,Shawarma,Non-Veg,377.65,71,0,Debit Card,3.6,29,28,417.24,0,1,1,2.3,0
+CUST1802,53,Female,Pune,Morning,Sunday,Chole Bhature,North Indian,531.82,81,0,Debit Card,2.7,43,13,567.61,1,1,1,4.9,1
+CUST1803,53,Female,Hyderabad,Afternoon,Sunday,Vada Pav,Street Food,306.88,25,1,Wallet,1.7,9,45,314.92,1,0,0,1.6,0
+CUST1804,51,Male,Coimbatore,Afternoon,Saturday,Pizza,Fast Food,523.68,61,1,Wallet,1.7,37,68,467.53,1,0,1,1.4,1
+CUST1805,27,Female,Madurai,Night,Sunday,Pasta,Italian,159.43,66,0,Wallet,4.9,13,36,134.24,1,1,1,2.9,1
+CUST1806,53,Female,Pune,Afternoon,Monday,Biryani,Rice,426.42,67,0,Cash,4.3,14,79,515.79,0,0,1,2.6,1
+CUST1807,40,Male,Delhi,Afternoon,Friday,Samosa,Snacks,190.49,89,1,Credit Card,1.8,15,36,198.31,0,0,1,3.7,0
+CUST1808,51,Male,Coimbatore,Night,Monday,Upma,South Indian,463.32,71,0,UPI,3.2,50,81,518.91,0,0,1,1.6,0
+CUST1809,34,Male,Mumbai,Morning,Monday,Fried Rice,Chinese,345.34,77,1,Credit Card,3.1,41,60,398.14,0,0,1,5.0,0
+CUST1810,60,Female,Madurai,Evening,Tuesday,Dal Makhani,North Indian,416.99,50,1,Debit Card,4.6,45,56,395.17,0,1,0,2.7,0
+CUST1811,49,Male,Mumbai,Night,Monday,Paneer Tikka,Veg,248.22,49,0,Cash,3.2,38,64,254.97,0,0,0,3.4,0
+CUST1812,59,Male,Delhi,Night,Friday,Butter Chicken,Non-Veg,201.48,61,1,Wallet,2.7,37,13,182.23,0,0,1,3.9,1
+CUST1813,20,Female,Kochi,Night,Friday,Vada Pav,Street Food,460.51,87,0,Debit Card,1.4,41,56,568.35,0,1,1,4.2,0
+CUST1814,40,Male,Pune,Evening,Sunday,Dal Makhani,North Indian,603.07,48,1,Credit Card,1.8,18,58,648.6,1,0,0,4.0,0
+CUST1815,40,Male,Bangalore,Night,Sunday,Shawarma,Non-Veg,186.08,66,0,Cash,3.6,21,40,170.91,1,0,1,1.8,0
+CUST1816,41,Male,Kochi,Afternoon,Wednesday,Dal Makhani,North Indian,97.36,54,1,Wallet,2.2,11,42,111.15,0,1,1,2.6,0
+CUST1817,60,Female,Hyderabad,Evening,Monday,Paneer Tikka,Veg,609.01,65,0,Cash,1.4,17,19,601.12,0,0,1,3.5,0
+CUST1818,33,Male,Mumbai,Afternoon,Thursday,Pasta,Italian,105.4,43,0,Credit Card,2.8,43,36,118.45,0,1,0,1.6,1
+CUST1819,44,Male,Coimbatore,Evening,Thursday,Poha,Snacks,715.97,88,1,Cash,4.0,27,24,693.53,0,1,1,4.2,1
+CUST1820,40,Male,Mumbai,Night,Tuesday,Dal Makhani,North Indian,367.75,46,1,Wallet,1.5,45,18,325.16,0,0,0,3.1,1
+CUST1821,59,Male,Madurai,Afternoon,Saturday,Pasta,Italian,412.27,71,1,Cash,1.3,30,35,501.98,1,0,1,1.1,0
+CUST1822,27,Male,Coimbatore,Night,Thursday,Dal Makhani,North Indian,158.55,87,0,UPI,3.9,44,46,145.79,0,1,1,2.7,0
+CUST1823,37,Female,Bangalore,Evening,Tuesday,Samosa,Snacks,573.93,67,0,Wallet,4.9,22,30,498.9,0,0,1,4.5,0
+CUST1824,25,Male,Coimbatore,Afternoon,Sunday,Uttapam,South Indian,514.23,39,0,Wallet,4.1,40,9,470.84,1,0,0,4.3,1
+CUST1825,24,Female,Kochi,Evening,Monday,Dhokla,Snacks,729.91,67,0,Cash,1.6,37,90,764.32,0,0,1,1.7,0
+CUST1826,49,Male,Bangalore,Morning,Thursday,Uttapam,South Indian,339.34,25,0,UPI,3.1,12,34,381.0,0,1,0,4.5,1
+CUST1827,28,Male,Mysore,Morning,Saturday,Butter Chicken,Non-Veg,98.5,18,1,Wallet,3.3,34,2,103.26,1,0,0,4.8,1
+CUST1828,40,Male,Madurai,Night,Tuesday,Shawarma,Non-Veg,535.18,71,1,Credit Card,3.0,44,20,519.8,0,0,1,1.1,1
+CUST1829,36,Male,Mysore,Evening,Sunday,Dosa,South Indian,227.96,27,1,Wallet,1.6,23,88,226.29,1,1,0,4.8,0
+CUST1830,25,Male,Mysore,Morning,Sunday,Samosa,Snacks,318.89,77,0,Cash,1.2,22,32,355.99,1,0,1,4.7,0
+CUST1831,60,Female,Madurai,Afternoon,Sunday,Dosa,South Indian,508.98,65,1,Credit Card,2.1,34,73,502.56,1,0,1,2.8,1
+CUST1832,49,Male,Delhi,Morning,Thursday,Samosa,Snacks,322.99,64,0,Debit Card,4.1,32,14,325.06,0,0,1,3.1,1
+CUST1833,54,Male,Chennai,Morning,Friday,Noodles,Chinese,625.95,21,1,Cash,1.8,42,41,617.48,0,0,0,4.3,0
+CUST1834,29,Female,Delhi,Morning,Friday,Dhokla,Snacks,116.31,73,1,Credit Card,3.8,44,90,131.3,0,0,1,3.9,0
+CUST1835,42,Male,Madurai,Night,Friday,Upma,South Indian,599.03,45,1,Debit Card,4.9,45,15,747.02,0,0,0,4.3,1
+CUST1836,33,Female,Delhi,Morning,Tuesday,Butter Chicken,Non-Veg,572.04,54,0,Debit Card,2.6,28,88,499.38,0,0,1,2.7,0
+CUST1837,34,Male,Pune,Morning,Sunday,Pizza,Fast Food,406.37,72,0,Credit Card,1.3,41,89,376.83,1,0,1,1.5,0
+CUST1838,28,Female,Kochi,Morning,Tuesday,Paneer Tikka,Veg,384.23,51,1,Debit Card,1.4,44,89,378.74,0,0,1,2.6,0
+CUST1839,30,Male,Hyderabad,Morning,Friday,Paneer Tikka,Veg,361.35,44,0,Cash,1.7,34,5,428.27,0,1,0,2.0,0
+CUST1840,20,Male,Kochi,Evening,Tuesday,Dhokla,Snacks,496.58,16,1,Debit Card,4.4,50,27,607.44,0,0,0,4.7,1
+CUST1841,27,Female,Hyderabad,Night,Monday,Upma,South Indian,270.77,57,1,Cash,1.1,33,9,257.66,0,0,1,1.3,1
+CUST1842,53,Female,Mysore,Evening,Friday,Noodles,Chinese,558.46,83,0,Credit Card,3.9,4,15,579.33,0,0,1,2.5,0
+CUST1843,18,Male,Chennai,Night,Tuesday,Paratha,North Indian,163.5,19,1,UPI,1.1,25,73,183.75,0,0,0,4.7,0
+CUST1844,33,Female,Pune,Evening,Friday,Paratha,North Indian,408.28,73,1,Credit Card,2.8,40,33,341.6,0,0,1,1.9,0
+CUST1845,41,Male,Bangalore,Evening,Wednesday,Samosa,Snacks,197.57,84,1,Cash,1.5,28,39,200.79,0,1,1,1.8,0
+CUST1846,42,Female,Delhi,Afternoon,Saturday,Vada Pav,Street Food,314.93,82,0,Credit Card,3.9,24,44,328.21,1,0,1,4.8,0
+CUST1847,44,Female,Madurai,Night,Thursday,Dal Makhani,North Indian,213.67,28,1,Cash,2.2,42,40,249.46,0,0,0,1.2,1
+CUST1848,51,Female,Mysore,Afternoon,Saturday,Burger,Fast Food,102.98,87,1,Debit Card,4.9,12,57,116.68,1,0,1,3.6,0
+CUST1849,33,Male,Hyderabad,Morning,Thursday,Idli,South Indian,377.01,82,1,UPI,3.7,49,63,321.35,0,0,1,1.3,1
+CUST1850,40,Male,Coimbatore,Night,Sunday,Chole Bhature,North Indian,711.26,23,0,Debit Card,3.3,48,20,770.57,1,0,0,2.9,0
+CUST1851,28,Male,Pune,Evening,Monday,Noodles,Chinese,212.92,67,0,Wallet,3.5,11,54,182.91,0,1,1,3.8,0
+CUST1852,24,Male,Chennai,Afternoon,Tuesday,Paratha,North Indian,426.98,17,1,Debit Card,4.7,9,49,430.97,0,1,0,2.8,1
+CUST1853,39,Male,Kochi,Afternoon,Friday,Paratha,North Indian,235.18,65,1,UPI,5.0,24,9,224.06,0,0,1,4.8,1
+CUST1854,49,Male,Chennai,Morning,Friday,Dal Makhani,North Indian,340.47,47,0,Debit Card,4.9,40,76,392.42,0,1,0,3.0,0
+CUST1855,34,Female,Coimbatore,Afternoon,Tuesday,Upma,South Indian,141.15,73,1,Debit Card,3.2,28,44,128.32,0,0,1,4.5,0
+CUST1856,42,Male,Coimbatore,Night,Friday,Dhokla,Snacks,400.93,49,1,Debit Card,2.5,31,49,371.88,0,0,0,2.6,1
+CUST1857,49,Female,Mumbai,Morning,Wednesday,Dhokla,Snacks,863.2,25,1,Debit Card,4.4,18,11,739.35,0,0,0,1.1,1
+CUST1858,22,Male,Chennai,Morning,Monday,Pasta,Italian,739.07,16,1,Debit Card,4.5,37,31,645.21,0,0,0,1.6,0
+CUST1859,60,Male,Kochi,Afternoon,Sunday,Upma,South Indian,119.19,25,0,UPI,1.0,40,16,139.32,1,0,0,1.8,0
+CUST1860,48,Male,Delhi,Morning,Saturday,Chole Bhature,North Indian,458.04,51,1,Wallet,4.5,46,64,523.82,1,0,1,2.8,0
+CUST1861,52,Male,Chennai,Evening,Tuesday,Burger,Fast Food,491.55,38,1,Credit Card,1.6,45,16,592.01,0,0,0,3.4,0
+CUST1862,40,Male,Pune,Morning,Thursday,Pizza,Fast Food,662.95,47,0,Credit Card,1.3,34,1,558.39,0,0,0,3.0,0
+CUST1863,23,Female,Coimbatore,Morning,Sunday,Poha,Snacks,167.46,61,1,Wallet,3.7,1,87,161.76,1,1,1,3.3,0
+CUST1864,48,Female,Mumbai,Evening,Wednesday,Vada Pav,Street Food,587.06,39,0,Credit Card,1.2,32,39,634.39,0,0,0,2.6,0
+CUST1865,47,Female,Mumbai,Afternoon,Thursday,Samosa,Snacks,588.28,18,1,Debit Card,2.5,10,19,616.5,0,1,0,2.6,1
+CUST1866,31,Male,Bangalore,Evening,Friday,Idli,South Indian,391.14,40,0,Cash,1.6,2,51,430.6,0,1,0,1.9,0
+CUST1867,28,Female,Kochi,Afternoon,Thursday,Pav Bhaji,Street Food,292.62,56,1,Wallet,2.2,43,8,347.36,0,1,1,3.1,1
+CUST1868,37,Male,Hyderabad,Evening,Thursday,Pav Bhaji,Street Food,332.47,30,1,Wallet,2.1,22,81,317.43,0,0,0,4.2,0
+CUST1869,46,Female,Mumbai,Night,Thursday,Thali,Veg,229.48,44,1,Debit Card,3.5,27,32,246.62,0,0,0,4.1,1
+CUST1870,26,Female,Madurai,Night,Saturday,Chole Bhature,North Indian,695.24,90,1,Credit Card,3.0,41,74,779.79,1,0,1,4.6,1
+CUST1871,38,Male,Chennai,Evening,Sunday,Samosa,Snacks,491.77,49,0,Cash,4.1,34,63,423.88,1,0,0,3.8,1
+CUST1872,18,Female,Coimbatore,Afternoon,Tuesday,Shawarma,Non-Veg,375.82,49,1,Cash,4.9,23,80,437.79,0,0,0,4.3,1
+CUST1873,21,Male,Madurai,Afternoon,Monday,Poha,Snacks,332.34,69,1,UPI,2.2,34,65,297.72,0,0,1,1.6,1
+CUST1874,27,Female,Delhi,Afternoon,Wednesday,Paneer Tikka,Veg,507.03,55,0,Debit Card,2.8,41,49,488.69,0,0,1,3.8,0
+CUST1875,19,Male,Bangalore,Night,Tuesday,Thali,Veg,461.26,55,1,Cash,3.2,4,42,486.8,0,0,1,3.6,0
+CUST1876,59,Female,Mumbai,Morning,Sunday,Poha,Snacks,513.55,80,0,Credit Card,3.0,21,73,629.54,1,0,1,1.6,1
+CUST1877,41,Female,Bangalore,Night,Tuesday,Uttapam,South Indian,427.87,78,1,UPI,3.1,22,11,388.85,0,0,1,3.8,0
+CUST1878,34,Male,Chennai,Morning,Thursday,Pizza,Fast Food,564.05,21,1,Credit Card,2.9,16,8,551.33,0,0,0,1.9,1
+CUST1879,42,Female,Bangalore,Morning,Friday,Idli,South Indian,633.9,68,1,UPI,1.8,2,66,635.88,0,0,1,1.8,0
+CUST1880,41,Male,Coimbatore,Afternoon,Saturday,Dal Makhani,North Indian,165.87,51,0,Debit Card,3.0,26,28,206.58,1,0,1,4.3,0
+CUST1881,34,Female,Pune,Morning,Tuesday,Chole Bhature,North Indian,243.27,80,1,Credit Card,1.7,8,84,299.77,0,0,1,2.5,0
+CUST1882,37,Male,Hyderabad,Morning,Sunday,Pizza,Fast Food,289.8,44,1,Debit Card,1.9,38,39,352.66,1,0,0,2.2,1
+CUST1883,42,Female,Bangalore,Afternoon,Tuesday,Chole Bhature,North Indian,451.47,77,1,Wallet,2.1,30,51,521.27,0,0,1,1.3,1
+CUST1884,18,Female,Coimbatore,Afternoon,Friday,Biryani,Rice,449.2,35,0,Debit Card,1.9,1,39,411.54,0,0,0,4.9,0
+CUST1885,19,Female,Mumbai,Morning,Wednesday,Paneer Tikka,Veg,671.25,48,1,Credit Card,1.5,50,5,728.97,0,0,0,4.5,0
+CUST1886,33,Female,Bangalore,Night,Monday,Biryani,Rice,445.12,87,1,Credit Card,1.9,38,89,490.21,0,0,1,3.7,1
+CUST1887,29,Male,Kochi,Evening,Sunday,Pav Bhaji,Street Food,662.47,50,1,Cash,1.8,37,6,559.63,1,0,0,1.1,1
+CUST1888,18,Male,Hyderabad,Morning,Saturday,Pasta,Italian,531.14,44,1,UPI,2.1,37,56,491.26,1,0,0,3.4,1
+CUST1889,41,Male,Kochi,Afternoon,Tuesday,Wrap,Fast Food,298.05,66,0,Debit Card,4.1,21,82,342.75,0,0,1,4.3,0
+CUST1890,45,Male,Kochi,Afternoon,Friday,Paratha,North Indian,671.23,60,1,Cash,4.0,39,33,719.34,0,0,1,4.6,1
+CUST1891,28,Male,Bangalore,Morning,Wednesday,Poha,Snacks,426.28,29,1,Wallet,1.2,14,89,377.45,0,0,0,3.3,1
+CUST1892,39,Female,Mysore,Night,Tuesday,Paratha,North Indian,685.02,85,1,Wallet,3.6,8,42,612.3,0,0,1,1.9,0
+CUST1893,32,Female,Delhi,Night,Sunday,Uttapam,South Indian,636.07,15,1,Wallet,4.2,10,89,726.66,1,1,0,1.6,1
+CUST1894,31,Male,Pune,Night,Sunday,Pasta,Italian,102.25,41,0,UPI,1.3,13,4,111.35,1,0,0,4.8,1
+CUST1895,56,Female,Mumbai,Night,Thursday,Paratha,North Indian,333.99,90,1,Wallet,3.4,22,50,362.44,0,0,1,4.9,0
+CUST1896,42,Male,Mumbai,Night,Wednesday,Biryani,Rice,588.79,77,1,Cash,1.2,28,89,510.99,0,0,1,4.0,1
+CUST1897,58,Male,Pune,Night,Monday,Wrap,Fast Food,559.75,75,0,Debit Card,3.2,30,49,624.34,0,0,1,1.9,0
+CUST1898,19,Female,Coimbatore,Morning,Tuesday,Paratha,North Indian,206.42,87,0,Wallet,3.6,5,65,226.86,0,0,1,2.0,0
+CUST1899,36,Male,Mysore,Night,Tuesday,Shawarma,Non-Veg,505.52,34,1,UPI,1.8,3,38,520.78,0,1,0,2.0,0
+CUST1900,29,Male,Bangalore,Afternoon,Thursday,Misal Pav,Street Food,507.15,71,1,UPI,1.4,22,88,508.5,0,0,1,1.5,0
+CUST1901,41,Female,Madurai,Night,Monday,Thali,Veg,690.01,84,0,Cash,1.1,2,68,728.38,0,0,1,3.2,0
+CUST1902,60,Female,Chennai,Afternoon,Wednesday,Paneer Tikka,Veg,408.25,32,0,Credit Card,1.3,31,52,454.98,0,1,0,3.7,0
+CUST1903,22,Male,Mysore,Night,Friday,Dal Makhani,North Indian,147.75,40,0,Credit Card,4.0,38,53,181.09,0,0,0,1.0,1
+CUST1904,55,Male,Coimbatore,Night,Friday,Dosa,South Indian,290.48,76,1,Credit Card,3.7,20,18,323.67,0,0,1,2.9,1
+CUST1905,22,Male,Delhi,Afternoon,Saturday,Wrap,Fast Food,601.13,23,1,UPI,3.3,43,17,700.49,1,0,0,3.5,1
+CUST1906,21,Female,Mumbai,Afternoon,Sunday,Pasta,Italian,524.31,62,0,Wallet,4.3,3,42,646.44,1,0,1,4.0,1
+CUST1907,58,Male,Madurai,Morning,Thursday,Sandwich,Fast Food,464.35,24,1,UPI,2.7,16,77,464.88,0,0,0,3.8,0
+CUST1908,47,Female,Coimbatore,Afternoon,Wednesday,Dal Makhani,North Indian,611.55,75,1,Cash,4.0,20,69,523.71,0,0,1,2.9,1
+CUST1909,58,Male,Kochi,Evening,Friday,Chole Bhature,North Indian,261.42,51,1,Credit Card,2.3,17,81,287.75,0,0,1,4.6,0
+CUST1910,51,Female,Mumbai,Evening,Tuesday,Noodles,Chinese,553.62,39,1,Credit Card,4.2,18,34,518.43,0,1,0,1.8,0
+CUST1911,47,Male,Mysore,Night,Wednesday,Wrap,Fast Food,482.63,58,0,Cash,2.5,8,38,547.02,0,0,1,2.9,0
+CUST1912,34,Male,Madurai,Evening,Friday,Vada Pav,Street Food,873.82,65,0,Credit Card,4.2,17,16,776.56,0,0,1,4.7,1
+CUST1913,54,Female,Mysore,Evening,Sunday,Thali,Veg,131.78,77,1,Cash,2.7,13,35,135.7,1,0,1,1.5,1
+CUST1914,20,Male,Mumbai,Morning,Sunday,Misal Pav,Street Food,439.11,27,1,Cash,1.8,18,14,483.94,1,1,0,1.0,1
+CUST1915,33,Male,Madurai,Evening,Wednesday,Dhokla,Snacks,575.18,85,0,Credit Card,1.6,15,80,522.56,0,0,1,4.0,1
+CUST1916,28,Male,Delhi,Afternoon,Friday,Pizza,Fast Food,712.76,77,0,Credit Card,4.4,37,79,785.07,0,0,1,2.0,0
+CUST1917,33,Female,Bangalore,Night,Wednesday,Pasta,Italian,800.88,72,0,UPI,4.4,28,75,702.63,0,0,1,3.8,0
+CUST1918,52,Female,Delhi,Night,Sunday,Poha,Snacks,495.5,82,0,UPI,3.0,14,87,444.06,1,0,1,4.4,0
+CUST1919,42,Male,Mumbai,Night,Saturday,Idli,South Indian,237.73,50,0,Debit Card,4.6,26,27,252.55,1,0,0,3.4,1
+CUST1920,22,Female,Coimbatore,Night,Friday,Paratha,North Indian,349.16,63,0,Cash,3.9,46,3,372.21,0,0,1,1.4,1
+CUST1921,34,Female,Hyderabad,Night,Wednesday,Fried Rice,Chinese,262.07,81,1,Credit Card,4.4,11,22,253.4,0,1,1,2.5,0
+CUST1922,53,Male,Chennai,Afternoon,Tuesday,Uttapam,South Indian,421.87,34,0,Cash,2.1,17,11,467.68,0,0,0,1.9,1
+CUST1923,57,Male,Mysore,Afternoon,Tuesday,Paneer Tikka,Veg,744.57,37,0,Cash,4.8,37,84,648.17,0,1,0,1.9,0
+CUST1924,24,Female,Hyderabad,Afternoon,Saturday,Poha,Snacks,184.1,62,1,Credit Card,3.1,12,69,186.9,1,0,1,2.0,1
+CUST1925,19,Male,Bangalore,Evening,Wednesday,Misal Pav,Street Food,214.22,31,0,Wallet,4.3,26,18,216.9,0,0,0,2.8,1
+CUST1926,56,Male,Chennai,Night,Tuesday,Uttapam,South Indian,178.52,82,1,Cash,3.2,5,49,195.13,0,0,1,4.6,0
+CUST1927,43,Female,Mysore,Evening,Sunday,Dal Makhani,North Indian,247.87,31,1,Credit Card,1.3,34,53,216.83,1,0,0,4.4,1
+CUST1928,19,Female,Delhi,Afternoon,Thursday,Samosa,Snacks,554.09,33,1,Wallet,4.2,32,26,625.22,0,0,0,3.6,1
+CUST1929,46,Female,Hyderabad,Afternoon,Monday,Idli,South Indian,420.5,41,1,Cash,4.8,32,52,426.44,0,1,0,4.8,0
+CUST1930,47,Female,Chennai,Night,Wednesday,Noodles,Chinese,141.94,80,1,UPI,4.7,42,56,154.69,0,0,1,1.3,1
+CUST1931,24,Male,Pune,Night,Tuesday,Sandwich,Fast Food,233.83,42,1,Debit Card,1.1,48,72,288.73,0,0,0,2.3,0
+CUST1932,21,Male,Mumbai,Afternoon,Wednesday,Poha,Snacks,405.64,85,1,Wallet,3.0,29,63,403.39,0,0,1,4.7,1
+CUST1933,27,Male,Kochi,Afternoon,Saturday,Dhokla,Snacks,157.56,65,0,UPI,2.2,49,26,165.23,1,0,1,1.8,0
+CUST1934,34,Male,Delhi,Afternoon,Thursday,Idli,South Indian,174.71,76,1,Credit Card,2.9,1,9,214.37,0,0,1,4.7,0
+CUST1935,39,Female,Chennai,Evening,Thursday,Paratha,North Indian,513.59,57,1,Debit Card,3.1,31,34,503.93,0,1,1,4.2,0
+CUST1936,48,Female,Hyderabad,Evening,Sunday,Pasta,Italian,369.1,66,0,Wallet,2.2,22,66,310.4,1,0,1,1.4,1
+CUST1937,27,Male,Hyderabad,Afternoon,Tuesday,Pasta,Italian,438.22,66,1,Debit Card,2.2,45,70,454.09,0,0,1,1.6,0
+CUST1938,21,Female,Chennai,Afternoon,Wednesday,Misal Pav,Street Food,205.6,18,0,Debit Card,1.5,26,56,207.83,0,1,0,2.9,0
+CUST1939,33,Female,Delhi,Morning,Tuesday,Thali,Veg,619.7,56,1,UPI,1.4,16,79,663.17,0,0,1,4.2,1
+CUST1940,59,Male,Mysore,Evening,Thursday,Pav Bhaji,Street Food,349.5,52,1,Debit Card,3.7,4,1,429.85,0,1,1,3.7,1
+CUST1941,55,Male,Bangalore,Evening,Wednesday,Noodles,Chinese,117.08,36,1,Cash,1.4,3,79,100.15,0,0,0,3.5,0
+CUST1942,56,Female,Madurai,Evening,Tuesday,Noodles,Chinese,647.08,78,1,Debit Card,1.1,11,83,643.25,0,0,1,3.7,0
+CUST1943,59,Female,Kochi,Afternoon,Friday,Dal Makhani,North Indian,747.06,56,0,Cash,1.6,27,31,655.98,0,0,1,1.1,1
+CUST1944,26,Male,Chennai,Morning,Monday,Idli,South Indian,277.81,55,1,Cash,2.7,47,10,297.73,0,1,1,4.7,0
+CUST1945,31,Female,Mysore,Evening,Friday,Dhokla,Snacks,339.44,59,0,UPI,4.4,42,5,354.95,0,0,1,2.6,0
+CUST1946,38,Female,Kochi,Afternoon,Thursday,Paratha,North Indian,673.27,55,1,Wallet,4.5,9,42,621.7,0,0,1,1.0,0
+CUST1947,39,Male,Pune,Morning,Monday,Pav Bhaji,Street Food,279.16,50,1,Credit Card,2.7,3,18,268.02,0,0,0,3.5,0
+CUST1948,48,Male,Madurai,Afternoon,Wednesday,Dal Makhani,North Indian,353.88,79,0,Cash,4.6,14,19,332.76,0,0,1,2.7,0
+CUST1949,36,Female,Coimbatore,Afternoon,Saturday,Vada Pav,Street Food,320.48,23,1,Cash,4.7,3,37,332.82,1,0,0,4.7,0
+CUST1950,59,Male,Hyderabad,Night,Wednesday,Vada Pav,Street Food,660.98,48,0,Credit Card,1.2,15,86,733.07,0,0,0,2.0,1
+CUST1951,52,Female,Coimbatore,Afternoon,Sunday,Paneer Tikka,Veg,773.89,54,1,UPI,3.0,2,65,707.98,1,1,1,3.1,0
+CUST1952,39,Male,Chennai,Morning,Thursday,Pasta,Italian,257.96,25,0,Credit Card,4.8,35,84,240.18,0,0,0,1.4,0
+CUST1953,34,Female,Pune,Morning,Saturday,Burger,Fast Food,210.22,27,1,Debit Card,2.2,11,55,242.87,1,0,0,1.3,1
+CUST1954,35,Male,Chennai,Evening,Tuesday,Biryani,Rice,336.33,83,1,UPI,2.9,8,58,336.27,0,0,1,4.1,0
+CUST1955,30,Female,Chennai,Afternoon,Tuesday,Dal Makhani,North Indian,773.15,26,1,Credit Card,1.6,47,3,737.64,0,0,0,3.1,0
+CUST1956,19,Female,Hyderabad,Night,Sunday,Shawarma,Non-Veg,173.36,66,0,Credit Card,3.5,25,56,172.5,1,0,1,4.1,0
+CUST1957,49,Female,Chennai,Evening,Tuesday,Dhokla,Snacks,483.6,20,0,Credit Card,1.0,25,42,549.77,0,1,0,1.1,0
+CUST1958,18,Female,Mumbai,Night,Wednesday,Upma,South Indian,162.53,81,1,UPI,3.4,30,11,193.86,0,0,1,3.0,0
+CUST1959,58,Female,Mumbai,Afternoon,Friday,Dosa,South Indian,461.8,19,1,UPI,4.8,16,40,475.96,0,1,0,3.8,0
+CUST1960,22,Female,Bangalore,Morning,Wednesday,Fried Rice,Chinese,290.58,17,0,Debit Card,2.3,5,64,315.87,0,1,0,4.5,0
+CUST1961,25,Male,Madurai,Evening,Sunday,Poha,Snacks,274.23,88,0,UPI,1.9,17,43,322.82,1,0,1,2.2,0
+CUST1962,54,Female,Mysore,Evening,Sunday,Paneer Tikka,Veg,357.03,20,0,Cash,1.4,36,85,308.28,1,0,0,2.1,1
+CUST1963,48,Male,Chennai,Afternoon,Friday,Dosa,South Indian,323.78,35,1,Wallet,4.6,31,47,384.19,0,0,0,1.3,1
+CUST1964,19,Female,Madurai,Evening,Sunday,Uttapam,South Indian,258.54,80,0,Cash,1.0,14,17,218.56,1,0,1,3.3,0
+CUST1965,45,Male,Hyderabad,Night,Friday,Shawarma,Non-Veg,420.26,52,0,Cash,4.9,40,86,371.91,0,0,1,4.6,1
+CUST1966,44,Female,Hyderabad,Afternoon,Sunday,Poha,Snacks,534.07,66,1,Debit Card,3.8,42,78,448.37,1,1,1,4.3,0
+CUST1967,33,Male,Hyderabad,Afternoon,Saturday,Idli,South Indian,493.87,42,0,UPI,3.3,47,10,578.85,1,0,0,3.9,0
+CUST1968,46,Male,Coimbatore,Evening,Monday,Pav Bhaji,Street Food,745.8,56,1,Cash,3.6,10,83,649.92,0,0,1,2.8,0
+CUST1969,60,Male,Bangalore,Morning,Thursday,Pizza,Fast Food,745.27,47,0,Cash,1.6,32,63,764.4,0,0,0,4.0,0
+CUST1970,27,Female,Hyderabad,Afternoon,Monday,Pav Bhaji,Street Food,320.84,82,0,Cash,2.4,18,23,398.31,0,1,1,2.8,0
+CUST1971,48,Male,Pune,Afternoon,Thursday,Shawarma,Non-Veg,100.1,77,0,Wallet,3.0,29,18,112.0,0,0,1,1.4,0
+CUST1972,60,Female,Mysore,Afternoon,Saturday,Fried Rice,Chinese,117.28,28,0,Debit Card,2.0,48,52,114.21,1,0,0,4.0,0
+CUST1973,51,Male,Mysore,Evening,Friday,Poha,Snacks,628.43,17,0,Wallet,2.7,41,64,784.22,0,0,0,1.0,1
+CUST1974,45,Female,Chennai,Afternoon,Wednesday,Dhokla,Snacks,536.63,87,1,UPI,2.5,45,35,510.33,0,0,1,4.6,1
+CUST1975,52,Female,Mumbai,Morning,Thursday,Dal Makhani,North Indian,411.61,24,0,Credit Card,1.9,32,30,401.58,0,0,0,1.8,0
+CUST1976,53,Female,Chennai,Night,Saturday,Dosa,South Indian,225.45,62,0,Debit Card,1.0,46,18,254.51,1,1,1,1.5,0
+CUST1977,33,Male,Madurai,Morning,Tuesday,Vada Pav,Street Food,663.42,45,0,Debit Card,3.2,6,33,653.77,0,0,0,4.7,0
+CUST1978,50,Male,Hyderabad,Morning,Wednesday,Pav Bhaji,Street Food,107.93,60,1,Wallet,3.8,37,36,100.07,0,0,1,4.0,0
+CUST1979,29,Male,Madurai,Night,Saturday,Biryani,Rice,538.17,41,0,Debit Card,2.8,15,6,612.71,1,0,0,1.9,1
+CUST1980,58,Female,Chennai,Morning,Saturday,Dhokla,Snacks,171.46,35,1,UPI,1.7,44,56,207.75,1,0,0,3.1,0
+CUST1981,31,Male,Delhi,Evening,Monday,Dosa,South Indian,156.86,36,0,Wallet,3.9,10,54,175.91,0,0,0,4.5,1
+CUST1982,46,Female,Madurai,Morning,Saturday,Wrap,Fast Food,670.62,55,0,Credit Card,4.7,12,79,685.68,1,0,1,1.8,1
+CUST1983,25,Male,Mysore,Afternoon,Monday,Vada Pav,Street Food,624.16,29,1,Cash,4.6,4,30,615.9,0,1,0,1.2,1
+CUST1984,50,Male,Hyderabad,Afternoon,Tuesday,Idli,South Indian,455.28,83,0,Debit Card,2.3,16,69,486.59,0,1,1,4.3,1
+CUST1985,32,Male,Kochi,Evening,Tuesday,Pizza,Fast Food,445.27,84,0,Debit Card,2.8,34,19,537.39,0,1,1,5.0,1
+CUST1986,60,Male,Coimbatore,Morning,Monday,Misal Pav,Street Food,137.29,89,0,Credit Card,2.9,47,4,158.54,0,0,1,2.8,0
+CUST1987,56,Male,Mumbai,Evening,Sunday,Butter Chicken,Non-Veg,732.6,29,1,Wallet,3.6,47,20,791.88,1,0,0,2.0,1
+CUST1988,48,Female,Bangalore,Morning,Saturday,Poha,Snacks,612.33,37,1,Debit Card,3.0,32,67,737.18,1,0,0,2.3,1
+CUST1989,56,Male,Mysore,Evening,Thursday,Pav Bhaji,Street Food,254.11,59,1,UPI,2.4,1,85,282.9,0,0,1,3.1,0
+CUST1990,35,Male,Madurai,Morning,Tuesday,Dosa,South Indian,532.8,36,1,Cash,3.9,21,48,562.93,0,0,0,3.5,1
+CUST1991,57,Female,Hyderabad,Morning,Thursday,Pasta,Italian,524.88,82,0,UPI,1.2,40,46,650.57,0,0,1,4.7,0
+CUST1992,51,Male,Pune,Afternoon,Monday,Sandwich,Fast Food,726.68,37,1,Cash,3.0,17,81,613.3,0,1,0,3.1,1
+CUST1993,35,Male,Hyderabad,Evening,Saturday,Sandwich,Fast Food,157.34,52,1,Wallet,3.3,10,87,145.87,1,0,1,2.6,1
+CUST1994,41,Female,Hyderabad,Evening,Sunday,Pav Bhaji,Street Food,351.97,25,1,UPI,4.3,14,14,316.71,1,0,0,4.8,1
+CUST1995,36,Male,Bangalore,Morning,Sunday,Dal Makhani,North Indian,709.73,62,0,Credit Card,2.2,12,52,652.06,1,0,1,3.7,0
+CUST1996,36,Male,Pune,Evening,Sunday,Pav Bhaji,Street Food,579.35,86,1,Wallet,1.7,50,29,611.55,1,0,1,2.3,0
+CUST1997,39,Male,Kochi,Evening,Sunday,Poha,Snacks,655.33,52,0,Credit Card,1.8,19,88,547.36,1,0,1,1.8,0
+CUST1998,32,Male,Madurai,Afternoon,Saturday,Chole Bhature,North Indian,172.84,82,1,UPI,3.2,7,12,166.2,1,0,1,2.0,1
+CUST1999,59,Female,Hyderabad,Night,Tuesday,Shawarma,Non-Veg,819.53,24,1,Wallet,4.0,15,6,717.67,0,0,0,4.0,1
+CUST2000,44,Male,Delhi,Morning,Thursday,Dosa,South Indian,199.49,18,1,Debit Card,4.1,1,24,246.09,0,1,0,3.2,0
+CUST2001,39,Female,Mysore,Afternoon,Tuesday,Biryani,Rice,489.25,30,1,Cash,4.7,41,90,448.15,0,0,0,2.6,0
+CUST2002,56,Male,Mumbai,Night,Monday,Idli,South Indian,563.93,28,1,Credit Card,1.9,8,68,547.5,0,0,0,2.4,1
+CUST2003,28,Male,Bangalore,Morning,Thursday,Misal Pav,Street Food,376.63,72,0,Debit Card,2.7,39,78,454.1,0,0,1,2.0,1
+CUST2004,20,Female,Pune,Morning,Friday,Idli,South Indian,602.71,78,1,Cash,2.7,41,3,644.61,0,0,1,3.1,1
+CUST2005,20,Male,Bangalore,Morning,Sunday,Pav Bhaji,Street Food,679.55,65,1,UPI,4.3,4,67,719.46,1,1,1,2.5,0
+CUST2006,29,Male,Chennai,Night,Saturday,Chole Bhature,North Indian,393.38,80,1,Cash,3.3,17,44,349.06,1,0,1,3.5,0
+CUST2007,51,Female,Mysore,Afternoon,Tuesday,Upma,South Indian,166.88,85,0,Wallet,4.9,19,6,181.08,0,0,1,2.4,1
+CUST2008,20,Male,Mysore,Morning,Friday,Dhokla,Snacks,394.43,21,0,Debit Card,2.8,15,83,362.01,0,0,0,3.4,1
+CUST2009,36,Female,Mumbai,Night,Friday,Thali,Veg,819.25,72,1,Wallet,4.2,37,24,754.47,0,0,1,4.0,0
+CUST2010,54,Female,Madurai,Evening,Thursday,Upma,South Indian,313.97,73,0,Wallet,2.2,50,85,307.49,0,0,1,3.3,0
+CUST2011,24,Female,Madurai,Afternoon,Tuesday,Pasta,Italian,741.18,39,1,Credit Card,1.4,2,65,721.14,0,0,0,2.2,1
+CUST2012,21,Female,Delhi,Night,Friday,Samosa,Snacks,118.76,34,0,UPI,2.8,40,90,116.07,0,0,0,4.9,1
+CUST2013,53,Male,Kochi,Morning,Saturday,Burger,Fast Food,271.59,61,1,Wallet,1.6,34,78,254.28,1,0,1,4.3,0
+CUST2014,25,Male,Coimbatore,Evening,Thursday,Dal Makhani,North Indian,493.55,85,1,Credit Card,2.6,45,73,527.0,0,1,1,3.2,1
+CUST2015,54,Female,Pune,Morning,Sunday,Paneer Tikka,Veg,632.93,42,0,Cash,4.2,23,53,541.25,1,0,0,3.7,0
+CUST2016,38,Female,Bangalore,Evening,Tuesday,Misal Pav,Street Food,242.31,49,0,Credit Card,2.0,49,16,276.35,0,1,0,4.4,1
+CUST2017,48,Male,Coimbatore,Morning,Sunday,Biryani,Rice,570.55,65,1,Cash,1.3,1,1,567.4,1,1,1,1.5,0
+CUST2018,60,Male,Delhi,Morning,Tuesday,Sandwich,Fast Food,763.98,18,0,UPI,2.5,40,43,676.49,0,0,0,3.4,1
+CUST2019,38,Male,Pune,Night,Friday,Upma,South Indian,734.69,81,0,Wallet,4.8,30,53,641.56,0,0,1,3.5,1
+CUST2020,19,Female,Mumbai,Night,Saturday,Pasta,Italian,496.49,22,1,Cash,4.5,29,57,519.18,1,0,0,4.1,1
+CUST2021,53,Male,Bangalore,Morning,Tuesday,Poha,Snacks,686.71,64,1,Credit Card,3.3,48,63,607.49,0,0,1,4.1,1
+CUST2022,22,Male,Delhi,Afternoon,Saturday,Sandwich,Fast Food,349.07,31,1,Debit Card,2.4,13,26,417.71,1,0,0,1.8,0
+CUST2023,23,Female,Delhi,Morning,Thursday,Dosa,South Indian,805.58,36,1,UPI,3.4,1,27,694.68,0,0,0,2.5,1
+CUST2024,60,Female,Delhi,Morning,Sunday,Pasta,Italian,460.15,59,0,Credit Card,1.9,9,60,447.02,1,0,1,4.6,0
+CUST2025,28,Female,Pune,Evening,Friday,Fried Rice,Chinese,646.81,20,1,UPI,2.7,4,19,704.89,0,0,0,5.0,1
+CUST2026,43,Female,Hyderabad,Morning,Wednesday,Paratha,North Indian,870.79,78,1,Credit Card,4.7,35,14,749.38,0,1,1,1.1,1
+CUST2027,29,Male,Chennai,Night,Sunday,Shawarma,Non-Veg,331.47,68,0,Wallet,2.4,41,25,282.77,1,0,1,4.1,0
+CUST2028,32,Male,Kochi,Night,Sunday,Pasta,Italian,240.32,55,1,Debit Card,1.9,8,66,224.05,1,0,1,4.8,1
+CUST2029,43,Male,Madurai,Afternoon,Saturday,Wrap,Fast Food,567.1,78,0,Cash,3.1,30,62,590.08,1,0,1,4.4,1
+CUST2030,60,Male,Coimbatore,Evening,Friday,Samosa,Snacks,503.22,35,0,Cash,3.7,12,29,540.42,0,0,0,1.1,0
+CUST2031,54,Male,Kochi,Night,Saturday,Dosa,South Indian,516.33,37,0,Wallet,1.6,47,10,465.99,1,0,0,4.9,0
+CUST2032,35,Male,Coimbatore,Morning,Friday,Wrap,Fast Food,481.81,84,1,Credit Card,1.5,28,80,526.27,0,0,1,4.4,0
+CUST2033,52,Female,Madurai,Evening,Saturday,Uttapam,South Indian,541.74,52,1,Debit Card,4.5,47,77,601.73,1,0,1,4.4,1
+CUST2034,36,Female,Mysore,Afternoon,Monday,Upma,South Indian,473.86,19,1,Cash,1.4,29,81,481.98,0,0,0,1.9,0
+CUST2035,60,Male,Kochi,Night,Thursday,Samosa,Snacks,396.49,24,1,UPI,3.9,2,79,416.4,0,0,0,3.0,0
+CUST2036,54,Female,Delhi,Morning,Tuesday,Wrap,Fast Food,519.51,31,0,Wallet,1.8,33,64,602.98,0,1,0,4.2,1
+CUST2037,58,Male,Mysore,Evening,Thursday,Biryani,Rice,676.76,61,1,Cash,2.5,24,7,586.85,0,0,1,3.7,0
+CUST2038,52,Male,Coimbatore,Night,Monday,Paratha,North Indian,632.17,38,1,Cash,2.8,50,44,696.74,0,0,0,1.8,1
+CUST2039,58,Male,Madurai,Afternoon,Tuesday,Noodles,Chinese,703.2,65,1,Credit Card,4.5,44,69,617.55,0,0,1,3.2,0
+CUST2040,34,Male,Madurai,Evening,Wednesday,Dosa,South Indian,648.28,58,1,Cash,1.7,44,88,741.2,0,0,1,2.6,0
+CUST2041,32,Female,Bangalore,Night,Friday,Samosa,Snacks,613.54,43,1,Wallet,1.4,34,78,647.18,0,0,0,2.5,1
+CUST2042,53,Female,Kochi,Evening,Wednesday,Sandwich,Fast Food,322.72,51,1,Credit Card,1.0,2,79,324.31,0,1,1,3.5,1
+CUST2043,25,Female,Mysore,Morning,Monday,Thali,Veg,189.45,57,1,Debit Card,4.2,39,62,215.37,0,1,1,4.4,1
+CUST2044,24,Female,Pune,Night,Wednesday,Paneer Tikka,Veg,191.09,61,1,Credit Card,4.3,21,26,175.06,0,0,1,3.9,0
+CUST2045,38,Male,Chennai,Evening,Sunday,Pasta,Italian,325.69,28,0,UPI,1.1,2,80,286.03,1,0,0,1.7,0
+CUST2046,48,Male,Mysore,Evening,Saturday,Dosa,South Indian,506.05,61,0,Wallet,3.1,39,17,630.44,1,0,1,2.6,0
+CUST2047,45,Female,Mumbai,Evening,Sunday,Wrap,Fast Food,728.38,68,1,Cash,3.2,4,42,704.82,1,1,1,2.2,0
+CUST2048,60,Female,Kochi,Evening,Wednesday,Uttapam,South Indian,349.61,61,1,Debit Card,4.2,35,81,337.68,0,0,1,1.7,1
+CUST2049,45,Female,Madurai,Afternoon,Monday,Dosa,South Indian,604.12,20,0,Debit Card,2.5,2,18,752.8,0,1,0,3.3,0
+CUST2050,25,Female,Chennai,Night,Tuesday,Pasta,Italian,228.53,76,0,Credit Card,3.5,21,9,245.84,0,0,1,3.2,1
+CUST2051,51,Female,Chennai,Night,Wednesday,Noodles,Chinese,580.26,33,1,Credit Card,2.7,25,76,533.97,0,0,0,3.9,1
+CUST2052,41,Male,Delhi,Morning,Saturday,Idli,South Indian,291.62,82,0,Credit Card,3.8,24,37,246.41,1,0,1,3.9,1
+CUST2053,59,Male,Chennai,Evening,Tuesday,Idli,South Indian,442.15,16,1,Wallet,2.0,41,40,536.85,0,0,0,3.0,1
+CUST2054,28,Female,Mysore,Evening,Wednesday,Vada Pav,Street Food,633.58,37,1,Debit Card,2.9,26,67,594.32,0,0,0,2.0,0
+CUST2055,42,Male,Mysore,Afternoon,Wednesday,Upma,South Indian,343.35,80,1,Cash,2.5,37,5,327.8,0,0,1,3.9,1
+CUST2056,25,Female,Mysore,Afternoon,Saturday,Burger,Fast Food,372.15,71,1,Credit Card,4.7,12,9,420.02,1,0,1,4.8,0
+CUST2057,54,Male,Mumbai,Evening,Tuesday,Burger,Fast Food,847.7,69,1,Wallet,1.3,48,53,717.09,0,0,1,1.9,0
+CUST2058,33,Male,Hyderabad,Night,Wednesday,Burger,Fast Food,687.1,30,1,Cash,3.9,21,72,757.79,0,0,0,1.9,0
+CUST2059,34,Female,Pune,Night,Monday,Pasta,Italian,575.36,38,1,Wallet,4.3,37,64,527.85,0,0,0,1.0,1
+CUST2060,33,Female,Kochi,Afternoon,Tuesday,Paneer Tikka,Veg,801.99,42,1,Debit Card,1.6,49,68,737.46,0,0,0,1.5,1
+CUST2061,21,Male,Chennai,Night,Sunday,Idli,South Indian,650.92,85,1,Cash,3.1,12,5,718.36,1,0,1,2.4,1
+CUST2062,33,Female,Mumbai,Evening,Friday,Paratha,North Indian,219.98,53,0,Cash,3.6,4,6,241.4,0,0,1,1.4,1
+CUST2063,23,Male,Bangalore,Afternoon,Sunday,Pizza,Fast Food,476.88,90,1,UPI,1.4,50,20,550.04,1,0,1,2.9,0
+CUST2064,30,Male,Mysore,Afternoon,Monday,Pizza,Fast Food,661.88,90,1,Wallet,4.9,37,54,794.52,0,0,1,2.6,0
+CUST2065,47,Female,Bangalore,Afternoon,Tuesday,Dosa,South Indian,167.3,26,0,Cash,2.6,30,85,197.74,0,0,0,4.7,1
+CUST2066,39,Female,Madurai,Night,Monday,Dhokla,Snacks,821.66,42,0,Wallet,1.8,16,26,747.84,0,0,0,2.3,0
+CUST2067,37,Male,Bangalore,Afternoon,Saturday,Vada Pav,Street Food,186.69,17,1,Cash,3.5,10,37,223.3,1,1,0,4.7,0
+CUST2068,27,Female,Madurai,Evening,Wednesday,Paratha,North Indian,126.46,39,1,Debit Card,5.0,25,17,111.98,0,1,0,3.9,0
+CUST2069,31,Female,Chennai,Evening,Saturday,Dhokla,Snacks,574.21,27,0,Cash,1.5,9,89,508.42,1,0,0,1.8,0
+CUST2070,37,Male,Mysore,Night,Friday,Chole Bhature,North Indian,233.68,34,0,Cash,4.7,14,4,281.55,0,0,0,1.5,1
+CUST2071,21,Male,Kochi,Afternoon,Friday,Pasta,Italian,155.58,25,1,Wallet,1.1,39,80,143.06,0,0,0,1.5,0
+CUST2072,34,Male,Mysore,Evening,Monday,Upma,South Indian,488.3,51,0,UPI,1.5,44,81,549.43,0,0,1,4.6,0
+CUST2073,41,Female,Kochi,Afternoon,Sunday,Thali,Veg,142.09,59,0,Cash,4.4,20,80,145.42,1,0,1,2.0,0
+CUST2074,25,Male,Bangalore,Night,Thursday,Fried Rice,Chinese,714.32,80,0,Credit Card,1.1,36,8,638.41,0,0,1,3.2,1
+CUST2075,49,Male,Delhi,Afternoon,Sunday,Fried Rice,Chinese,104.55,27,1,Debit Card,2.8,28,67,129.84,1,1,0,3.4,0
+CUST2076,23,Male,Chennai,Morning,Saturday,Chole Bhature,North Indian,324.51,21,1,Credit Card,2.3,33,6,386.01,1,0,0,4.3,1
+CUST2077,43,Male,Mysore,Night,Thursday,Fried Rice,Chinese,120.41,38,0,Wallet,3.7,8,26,117.35,0,0,0,2.7,0
+CUST2078,53,Male,Pune,Night,Monday,Shawarma,Non-Veg,896.98,40,1,Credit Card,4.3,22,26,799.83,0,0,0,4.7,0
+CUST2079,40,Male,Delhi,Night,Sunday,Pav Bhaji,Street Food,735.87,75,0,UPI,4.9,34,31,681.49,1,0,1,2.7,1
+CUST2080,22,Male,Mumbai,Evening,Friday,Upma,South Indian,546.06,30,1,UPI,1.1,4,58,511.96,0,0,0,3.3,0
+CUST2081,58,Female,Mysore,Morning,Sunday,Paneer Tikka,Veg,342.03,23,0,Credit Card,1.2,37,1,320.53,1,0,0,4.2,1
+CUST2082,51,Female,Madurai,Night,Thursday,Shawarma,Non-Veg,486.89,90,1,UPI,4.3,41,29,553.62,0,0,1,3.4,0
+CUST2083,27,Male,Chennai,Evening,Thursday,Pav Bhaji,Street Food,762.19,88,0,Credit Card,4.3,32,37,766.78,0,1,1,2.7,1
+CUST2084,55,Male,Mysore,Afternoon,Friday,Paratha,North Indian,549.75,48,0,Cash,4.4,40,58,664.91,0,0,0,1.1,1
+CUST2085,28,Male,Mysore,Morning,Sunday,Vada Pav,Street Food,119.53,18,1,Debit Card,1.4,6,53,138.45,1,1,0,1.9,0
+CUST2086,55,Female,Madurai,Evening,Friday,Thali,Veg,154.93,17,1,Wallet,3.0,10,15,158.45,0,0,0,4.7,0
+CUST2087,37,Male,Chennai,Night,Thursday,Wrap,Fast Food,479.15,60,1,Credit Card,3.3,11,16,415.9,0,1,1,4.9,1
+CUST2088,19,Female,Coimbatore,Night,Tuesday,Wrap,Fast Food,364.87,26,1,Credit Card,4.4,35,6,393.15,0,0,0,3.3,1
+CUST2089,23,Male,Delhi,Afternoon,Sunday,Paneer Tikka,Veg,592.73,36,1,Cash,3.2,33,64,572.04,1,0,0,2.9,0
+CUST2090,58,Male,Madurai,Night,Sunday,Paratha,North Indian,456.74,30,0,UPI,4.2,18,6,512.19,1,0,0,1.4,1
+CUST2091,49,Female,Kochi,Night,Saturday,Wrap,Fast Food,433.48,63,0,Cash,3.3,44,89,487.25,1,0,1,1.7,0
+CUST2092,57,Female,Madurai,Afternoon,Saturday,Pav Bhaji,Street Food,248.28,69,0,Cash,3.0,25,70,274.06,1,0,1,1.3,1
+CUST2093,28,Female,Mysore,Afternoon,Monday,Chole Bhature,North Indian,652.54,84,1,UPI,3.0,38,32,677.86,0,0,1,2.1,0
+CUST2094,45,Male,Mysore,Morning,Friday,Pasta,Italian,521.17,82,1,Wallet,1.3,17,51,435.67,0,0,1,3.5,1
+CUST2095,25,Male,Pune,Morning,Tuesday,Paneer Tikka,Veg,653.92,35,1,Credit Card,3.9,23,85,628.84,0,1,0,1.9,1
+CUST2096,33,Male,Delhi,Evening,Wednesday,Biryani,Rice,410.01,57,1,UPI,4.6,17,42,489.41,0,0,1,4.6,1
+CUST2097,57,Male,Pune,Morning,Tuesday,Shawarma,Non-Veg,638.05,52,0,Wallet,2.7,28,41,555.2,0,0,1,2.9,0
+CUST2098,34,Male,Chennai,Evening,Friday,Misal Pav,Street Food,840.14,66,1,Wallet,1.6,35,70,769.5,0,0,1,1.3,0
+CUST2099,38,Male,Mysore,Afternoon,Sunday,Dosa,South Indian,329.4,69,1,Wallet,3.5,26,81,363.57,1,0,1,3.8,0
+CUST2100,50,Female,Madurai,Morning,Thursday,Wrap,Fast Food,667.47,56,0,Debit Card,4.9,37,40,582.08,0,0,1,1.4,0
+CUST2101,48,Female,Madurai,Night,Tuesday,Paratha,North Indian,866.88,20,0,UPI,2.9,16,90,750.12,0,0,0,3.7,1
+CUST2102,43,Male,Madurai,Evening,Sunday,Wrap,Fast Food,326.14,31,0,Wallet,2.0,27,41,273.99,1,0,0,3.4,1
+CUST2103,59,Female,Coimbatore,Evening,Monday,Butter Chicken,Non-Veg,486.4,37,0,Cash,5.0,9,39,471.25,0,0,0,4.1,0
+CUST2104,44,Male,Mysore,Night,Thursday,Poha,Snacks,228.42,54,0,Debit Card,3.0,21,56,283.49,0,0,1,2.4,0
+CUST2105,38,Male,Madurai,Night,Sunday,Vada Pav,Street Food,538.62,31,0,Debit Card,2.0,13,65,663.69,1,1,0,4.5,0
+CUST2106,36,Male,Bangalore,Night,Thursday,Misal Pav,Street Food,565.35,59,0,UPI,1.0,7,51,542.84,0,0,1,1.6,0
+CUST2107,46,Female,Bangalore,Morning,Wednesday,Idli,South Indian,517.25,32,1,Wallet,1.3,31,89,559.65,0,0,0,1.4,1
+CUST2108,50,Female,Chennai,Night,Wednesday,Paneer Tikka,Veg,655.66,15,1,Wallet,1.1,35,67,547.59,0,1,0,3.4,0
+CUST2109,26,Male,Kochi,Evening,Thursday,Uttapam,South Indian,581.67,60,1,UPI,4.7,6,23,504.49,0,1,1,2.8,0
+CUST2110,45,Male,Delhi,Night,Sunday,Fried Rice,Chinese,610.84,82,0,Cash,2.4,10,15,743.67,1,0,1,2.4,0
+CUST2111,53,Female,Delhi,Afternoon,Friday,Misal Pav,Street Food,324.26,80,0,Credit Card,1.5,41,22,357.95,0,0,1,3.0,0
+CUST2112,45,Female,Mumbai,Morning,Wednesday,Misal Pav,Street Food,378.95,58,1,Credit Card,4.4,20,84,357.2,0,0,1,1.4,0
+CUST2113,52,Female,Bangalore,Afternoon,Thursday,Uttapam,South Indian,731.99,72,1,Cash,4.1,44,80,613.41,0,0,1,3.7,0
+CUST2114,53,Female,Bangalore,Morning,Tuesday,Shawarma,Non-Veg,780.94,60,1,Wallet,1.2,44,22,673.75,0,0,1,3.4,0
+CUST2115,58,Male,Hyderabad,Afternoon,Wednesday,Butter Chicken,Non-Veg,587.86,44,0,Wallet,3.0,3,50,526.22,0,0,0,2.1,0
+CUST2116,58,Male,Mumbai,Night,Wednesday,Pasta,Italian,575.71,75,1,Wallet,4.6,33,9,600.61,0,0,1,2.4,1
+CUST2117,34,Female,Pune,Afternoon,Saturday,Fried Rice,Chinese,599.51,83,1,UPI,2.9,28,7,678.1,1,1,1,2.8,0
+CUST2118,60,Female,Chennai,Night,Saturday,Biryani,Rice,444.04,73,1,Wallet,3.6,16,83,517.03,1,0,1,4.2,0
+CUST2119,27,Male,Delhi,Evening,Friday,Thali,Veg,472.36,76,0,Cash,3.7,20,41,436.87,0,0,1,2.5,1
+CUST2120,42,Female,Chennai,Afternoon,Friday,Dhokla,Snacks,169.72,86,1,Wallet,2.8,12,35,192.54,0,0,1,2.0,0
+CUST2121,49,Male,Bangalore,Afternoon,Saturday,Dosa,South Indian,780.85,37,1,Wallet,4.7,26,21,760.59,1,0,0,1.7,1
+CUST2122,18,Male,Chennai,Night,Tuesday,Biryani,Rice,458.22,63,0,UPI,3.0,5,89,465.42,0,0,1,3.9,0
+CUST2123,41,Female,Mysore,Morning,Sunday,Paneer Tikka,Veg,156.06,85,0,Debit Card,3.6,6,37,143.2,1,0,1,3.4,0
+CUST2124,53,Male,Kochi,Afternoon,Thursday,Fried Rice,Chinese,362.91,90,0,UPI,1.1,13,41,316.53,0,0,1,3.9,0
+CUST2125,18,Female,Kochi,Morning,Thursday,Misal Pav,Street Food,793.84,71,1,Debit Card,1.1,18,43,766.75,0,1,1,2.7,0
+CUST2126,18,Female,Delhi,Evening,Wednesday,Pav Bhaji,Street Food,766.36,43,1,UPI,4.2,24,39,707.25,0,0,0,1.4,0
+CUST2127,20,Male,Madurai,Night,Sunday,Fried Rice,Chinese,614.42,85,0,Wallet,1.6,24,72,632.15,1,0,1,1.6,0
+CUST2128,53,Male,Coimbatore,Evening,Tuesday,Sandwich,Fast Food,847.61,77,1,UPI,2.5,31,68,796.5,0,0,1,4.2,0
+CUST2129,47,Female,Mumbai,Afternoon,Sunday,Vada Pav,Street Food,439.16,26,0,Debit Card,2.8,2,89,516.29,1,0,0,2.5,0
+CUST2130,54,Female,Chennai,Night,Sunday,Wrap,Fast Food,612.76,80,0,UPI,2.8,9,10,648.78,1,0,1,2.2,1
+CUST2131,29,Male,Bangalore,Night,Wednesday,Shawarma,Non-Veg,647.56,85,0,UPI,3.4,7,70,571.08,0,0,1,4.8,0
+CUST2132,48,Female,Bangalore,Afternoon,Tuesday,Burger,Fast Food,124.94,48,1,Debit Card,2.1,33,76,152.11,0,0,0,1.4,0
+CUST2133,20,Female,Pune,Morning,Thursday,Dal Makhani,North Indian,214.5,33,0,Debit Card,3.0,28,65,188.49,0,1,0,3.8,1
+CUST2134,39,Female,Coimbatore,Afternoon,Saturday,Paneer Tikka,Veg,372.86,32,0,Cash,5.0,18,7,421.55,1,0,0,4.7,1
+CUST2135,51,Male,Pune,Evening,Monday,Biryani,Rice,277.9,26,0,Cash,1.3,11,89,283.27,0,0,0,1.0,1
+CUST2136,21,Male,Mumbai,Morning,Saturday,Wrap,Fast Food,288.36,37,1,UPI,4.9,8,74,360.26,1,0,0,2.3,1
+CUST2137,46,Male,Coimbatore,Morning,Wednesday,Dhokla,Snacks,194.93,24,1,Wallet,2.3,37,18,239.73,0,0,0,1.0,0
+CUST2138,53,Female,Chennai,Afternoon,Friday,Sandwich,Fast Food,274.01,87,1,Cash,3.4,45,38,258.9,0,0,1,4.5,1
+CUST2139,48,Male,Bangalore,Evening,Wednesday,Poha,Snacks,861.97,80,1,Cash,1.8,27,12,771.54,0,0,1,4.2,1
+CUST2140,27,Female,Chennai,Evening,Wednesday,Butter Chicken,Non-Veg,542.94,38,0,Debit Card,1.9,50,72,564.79,0,0,0,2.8,0
+CUST2141,44,Male,Hyderabad,Evening,Sunday,Chole Bhature,North Indian,765.02,69,1,Wallet,3.2,26,35,785.31,1,1,1,4.6,0
+CUST2142,29,Female,Mysore,Evening,Friday,Pizza,Fast Food,833.52,53,1,Credit Card,3.2,15,49,744.8,0,0,1,2.3,0
+CUST2143,41,Female,Kochi,Morning,Saturday,Fried Rice,Chinese,327.88,65,0,Wallet,1.7,40,43,346.71,1,0,1,3.4,0
+CUST2144,49,Female,Mumbai,Night,Wednesday,Misal Pav,Street Food,588.93,44,0,UPI,5.0,47,4,566.26,0,0,0,4.1,0
+CUST2145,39,Female,Chennai,Evening,Saturday,Poha,Snacks,474.37,37,0,UPI,2.6,46,57,577.38,1,0,0,4.7,1
+CUST2146,18,Male,Pune,Night,Monday,Uttapam,South Indian,264.08,87,0,UPI,1.0,43,18,227.57,0,0,1,4.0,0
+CUST2147,31,Male,Coimbatore,Night,Wednesday,Paneer Tikka,Veg,600.95,71,1,Wallet,2.4,23,84,580.47,0,0,1,2.1,0
+CUST2148,30,Male,Kochi,Morning,Sunday,Dosa,South Indian,569.18,90,1,UPI,4.7,30,77,485.52,1,0,1,1.2,0
+CUST2149,37,Male,Pune,Night,Friday,Paratha,North Indian,616.98,50,0,UPI,4.5,14,89,728.08,0,0,0,1.2,0
+CUST2150,58,Male,Pune,Afternoon,Monday,Paneer Tikka,Veg,351.27,37,1,Debit Card,2.4,15,84,335.77,0,0,0,4.6,0
+CUST2151,22,Male,Mumbai,Night,Monday,Idli,South Indian,796.13,88,0,UPI,2.6,4,53,774.63,0,0,1,4.8,0
+CUST2152,46,Female,Mysore,Afternoon,Monday,Butter Chicken,Non-Veg,746.8,76,1,Credit Card,3.9,17,6,644.81,0,0,1,3.6,0
+CUST2153,41,Male,Pune,Evening,Friday,Noodles,Chinese,368.61,35,0,UPI,1.9,2,1,374.84,0,0,0,4.3,1
+CUST2154,43,Male,Hyderabad,Afternoon,Wednesday,Samosa,Snacks,380.21,89,0,Credit Card,3.6,19,14,421.56,0,0,1,1.9,1
+CUST2155,20,Male,Mumbai,Night,Monday,Dosa,South Indian,562.55,46,0,Wallet,3.2,42,54,687.25,0,0,0,3.0,1
+CUST2156,46,Male,Bangalore,Night,Monday,Dosa,South Indian,683.8,57,1,Cash,2.3,9,79,749.26,0,0,1,2.3,0
+CUST2157,55,Female,Bangalore,Afternoon,Tuesday,Paneer Tikka,Veg,336.13,45,1,Credit Card,4.2,20,22,376.67,0,0,0,2.8,1
+CUST2158,47,Male,Bangalore,Afternoon,Wednesday,Paneer Tikka,Veg,218.93,29,0,Debit Card,4.4,45,77,188.26,0,0,0,3.9,0
+CUST2159,28,Male,Bangalore,Night,Thursday,Pizza,Fast Food,527.87,60,1,Wallet,4.1,42,78,607.89,0,0,1,3.9,0
+CUST2160,25,Female,Madurai,Night,Thursday,Dosa,South Indian,367.23,25,1,Debit Card,3.3,14,69,360.0,0,0,0,3.8,0
+CUST2161,21,Female,Chennai,Afternoon,Friday,Samosa,Snacks,532.99,42,0,Cash,3.4,16,62,474.48,0,0,0,3.0,0
+CUST2162,37,Male,Bangalore,Afternoon,Wednesday,Sandwich,Fast Food,681.46,76,0,UPI,1.7,43,13,796.8,0,0,1,3.5,0
+CUST2163,21,Female,Hyderabad,Morning,Saturday,Idli,South Indian,352.66,42,1,Wallet,4.0,6,36,295.12,1,1,0,2.7,0
+CUST2164,18,Male,Mumbai,Afternoon,Friday,Thali,Veg,522.83,41,1,Debit Card,4.7,48,81,614.35,0,0,0,1.9,1
+CUST2165,26,Male,Kochi,Morning,Wednesday,Shawarma,Non-Veg,491.98,31,1,Cash,2.3,16,48,602.5,0,1,0,2.6,1
+CUST2166,56,Male,Coimbatore,Morning,Sunday,Paratha,North Indian,404.49,89,0,Wallet,1.9,29,59,421.72,1,0,1,3.7,0
+CUST2167,22,Female,Madurai,Morning,Thursday,Paneer Tikka,Veg,576.04,35,1,Wallet,1.9,20,49,705.63,0,0,0,2.1,0
+CUST2168,43,Male,Mysore,Evening,Monday,Fried Rice,Chinese,179.93,30,1,UPI,3.0,10,73,156.81,0,0,0,2.6,0
+CUST2169,20,Female,Delhi,Morning,Thursday,Samosa,Snacks,323.63,88,1,Cash,2.4,15,90,375.8,0,1,1,2.2,1
+CUST2170,45,Female,Pune,Night,Saturday,Noodles,Chinese,348.29,43,1,Debit Card,1.0,13,88,314.32,1,0,0,1.7,1
+CUST2171,25,Male,Bangalore,Evening,Tuesday,Samosa,Snacks,310.91,32,1,Debit Card,4.8,19,19,279.01,0,0,0,2.1,1
+CUST2172,20,Female,Mysore,Morning,Saturday,Sandwich,Fast Food,583.48,67,0,Credit Card,3.9,39,88,532.39,1,1,1,3.6,0
+CUST2173,39,Male,Delhi,Afternoon,Tuesday,Fried Rice,Chinese,907.77,38,1,UPI,2.5,9,37,763.06,0,0,0,1.9,0
+CUST2174,22,Male,Hyderabad,Night,Sunday,Butter Chicken,Non-Veg,701.89,66,0,Debit Card,2.5,46,47,693.84,1,0,1,4.1,1
+CUST2175,47,Female,Madurai,Night,Wednesday,Paratha,North Indian,712.4,57,1,Debit Card,4.9,38,35,605.22,0,0,1,2.5,0
+CUST2176,56,Female,Pune,Morning,Thursday,Samosa,Snacks,224.42,25,0,Debit Card,2.5,5,56,246.04,0,1,0,3.3,0
+CUST2177,39,Male,Madurai,Night,Friday,Noodles,Chinese,480.57,62,1,Cash,2.2,49,52,517.16,0,0,1,1.7,0
+CUST2178,35,Male,Hyderabad,Evening,Thursday,Biryani,Rice,666.63,30,0,Cash,1.5,16,48,643.84,0,1,0,1.2,0
+CUST2179,33,Male,Pune,Night,Friday,Upma,South Indian,287.92,54,0,UPI,2.8,27,15,310.7,0,0,1,1.9,0
+CUST2180,19,Male,Hyderabad,Night,Saturday,Dosa,South Indian,788.77,33,1,UPI,2.5,32,68,675.37,1,1,0,1.4,0
+CUST2181,60,Female,Pune,Night,Tuesday,Chole Bhature,North Indian,468.49,73,0,Cash,1.2,48,23,403.06,0,0,1,1.8,0
+CUST2182,39,Male,Coimbatore,Afternoon,Friday,Uttapam,South Indian,361.56,70,1,Debit Card,2.6,15,57,423.96,0,0,1,2.9,1
+CUST2183,58,Female,Coimbatore,Morning,Sunday,Upma,South Indian,621.09,62,0,Wallet,3.6,10,57,752.7,1,0,1,1.1,0
+CUST2184,22,Female,Kochi,Afternoon,Tuesday,Paratha,North Indian,483.0,39,0,UPI,3.4,12,41,424.18,0,0,0,4.9,0
+CUST2185,51,Male,Chennai,Afternoon,Tuesday,Misal Pav,Street Food,647.14,40,0,Debit Card,2.4,32,22,735.9,0,0,0,3.1,0
+CUST2186,58,Female,Coimbatore,Afternoon,Saturday,Poha,Snacks,179.89,60,1,Credit Card,4.6,16,45,189.47,1,0,1,1.7,0
+CUST2187,51,Male,Kochi,Night,Saturday,Pasta,Italian,350.78,43,1,Credit Card,1.5,1,37,354.51,1,0,0,2.7,0
+CUST2188,21,Female,Coimbatore,Afternoon,Thursday,Shawarma,Non-Veg,241.12,30,1,Credit Card,4.3,3,66,231.21,0,0,0,2.5,1
+CUST2189,40,Male,Kochi,Night,Tuesday,Dosa,South Indian,583.08,26,1,Cash,3.7,36,87,492.15,0,0,0,4.7,0
+CUST2190,30,Female,Mysore,Afternoon,Sunday,Fried Rice,Chinese,169.47,42,1,Credit Card,1.6,29,34,191.72,1,0,0,4.7,1
+CUST2191,27,Female,Chennai,Night,Friday,Misal Pav,Street Food,719.17,38,0,Debit Card,2.6,36,86,700.65,0,0,0,1.7,0
+CUST2192,42,Male,Mumbai,Night,Wednesday,Pizza,Fast Food,633.12,29,1,Debit Card,2.6,41,62,705.15,0,0,0,2.1,0
+CUST2193,53,Female,Coimbatore,Night,Saturday,Shawarma,Non-Veg,518.0,16,1,UPI,1.9,50,16,557.24,1,0,0,1.7,0
+CUST2194,54,Female,Mysore,Evening,Saturday,Noodles,Chinese,342.71,50,1,UPI,2.4,43,47,370.28,1,0,0,3.3,0
+CUST2195,35,Male,Chennai,Morning,Monday,Dal Makhani,North Indian,680.6,57,1,UPI,3.3,5,73,636.5,0,0,1,3.3,0
+CUST2196,49,Female,Hyderabad,Afternoon,Wednesday,Thali,Veg,347.3,32,0,Credit Card,2.7,12,8,434.01,0,0,0,3.7,1
+CUST2197,23,Male,Kochi,Night,Tuesday,Dosa,South Indian,780.28,70,1,Wallet,2.6,20,10,758.56,0,0,1,2.6,0
+CUST2198,45,Female,Mysore,Morning,Tuesday,Shawarma,Non-Veg,162.29,38,0,Cash,3.7,31,30,155.93,0,0,0,2.8,0
+CUST2199,59,Female,Madurai,Morning,Friday,Sandwich,Fast Food,808.52,88,1,Debit Card,1.8,23,31,688.46,0,0,1,3.5,0
+CUST2200,55,Female,Pune,Evening,Monday,Pizza,Fast Food,153.25,30,1,Debit Card,4.4,12,30,187.28,0,1,0,2.9,1
+CUST2201,36,Female,Pune,Night,Saturday,Thali,Veg,97.64,86,1,Debit Card,2.2,1,7,100.83,1,0,1,3.0,1
+CUST2202,23,Female,Kochi,Night,Thursday,Thali,Veg,702.14,19,0,Debit Card,1.1,13,50,723.37,0,1,0,2.0,1
+CUST2203,42,Female,Hyderabad,Afternoon,Tuesday,Shawarma,Non-Veg,629.93,71,0,Wallet,3.6,37,55,531.52,0,0,1,3.3,0
+CUST2204,55,Female,Mumbai,Afternoon,Monday,Pizza,Fast Food,211.92,35,1,Cash,2.7,47,2,225.47,0,0,0,2.7,1
+CUST2205,51,Female,Chennai,Evening,Friday,Chole Bhature,North Indian,314.03,70,0,Debit Card,4.0,40,51,344.08,0,0,1,4.0,1
+CUST2206,57,Male,Pune,Night,Sunday,Paneer Tikka,Veg,776.31,46,1,Debit Card,2.1,26,73,749.6,1,1,0,2.1,0
+CUST2207,60,Male,Pune,Afternoon,Wednesday,Pav Bhaji,Street Food,124.25,68,0,Cash,3.9,10,29,133.42,0,0,1,5.0,0
+CUST2208,55,Female,Mysore,Morning,Sunday,Upma,South Indian,249.72,88,1,UPI,3.8,7,32,210.39,1,1,1,4.4,0
+CUST2209,51,Female,Kochi,Afternoon,Wednesday,Chole Bhature,North Indian,602.77,62,0,Wallet,1.5,13,37,541.21,0,1,1,1.1,1
+CUST2210,37,Female,Pune,Evening,Friday,Fried Rice,Chinese,539.38,21,1,Credit Card,4.6,5,19,606.47,0,0,0,1.4,0
+CUST2211,43,Female,Hyderabad,Night,Sunday,Dhokla,Snacks,348.79,58,1,Cash,4.9,34,77,374.12,1,0,1,4.9,1
+CUST2212,34,Female,Madurai,Evening,Tuesday,Poha,Snacks,250.61,65,0,UPI,1.3,36,39,232.41,0,1,1,1.2,1
+CUST2213,60,Male,Bangalore,Morning,Sunday,Pizza,Fast Food,232.41,38,0,Credit Card,3.6,3,32,236.43,1,0,0,2.2,0
+CUST2214,60,Female,Madurai,Evening,Friday,Pav Bhaji,Street Food,137.2,55,1,Credit Card,3.3,35,4,122.87,0,0,1,2.5,0
+CUST2215,59,Female,Coimbatore,Afternoon,Sunday,Idli,South Indian,131.36,19,0,Debit Card,1.2,29,37,145.09,1,0,0,3.1,0
+CUST2216,53,Female,Mumbai,Afternoon,Tuesday,Butter Chicken,Non-Veg,329.9,58,1,Credit Card,1.8,28,51,336.84,0,0,1,3.1,1
+CUST2217,39,Female,Hyderabad,Night,Tuesday,Biryani,Rice,288.78,44,0,Credit Card,2.0,37,14,250.87,0,0,0,2.8,0
+CUST2218,41,Male,Chennai,Morning,Thursday,Paratha,North Indian,197.68,59,1,Debit Card,2.0,29,55,199.4,0,0,1,1.7,0
+CUST2219,29,Male,Hyderabad,Afternoon,Monday,Butter Chicken,Non-Veg,441.99,77,0,UPI,1.9,48,75,489.29,0,1,1,1.2,0
+CUST2220,19,Male,Kochi,Night,Sunday,Paneer Tikka,Veg,820.22,31,0,Debit Card,1.2,30,21,770.33,1,0,0,4.7,1
+CUST2221,24,Female,Mysore,Afternoon,Saturday,Vada Pav,Street Food,541.92,48,1,Wallet,4.1,42,82,583.69,1,0,0,4.7,1
+CUST2222,46,Male,Mumbai,Evening,Friday,Upma,South Indian,505.56,23,0,Debit Card,3.4,44,61,540.25,0,0,0,2.5,0
+CUST2223,27,Male,Pune,Morning,Wednesday,Uttapam,South Indian,528.55,24,1,UPI,1.5,32,32,539.04,0,1,0,4.9,1
+CUST2224,40,Female,Kochi,Night,Monday,Sandwich,Fast Food,157.48,24,1,UPI,4.5,48,79,135.0,0,0,0,2.2,1
+CUST2225,55,Female,Hyderabad,Night,Tuesday,Poha,Snacks,208.41,29,1,Credit Card,1.7,45,46,224.74,0,0,0,4.8,0
+CUST2226,28,Male,Hyderabad,Evening,Friday,Pasta,Italian,173.06,37,0,Debit Card,3.7,24,38,204.76,0,0,0,3.4,0
+CUST2227,52,Male,Hyderabad,Evening,Saturday,Pizza,Fast Food,299.1,17,0,Wallet,3.0,13,38,306.1,1,0,0,1.0,0
+CUST2228,42,Female,Bangalore,Afternoon,Sunday,Biryani,Rice,588.72,72,1,Wallet,3.8,5,79,636.26,1,0,1,2.6,0
+CUST2229,44,Male,Hyderabad,Afternoon,Friday,Burger,Fast Food,416.32,55,1,Credit Card,4.6,18,24,416.65,0,0,1,1.1,1
+CUST2230,56,Male,Delhi,Evening,Friday,Dal Makhani,North Indian,390.48,35,0,Debit Card,1.5,2,84,358.22,0,0,0,4.7,0
+CUST2231,38,Female,Delhi,Afternoon,Monday,Pizza,Fast Food,567.68,70,0,Credit Card,3.6,49,86,590.79,0,0,1,4.3,0
+CUST2232,39,Female,Bangalore,Afternoon,Thursday,Butter Chicken,Non-Veg,126.98,58,0,Credit Card,3.9,40,66,118.95,0,0,1,3.6,0
+CUST2233,32,Male,Coimbatore,Evening,Wednesday,Butter Chicken,Non-Veg,180.84,27,1,Credit Card,4.1,5,83,158.6,0,0,0,4.0,1
+CUST2234,45,Female,Chennai,Evening,Wednesday,Uttapam,South Indian,729.83,16,0,Wallet,1.4,35,64,794.0,0,0,0,2.0,0
+CUST2235,18,Male,Delhi,Evening,Wednesday,Noodles,Chinese,499.5,78,1,Wallet,2.9,25,23,499.01,0,0,1,3.1,0
+CUST2236,43,Female,Delhi,Afternoon,Thursday,Upma,South Indian,563.43,42,0,Credit Card,1.4,50,16,517.06,0,0,0,3.9,0
+CUST2237,19,Female,Bangalore,Night,Monday,Burger,Fast Food,114.06,47,1,UPI,2.1,45,9,131.83,0,0,0,4.8,0
+CUST2238,25,Male,Madurai,Evening,Sunday,Misal Pav,Street Food,466.26,67,1,Wallet,4.9,31,79,412.56,1,0,1,3.3,0
+CUST2239,53,Male,Bangalore,Morning,Saturday,Sandwich,Fast Food,690.47,17,1,Credit Card,3.8,4,29,712.63,1,0,0,1.0,0
+CUST2240,43,Male,Bangalore,Morning,Wednesday,Wrap,Fast Food,266.23,37,0,Wallet,4.6,7,1,325.24,0,0,0,4.7,1
+CUST2241,28,Male,Bangalore,Afternoon,Sunday,Pav Bhaji,Street Food,408.6,35,1,Cash,4.7,4,58,378.68,1,1,0,1.7,0
+CUST2242,31,Male,Hyderabad,Night,Friday,Sandwich,Fast Food,608.4,58,1,Wallet,4.7,31,53,730.09,0,1,1,1.7,1
+CUST2243,24,Male,Hyderabad,Afternoon,Friday,Pav Bhaji,Street Food,209.03,35,0,Credit Card,3.9,5,25,208.54,0,0,0,1.4,0
+CUST2244,29,Female,Mysore,Night,Tuesday,Dhokla,Snacks,503.31,76,0,UPI,2.6,48,77,609.83,0,0,1,3.0,1
+CUST2245,41,Male,Coimbatore,Morning,Sunday,Pav Bhaji,Street Food,740.35,27,1,Debit Card,2.0,1,82,729.2,1,0,0,3.5,0
+CUST2246,50,Male,Kochi,Night,Monday,Pav Bhaji,Street Food,448.87,46,1,Debit Card,2.4,23,76,393.3,0,0,0,1.7,0
+CUST2247,43,Female,Bangalore,Afternoon,Thursday,Uttapam,South Indian,497.28,27,0,Cash,1.8,49,22,528.14,0,0,0,2.4,1
+CUST2248,18,Female,Pune,Night,Thursday,Paratha,North Indian,743.49,17,1,Cash,1.6,48,39,720.62,0,0,0,2.7,0
+CUST2249,57,Female,Pune,Evening,Sunday,Paneer Tikka,Veg,504.23,73,0,Cash,2.0,32,3,493.71,1,0,1,3.7,0
+CUST2250,50,Male,Pune,Evening,Wednesday,Samosa,Snacks,585.5,74,0,Cash,3.1,39,65,692.89,0,0,1,1.8,0
+CUST2251,36,Male,Mysore,Morning,Monday,Wrap,Fast Food,358.79,36,1,Wallet,4.2,17,38,321.23,0,1,0,2.3,1
+CUST2252,47,Male,Coimbatore,Evening,Thursday,Burger,Fast Food,315.25,22,0,Wallet,1.7,26,52,302.91,0,0,0,2.4,1
+CUST2253,54,Male,Hyderabad,Night,Friday,Biryani,Rice,305.12,84,1,Wallet,3.4,43,6,330.92,0,1,1,2.0,0
+CUST2254,33,Male,Chennai,Night,Wednesday,Wrap,Fast Food,760.06,21,0,UPI,3.7,10,58,651.81,0,0,0,4.0,0
+CUST2255,31,Male,Madurai,Evening,Friday,Misal Pav,Street Food,312.02,87,0,Cash,4.9,23,50,304.95,0,0,1,2.7,0
+CUST2256,19,Male,Mysore,Morning,Thursday,Misal Pav,Street Food,245.68,19,0,Credit Card,2.7,34,61,213.4,0,1,0,1.2,1
+CUST2257,56,Male,Pune,Evening,Wednesday,Noodles,Chinese,273.64,69,1,Cash,4.3,26,62,291.98,0,0,1,1.7,0
+CUST2258,25,Female,Delhi,Afternoon,Sunday,Idli,South Indian,595.3,32,0,Cash,4.1,23,79,518.15,1,0,0,4.8,1
+CUST2259,58,Female,Madurai,Evening,Wednesday,Biryani,Rice,259.37,64,0,Debit Card,3.7,29,4,281.03,0,0,1,2.5,1
+CUST2260,32,Male,Delhi,Afternoon,Tuesday,Chole Bhature,North Indian,368.38,32,0,Debit Card,1.9,21,1,442.37,0,0,0,3.8,0
+CUST2261,43,Male,Madurai,Afternoon,Monday,Butter Chicken,Non-Veg,893.87,23,1,Cash,1.9,43,24,762.55,0,0,0,3.5,0
+CUST2262,59,Male,Bangalore,Evening,Sunday,Pav Bhaji,Street Food,530.52,56,1,Credit Card,1.7,40,45,488.98,1,0,1,1.7,0
+CUST2263,43,Male,Bangalore,Morning,Sunday,Uttapam,South Indian,462.82,72,0,Debit Card,4.7,33,42,442.48,1,0,1,2.5,0
+CUST2264,48,Male,Pune,Evening,Thursday,Vada Pav,Street Food,515.67,33,0,Wallet,3.9,49,47,547.04,0,0,0,1.4,0
+CUST2265,54,Female,Kochi,Morning,Wednesday,Dosa,South Indian,351.14,41,0,Credit Card,3.0,13,34,302.57,0,0,0,1.9,1
+CUST2266,22,Male,Hyderabad,Afternoon,Monday,Pav Bhaji,Street Food,483.58,38,1,UPI,3.1,16,83,464.82,0,1,0,4.2,1
+CUST2267,30,Male,Mumbai,Evening,Thursday,Burger,Fast Food,374.59,23,0,UPI,2.8,19,72,404.36,0,0,0,2.6,0
+CUST2268,50,Male,Hyderabad,Night,Saturday,Chole Bhature,North Indian,417.4,69,1,Credit Card,2.2,7,66,495.17,1,0,1,3.0,0
+CUST2269,55,Female,Kochi,Night,Thursday,Dhokla,Snacks,703.7,65,0,Wallet,3.3,38,9,790.86,0,1,1,3.5,0
+CUST2270,55,Male,Mumbai,Afternoon,Friday,Butter Chicken,Non-Veg,180.82,85,0,Credit Card,3.3,45,5,178.52,0,0,1,4.3,0
+CUST2271,52,Female,Mumbai,Evening,Monday,Burger,Fast Food,277.57,52,0,Wallet,4.1,43,67,303.36,0,0,1,3.5,0
+CUST2272,46,Male,Madurai,Afternoon,Thursday,Dhokla,Snacks,782.24,57,1,Wallet,2.4,36,48,676.72,0,0,1,4.8,0
+CUST2273,46,Female,Madurai,Afternoon,Tuesday,Butter Chicken,Non-Veg,610.08,24,1,Debit Card,3.1,47,69,526.44,0,0,0,3.6,0
+CUST2274,39,Female,Kochi,Night,Thursday,Paneer Tikka,Veg,745.04,41,1,Credit Card,3.1,17,43,667.62,0,0,0,4.9,1
+CUST2275,31,Female,Bangalore,Night,Tuesday,Dhokla,Snacks,587.07,25,1,Wallet,4.9,49,56,694.24,0,0,0,4.3,1
+CUST2276,19,Male,Mumbai,Afternoon,Monday,Thali,Veg,350.13,55,0,Cash,4.7,7,57,427.61,0,1,1,1.9,0
+CUST2277,50,Male,Chennai,Morning,Sunday,Upma,South Indian,621.94,55,0,Cash,1.1,49,60,772.83,1,0,1,1.5,1
+CUST2278,52,Male,Madurai,Morning,Monday,Paneer Tikka,Veg,333.61,55,0,Credit Card,3.9,37,61,315.16,0,0,1,3.3,0
+CUST2279,50,Male,Mumbai,Morning,Sunday,Wrap,Fast Food,379.4,53,0,Cash,1.8,3,37,329.42,1,0,1,4.6,0
+CUST2280,43,Male,Mysore,Morning,Tuesday,Shawarma,Non-Veg,236.67,66,1,Credit Card,2.4,29,11,251.92,0,0,1,3.8,0
+CUST2281,45,Male,Mysore,Night,Sunday,Chole Bhature,North Indian,753.67,46,0,Debit Card,4.4,24,82,768.94,1,1,0,2.0,1
+CUST2282,25,Male,Bangalore,Night,Wednesday,Dal Makhani,North Indian,321.99,20,1,Wallet,4.6,25,38,272.27,0,0,0,2.9,1
+CUST2283,59,Female,Bangalore,Evening,Friday,Wrap,Fast Food,306.08,37,1,Cash,4.2,27,1,340.18,0,0,0,1.3,1
+CUST2284,57,Female,Delhi,Evening,Monday,Paneer Tikka,Veg,676.29,53,1,Debit Card,1.2,21,82,724.15,0,1,1,4.9,1
+CUST2285,31,Male,Mysore,Evening,Monday,Wrap,Fast Food,389.25,32,1,Wallet,4.5,17,19,440.62,0,0,0,3.5,0
+CUST2286,32,Female,Kochi,Morning,Friday,Dosa,South Indian,517.85,20,1,Cash,2.0,14,3,502.74,0,0,0,3.3,1
+CUST2287,57,Female,Mysore,Evening,Sunday,Misal Pav,Street Food,782.05,59,0,Credit Card,4.3,49,35,709.82,1,0,1,3.2,0
+CUST2288,30,Male,Bangalore,Evening,Monday,Shawarma,Non-Veg,786.41,30,1,Cash,4.4,42,55,664.23,0,0,0,4.1,0
+CUST2289,55,Male,Coimbatore,Afternoon,Wednesday,Pizza,Fast Food,240.94,60,1,Credit Card,3.9,33,64,243.88,0,1,1,2.6,0
+CUST2290,32,Male,Kochi,Afternoon,Sunday,Biryani,Rice,452.87,59,0,Cash,4.9,39,2,535.88,1,0,1,3.2,1
+CUST2291,20,Female,Mumbai,Evening,Sunday,Fried Rice,Chinese,793.64,44,1,Wallet,1.1,5,84,693.17,1,0,0,2.8,1
+CUST2292,21,Female,Pune,Afternoon,Wednesday,Misal Pav,Street Food,624.57,87,0,Debit Card,2.5,45,76,687.21,0,0,1,4.4,0
+CUST2293,37,Male,Coimbatore,Night,Thursday,Poha,Snacks,183.02,74,0,Wallet,2.9,41,19,200.94,0,0,1,4.9,0
+CUST2294,41,Male,Madurai,Morning,Tuesday,Pav Bhaji,Street Food,572.97,16,0,Credit Card,1.7,32,39,655.42,0,0,0,1.4,0
+CUST2295,51,Female,Coimbatore,Afternoon,Tuesday,Butter Chicken,Non-Veg,301.01,16,0,Cash,2.8,7,89,367.04,0,0,0,1.2,0
+CUST2296,33,Female,Coimbatore,Evening,Friday,Butter Chicken,Non-Veg,140.73,67,1,Wallet,1.1,27,18,149.05,0,0,1,2.9,0
+CUST2297,26,Female,Coimbatore,Afternoon,Monday,Butter Chicken,Non-Veg,116.37,74,0,UPI,3.6,37,2,118.2,0,0,1,1.6,1
+CUST2298,50,Female,Mysore,Evening,Friday,Samosa,Snacks,319.57,30,0,Debit Card,2.3,5,84,372.89,0,0,0,4.0,0
+CUST2299,22,Female,Kochi,Evening,Friday,Dosa,South Indian,251.23,21,1,Credit Card,4.3,1,59,279.78,0,0,0,2.2,0
+CUST2300,59,Female,Bangalore,Morning,Wednesday,Burger,Fast Food,300.86,90,0,UPI,1.6,1,19,339.62,0,0,1,3.3,0
+CUST2301,19,Male,Kochi,Morning,Tuesday,Shawarma,Non-Veg,414.27,55,0,Credit Card,2.9,44,24,394.47,0,0,1,3.6,0
+CUST2302,26,Female,Pune,Morning,Friday,Dhokla,Snacks,356.99,29,0,Credit Card,1.4,23,89,351.36,0,0,0,2.3,0
+CUST2303,52,Female,Madurai,Night,Tuesday,Paneer Tikka,Veg,312.67,83,1,Debit Card,2.9,49,90,299.88,0,1,1,4.2,0
+CUST2304,47,Female,Mysore,Night,Thursday,Paratha,North Indian,408.59,73,0,Wallet,4.0,4,2,450.14,0,0,1,4.3,0
+CUST2305,49,Female,Chennai,Afternoon,Monday,Thali,Veg,186.63,20,0,Wallet,3.9,40,73,191.44,0,0,0,2.6,0
+CUST2306,32,Female,Bangalore,Night,Sunday,Pizza,Fast Food,414.94,20,1,UPI,1.9,35,35,456.9,1,0,0,2.3,1
+CUST2307,22,Male,Bangalore,Afternoon,Sunday,Uttapam,South Indian,636.73,16,0,Debit Card,1.0,13,63,580.42,1,0,0,4.0,1
+CUST2308,33,Female,Coimbatore,Morning,Friday,Biryani,Rice,433.06,15,0,Wallet,3.3,48,52,417.41,0,0,0,1.5,1
+CUST2309,23,Female,Coimbatore,Night,Friday,Biryani,Rice,184.7,78,0,Cash,4.0,37,81,206.59,0,1,1,4.0,0
+CUST2310,39,Female,Delhi,Morning,Friday,Biryani,Rice,871.4,85,1,Debit Card,2.6,35,11,759.96,0,0,1,1.2,0
+CUST2311,33,Female,Madurai,Morning,Wednesday,Sandwich,Fast Food,544.12,72,0,UPI,3.1,8,13,606.11,0,0,1,2.3,0
+CUST2312,39,Male,Mysore,Morning,Wednesday,Upma,South Indian,714.88,17,0,Debit Card,4.2,49,74,774.0,0,0,0,1.3,1
+CUST2313,46,Female,Hyderabad,Night,Thursday,Fried Rice,Chinese,472.63,89,1,Debit Card,4.5,25,74,525.05,0,0,1,2.8,0
+CUST2314,59,Male,Chennai,Evening,Friday,Butter Chicken,Non-Veg,792.82,34,1,Credit Card,3.1,9,70,737.17,0,0,0,4.9,1
+CUST2315,50,Male,Delhi,Afternoon,Monday,Idli,South Indian,676.45,74,0,Debit Card,3.5,32,34,582.18,0,0,1,2.6,1
+CUST2316,36,Male,Hyderabad,Morning,Thursday,Dal Makhani,North Indian,184.36,32,1,Debit Card,1.4,11,80,166.29,0,0,0,3.7,0
+CUST2317,19,Female,Bangalore,Night,Wednesday,Upma,South Indian,146.36,74,1,Credit Card,1.2,43,51,180.1,0,0,1,2.6,1
+CUST2318,47,Male,Bangalore,Night,Tuesday,Wrap,Fast Food,665.96,37,0,Credit Card,3.3,2,12,606.38,0,0,0,1.3,1
+CUST2319,41,Male,Coimbatore,Evening,Wednesday,Upma,South Indian,376.35,48,0,UPI,4.9,32,55,404.66,0,1,0,3.6,0
+CUST2320,37,Female,Kochi,Evening,Tuesday,Pav Bhaji,Street Food,499.64,15,0,Credit Card,4.9,2,14,535.43,0,1,0,3.0,1
+CUST2321,23,Female,Hyderabad,Afternoon,Friday,Dal Makhani,North Indian,256.8,27,1,Credit Card,4.3,27,69,218.35,0,1,0,2.6,0
+CUST2322,42,Female,Mysore,Night,Sunday,Samosa,Snacks,876.07,50,1,Wallet,4.5,45,52,766.89,1,0,0,4.4,1
+CUST2323,23,Male,Pune,Evening,Wednesday,Poha,Snacks,517.08,19,1,UPI,4.2,38,8,547.38,0,0,0,3.0,1
+CUST2324,35,Male,Pune,Evening,Tuesday,Idli,South Indian,304.9,63,1,UPI,1.6,20,7,315.07,0,0,1,4.2,1
+CUST2325,28,Female,Pune,Morning,Saturday,Poha,Snacks,524.44,66,1,Debit Card,4.2,17,74,649.96,1,0,1,4.1,1
+CUST2326,53,Male,Madurai,Evening,Sunday,Shawarma,Non-Veg,340.04,69,0,Credit Card,2.3,34,19,424.52,1,0,1,3.0,0
+CUST2327,35,Female,Bangalore,Morning,Monday,Dhokla,Snacks,764.98,17,0,UPI,4.3,35,3,795.15,0,0,0,1.7,1
+CUST2328,35,Male,Mumbai,Night,Tuesday,Noodles,Chinese,221.59,66,0,Wallet,4.0,47,24,272.99,0,0,1,1.0,0
+CUST2329,59,Female,Kochi,Morning,Monday,Idli,South Indian,199.52,40,0,Cash,3.2,4,8,241.85,0,0,0,1.3,0
+CUST2330,48,Male,Coimbatore,Night,Tuesday,Biryani,Rice,624.25,27,1,Cash,4.0,16,14,625.15,0,0,0,1.2,1
+CUST2331,40,Male,Delhi,Evening,Sunday,Idli,South Indian,290.05,51,1,Cash,4.3,47,65,280.86,1,1,1,4.5,0
+CUST2332,39,Male,Chennai,Night,Tuesday,Paneer Tikka,Veg,183.07,75,1,Wallet,3.1,22,68,215.95,0,1,1,3.1,1
+CUST2333,21,Male,Bangalore,Night,Thursday,Misal Pav,Street Food,641.72,18,1,Wallet,1.4,30,15,761.85,0,0,0,4.9,1
+CUST2334,55,Female,Hyderabad,Night,Friday,Paratha,North Indian,376.02,40,1,Credit Card,1.2,17,62,443.29,0,1,0,3.2,1
+CUST2335,18,Female,Coimbatore,Evening,Sunday,Burger,Fast Food,707.13,16,0,Debit Card,3.7,23,60,706.99,1,0,0,1.8,0
+CUST2336,25,Female,Hyderabad,Night,Tuesday,Samosa,Snacks,622.38,63,1,Cash,2.0,38,5,652.54,0,0,1,1.1,0
+CUST2337,25,Male,Mumbai,Night,Thursday,Paneer Tikka,Veg,691.27,33,0,UPI,3.9,37,47,587.89,0,0,0,4.6,0
+CUST2338,18,Male,Delhi,Afternoon,Monday,Paneer Tikka,Veg,155.86,81,1,Credit Card,2.1,13,47,132.49,0,0,1,3.8,0
+CUST2339,26,Female,Madurai,Morning,Sunday,Wrap,Fast Food,401.78,16,0,UPI,4.0,35,38,452.37,1,0,0,4.3,1
+CUST2340,22,Female,Hyderabad,Afternoon,Tuesday,Butter Chicken,Non-Veg,688.96,64,1,Cash,3.9,31,47,634.56,0,0,1,1.9,0
+CUST2341,23,Male,Madurai,Afternoon,Tuesday,Chole Bhature,North Indian,94.87,50,1,Cash,2.0,1,42,111.95,0,0,0,3.0,0
+CUST2342,38,Female,Madurai,Night,Sunday,Pav Bhaji,Street Food,368.71,29,0,UPI,4.6,16,71,335.87,1,1,0,2.3,1
+CUST2343,49,Male,Hyderabad,Afternoon,Wednesday,Thali,Veg,267.79,20,1,Wallet,2.8,22,47,281.72,0,0,0,3.9,1
+CUST2344,41,Female,Pune,Morning,Thursday,Noodles,Chinese,348.67,23,1,UPI,2.8,28,60,427.99,0,0,0,4.3,1
+CUST2345,59,Female,Mumbai,Afternoon,Sunday,Samosa,Snacks,622.12,22,0,Cash,2.3,35,83,626.85,1,0,0,3.1,0
+CUST2346,37,Female,Kochi,Night,Sunday,Noodles,Chinese,543.59,35,1,Debit Card,2.0,46,59,570.2,1,0,0,3.7,1
+CUST2347,37,Male,Bangalore,Afternoon,Tuesday,Vada Pav,Street Food,341.8,72,1,Cash,3.7,29,54,400.03,0,0,1,2.9,1
+CUST2348,43,Female,Hyderabad,Night,Tuesday,Chole Bhature,North Indian,205.02,42,1,Cash,3.9,27,89,196.85,0,0,0,3.4,1
+CUST2349,51,Female,Coimbatore,Evening,Friday,Fried Rice,Chinese,216.97,57,1,Credit Card,2.0,38,87,263.63,0,1,1,4.2,0
+CUST2350,54,Female,Madurai,Evening,Tuesday,Misal Pav,Street Food,716.74,72,1,Debit Card,4.1,48,11,769.9,0,0,1,1.8,0
+CUST2351,48,Female,Mumbai,Evening,Thursday,Pav Bhaji,Street Food,294.44,24,1,UPI,2.0,32,44,340.98,0,0,0,1.6,1
+CUST2352,47,Male,Hyderabad,Night,Saturday,Samosa,Snacks,517.16,33,1,UPI,4.0,12,8,594.32,1,1,0,4.3,1
+CUST2353,49,Male,Kochi,Night,Friday,Pav Bhaji,Street Food,128.53,84,0,Debit Card,2.1,28,22,140.04,0,0,1,3.3,0
+CUST2354,55,Male,Mumbai,Morning,Monday,Burger,Fast Food,609.76,18,1,Cash,5.0,14,75,699.53,0,1,0,1.4,0
+CUST2355,49,Male,Pune,Morning,Saturday,Burger,Fast Food,553.55,72,1,UPI,4.7,4,55,482.46,1,0,1,2.6,1
+CUST2356,20,Female,Coimbatore,Afternoon,Saturday,Chole Bhature,North Indian,237.54,73,0,Debit Card,2.5,38,26,246.08,1,0,1,4.4,0
+CUST2357,46,Female,Kochi,Evening,Friday,Burger,Fast Food,92.21,87,0,Cash,4.0,16,72,103.73,0,0,1,2.0,1
+CUST2358,53,Female,Mumbai,Night,Saturday,Poha,Snacks,572.32,43,0,Credit Card,5.0,7,90,522.54,1,0,0,1.7,0
+CUST2359,32,Female,Bangalore,Night,Monday,Thali,Veg,342.59,69,0,Cash,3.9,42,7,308.93,0,1,1,2.6,1
+CUST2360,59,Female,Bangalore,Night,Sunday,Vada Pav,Street Food,463.54,90,0,Cash,3.9,23,27,511.68,1,0,1,2.2,1
+CUST2361,19,Male,Kochi,Afternoon,Sunday,Dal Makhani,North Indian,116.37,28,1,Credit Card,3.4,3,70,107.16,1,0,0,1.7,1
+CUST2362,33,Male,Mumbai,Afternoon,Sunday,Misal Pav,Street Food,558.94,89,0,Credit Card,2.4,18,34,479.55,1,1,1,2.0,1
+CUST2363,27,Female,Bangalore,Evening,Wednesday,Pasta,Italian,405.38,29,1,Credit Card,5.0,42,43,340.84,0,0,0,2.3,0
+CUST2364,50,Female,Coimbatore,Afternoon,Sunday,Pasta,Italian,591.4,46,0,Credit Card,2.2,45,27,536.65,1,0,0,2.6,1
+CUST2365,19,Female,Delhi,Morning,Monday,Idli,South Indian,713.64,31,1,Debit Card,4.0,37,69,799.87,0,1,0,1.6,1
+CUST2366,43,Female,Kochi,Morning,Wednesday,Misal Pav,Street Food,626.11,30,0,Cash,2.6,40,77,530.35,0,0,0,2.9,1
+CUST2367,18,Female,Mumbai,Morning,Tuesday,Fried Rice,Chinese,582.85,26,1,Cash,2.4,12,77,642.41,0,0,0,3.3,1
+CUST2368,48,Female,Kochi,Night,Saturday,Paneer Tikka,Veg,183.88,50,1,Credit Card,3.7,15,52,189.68,1,0,0,2.0,1
+CUST2369,45,Male,Bangalore,Evening,Monday,Uttapam,South Indian,121.88,35,1,Wallet,4.6,29,30,118.51,0,1,0,4.5,1
+CUST2370,40,Male,Hyderabad,Morning,Saturday,Burger,Fast Food,89.59,41,1,Credit Card,1.4,22,46,106.95,1,0,0,2.2,0
+CUST2371,55,Female,Coimbatore,Afternoon,Sunday,Sandwich,Fast Food,294.57,31,0,Debit Card,4.4,41,18,282.65,1,0,0,4.9,1
+CUST2372,38,Male,Hyderabad,Night,Sunday,Uttapam,South Indian,730.61,53,1,Cash,3.0,38,24,615.17,1,0,1,3.0,0
+CUST2373,28,Female,Madurai,Evening,Tuesday,Pizza,Fast Food,367.06,22,0,Cash,3.9,23,13,350.58,0,1,0,4.8,1
+CUST2374,40,Male,Mysore,Afternoon,Saturday,Chole Bhature,North Indian,244.47,70,1,Cash,1.5,48,70,220.26,1,0,1,1.1,0
+CUST2375,28,Female,Delhi,Night,Tuesday,Shawarma,Non-Veg,742.32,55,1,UPI,4.1,20,28,703.58,0,0,1,1.7,1
+CUST2376,52,Male,Bangalore,Evening,Monday,Dal Makhani,North Indian,725.26,53,1,Wallet,2.6,23,85,753.68,0,0,1,4.5,0
+CUST2377,35,Male,Chennai,Night,Sunday,Burger,Fast Food,520.24,16,1,Cash,2.6,19,73,501.38,1,0,0,1.2,1
+CUST2378,21,Female,Coimbatore,Morning,Sunday,Fried Rice,Chinese,227.49,51,1,UPI,3.9,28,25,229.58,1,1,1,1.2,0
+CUST2379,30,Male,Madurai,Morning,Tuesday,Pasta,Italian,304.04,26,1,Credit Card,2.5,9,21,308.52,0,0,0,3.8,0
+CUST2380,60,Male,Coimbatore,Night,Tuesday,Sandwich,Fast Food,250.51,68,1,UPI,2.9,21,52,296.69,0,0,1,4.5,1
+CUST2381,40,Male,Hyderabad,Night,Friday,Uttapam,South Indian,323.05,40,0,UPI,2.8,1,74,327.9,0,0,0,3.6,0
+CUST2382,44,Male,Chennai,Afternoon,Sunday,Pizza,Fast Food,791.24,51,1,Cash,2.2,1,83,755.8,1,1,1,3.9,0
+CUST2383,30,Female,Pune,Morning,Monday,Noodles,Chinese,496.64,81,0,Cash,4.6,12,60,428.91,0,1,1,2.7,0
+CUST2384,20,Female,Pune,Morning,Wednesday,Poha,Snacks,493.2,27,1,Cash,1.1,28,9,431.37,0,0,0,4.3,1
+CUST2385,29,Male,Madurai,Afternoon,Tuesday,Thali,Veg,481.48,49,1,UPI,4.1,11,37,492.25,0,0,0,1.9,1
+CUST2386,54,Female,Mumbai,Afternoon,Friday,Pizza,Fast Food,508.81,60,1,Wallet,2.5,29,73,632.6,0,1,1,2.5,0
+CUST2387,47,Male,Delhi,Afternoon,Friday,Wrap,Fast Food,436.99,23,1,UPI,3.4,13,67,403.71,0,0,0,3.0,1
+CUST2388,29,Male,Mumbai,Afternoon,Saturday,Shawarma,Non-Veg,293.73,17,1,UPI,3.3,26,36,264.12,1,1,0,2.9,1
+CUST2389,59,Female,Delhi,Night,Wednesday,Butter Chicken,Non-Veg,300.1,81,0,Credit Card,2.8,48,13,305.52,0,0,1,3.9,1
+CUST2390,44,Female,Kochi,Evening,Sunday,Upma,South Indian,220.9,44,1,UPI,2.5,27,60,191.96,1,0,0,4.5,1
+CUST2391,20,Male,Mumbai,Evening,Saturday,Sandwich,Fast Food,466.65,88,1,UPI,4.1,10,58,432.76,1,0,1,2.3,0
+CUST2392,33,Female,Mysore,Night,Monday,Samosa,Snacks,142.99,44,1,Cash,2.1,27,55,123.29,0,0,0,3.4,1
+CUST2393,60,Male,Coimbatore,Afternoon,Thursday,Samosa,Snacks,479.8,30,1,Credit Card,1.7,2,52,429.7,0,0,0,2.7,0
+CUST2394,23,Male,Kochi,Morning,Saturday,Thali,Veg,440.99,70,0,Wallet,4.0,50,66,416.49,1,0,1,2.5,0
+CUST2395,28,Female,Madurai,Afternoon,Tuesday,Pav Bhaji,Street Food,573.47,56,1,Debit Card,3.3,26,4,619.32,0,0,1,4.3,0
+CUST2396,45,Male,Coimbatore,Morning,Saturday,Fried Rice,Chinese,564.73,67,0,Credit Card,4.4,35,52,577.96,1,1,1,2.6,1
+CUST2397,55,Male,Coimbatore,Afternoon,Tuesday,Shawarma,Non-Veg,572.03,87,1,Credit Card,3.0,50,66,687.51,0,1,1,2.7,1
+CUST2398,23,Female,Hyderabad,Evening,Sunday,Misal Pav,Street Food,534.81,54,1,Credit Card,2.6,48,1,473.73,1,0,1,1.6,1
+CUST2399,33,Male,Madurai,Night,Saturday,Wrap,Fast Food,709.49,17,0,Debit Card,4.1,44,31,770.35,1,1,0,2.8,0
+CUST2400,52,Female,Madurai,Evening,Monday,Burger,Fast Food,428.47,82,0,Debit Card,1.9,13,1,357.51,0,0,1,3.6,1
+CUST2401,22,Female,Coimbatore,Evening,Tuesday,Uttapam,South Indian,176.12,15,0,Cash,4.8,47,69,178.15,0,0,0,3.7,0
+CUST2402,21,Male,Mumbai,Morning,Friday,Upma,South Indian,802.07,89,1,Credit Card,4.6,25,84,695.64,0,0,1,2.3,1
+CUST2403,21,Male,Kochi,Morning,Monday,Misal Pav,Street Food,302.2,21,0,Wallet,3.5,27,81,308.84,0,0,0,3.1,0
+CUST2404,51,Male,Chennai,Morning,Tuesday,Vada Pav,Street Food,514.55,52,1,Wallet,2.3,39,54,485.19,0,0,1,3.6,1
+CUST2405,39,Male,Bangalore,Morning,Friday,Sandwich,Fast Food,388.54,24,1,UPI,2.7,42,83,426.85,0,0,0,3.9,0
+CUST2406,43,Female,Delhi,Afternoon,Tuesday,Dosa,South Indian,496.19,17,0,UPI,2.8,9,2,490.23,0,0,0,5.0,1
+CUST2407,56,Female,Pune,Morning,Wednesday,Fried Rice,Chinese,206.13,81,1,Cash,4.6,41,84,228.72,0,0,1,1.7,0
+CUST2408,28,Female,Pune,Morning,Saturday,Paratha,North Indian,535.39,34,1,Cash,2.5,14,53,517.67,1,0,0,1.7,0
+CUST2409,21,Male,Madurai,Evening,Thursday,Vada Pav,Street Food,542.98,31,1,Debit Card,2.0,40,49,554.32,0,1,0,1.5,0
+CUST2410,45,Female,Pune,Afternoon,Wednesday,Butter Chicken,Non-Veg,664.31,62,1,Debit Card,3.7,33,11,589.94,0,0,1,4.5,0
+CUST2411,40,Female,Pune,Afternoon,Friday,Sandwich,Fast Food,421.09,66,1,Credit Card,4.8,32,32,462.44,0,0,1,2.7,1
+CUST2412,51,Female,Kochi,Afternoon,Sunday,Poha,Snacks,143.87,54,1,Cash,4.9,19,75,151.58,1,0,1,1.5,1
+CUST2413,29,Male,Pune,Night,Friday,Burger,Fast Food,429.5,68,0,Cash,4.8,27,73,533.92,0,0,1,1.7,0
+CUST2414,56,Male,Delhi,Night,Friday,Poha,Snacks,714.99,46,0,Wallet,3.9,38,78,653.79,0,1,0,3.2,0
+CUST2415,45,Male,Kochi,Afternoon,Friday,Vada Pav,Street Food,275.69,21,1,Debit Card,4.6,20,16,272.94,0,0,0,1.4,1
+CUST2416,56,Male,Mysore,Night,Tuesday,Dhokla,Snacks,309.85,23,0,UPI,3.6,10,17,381.72,0,1,0,4.7,1
+CUST2417,37,Male,Madurai,Night,Saturday,Dhokla,Snacks,627.43,42,0,UPI,1.8,3,37,611.76,1,1,0,2.3,0
+CUST2418,57,Female,Mysore,Morning,Tuesday,Shawarma,Non-Veg,651.22,35,1,Credit Card,2.2,42,42,682.98,0,0,0,2.3,0
+CUST2419,39,Male,Bangalore,Evening,Friday,Butter Chicken,Non-Veg,901.28,69,1,UPI,3.5,2,73,752.74,0,0,1,3.2,0
+CUST2420,20,Female,Bangalore,Morning,Sunday,Thali,Veg,154.09,75,1,Credit Card,3.5,26,69,192.2,1,0,1,2.8,0
+CUST2421,48,Male,Chennai,Evening,Thursday,Sandwich,Fast Food,782.81,52,1,UPI,2.2,49,84,740.75,0,0,1,3.0,1
+CUST2422,60,Male,Bangalore,Afternoon,Tuesday,Chole Bhature,North Indian,607.79,27,0,Cash,3.0,31,85,533.07,0,1,0,3.6,1
+CUST2423,54,Male,Mumbai,Night,Tuesday,Butter Chicken,Non-Veg,664.71,89,1,UPI,3.4,3,19,586.51,0,0,1,1.8,0
+CUST2424,36,Female,Hyderabad,Night,Saturday,Noodles,Chinese,313.73,49,1,UPI,2.8,18,58,300.63,1,0,0,4.5,0
+CUST2425,48,Female,Mumbai,Evening,Monday,Paneer Tikka,Veg,672.08,75,1,Wallet,4.4,21,10,644.17,0,0,1,1.4,0
+CUST2426,35,Female,Bangalore,Evening,Friday,Wrap,Fast Food,635.65,24,1,Debit Card,3.0,25,25,780.12,0,0,0,2.4,0
+CUST2427,35,Female,Chennai,Morning,Sunday,Chole Bhature,North Indian,292.46,65,0,Cash,4.3,43,47,274.21,1,0,1,1.2,1
+CUST2428,37,Male,Hyderabad,Morning,Saturday,Biryani,Rice,945.41,46,1,Wallet,1.6,35,36,789.3,1,0,0,4.2,1
+CUST2429,28,Male,Hyderabad,Morning,Thursday,Thali,Veg,406.44,85,0,Debit Card,3.5,16,66,360.22,0,0,1,3.6,0
+CUST2430,56,Female,Coimbatore,Night,Thursday,Idli,South Indian,290.28,41,1,Credit Card,2.4,6,49,297.74,0,0,0,1.5,1
+CUST2431,19,Male,Hyderabad,Morning,Thursday,Poha,Snacks,442.16,86,1,UPI,3.4,49,56,441.17,0,0,1,4.9,0
+CUST2432,58,Female,Madurai,Evening,Friday,Uttapam,South Indian,176.19,33,1,Cash,1.4,15,11,164.31,0,0,0,3.1,1
+CUST2433,43,Male,Mysore,Afternoon,Wednesday,Butter Chicken,Non-Veg,190.41,66,0,Cash,4.2,12,85,183.51,0,0,1,1.6,1
+CUST2434,48,Female,Madurai,Afternoon,Saturday,Shawarma,Non-Veg,335.23,22,1,Credit Card,4.7,24,36,307.39,1,0,0,1.3,0
+CUST2435,57,Female,Pune,Night,Saturday,Samosa,Snacks,487.74,77,1,Cash,1.5,47,32,503.61,1,0,1,1.7,1
+CUST2436,18,Male,Madurai,Night,Monday,Samosa,Snacks,153.67,17,0,Cash,4.3,48,50,151.57,0,0,0,1.0,0
+CUST2437,21,Female,Mysore,Morning,Monday,Samosa,Snacks,337.92,16,0,Credit Card,3.9,16,6,377.36,0,0,0,3.6,1
+CUST2438,18,Male,Coimbatore,Afternoon,Friday,Poha,Snacks,615.21,22,1,Credit Card,3.6,38,6,514.66,0,0,0,2.5,1
+CUST2439,47,Female,Pune,Morning,Tuesday,Chole Bhature,North Indian,555.96,29,1,Credit Card,4.9,37,60,587.28,0,0,0,1.2,0
+CUST2440,47,Female,Delhi,Morning,Tuesday,Butter Chicken,Non-Veg,508.55,49,1,Wallet,4.8,32,38,563.11,0,1,0,2.3,0
+CUST2441,39,Male,Madurai,Evening,Saturday,Noodles,Chinese,150.86,86,0,Wallet,3.4,33,12,187.05,1,0,1,3.5,0
+CUST2442,43,Male,Pune,Night,Sunday,Noodles,Chinese,622.09,30,1,Cash,1.2,11,77,655.94,1,0,0,2.5,1
+CUST2443,26,Female,Delhi,Night,Sunday,Dosa,South Indian,97.58,72,1,Credit Card,4.0,35,55,121.34,1,0,1,1.1,1
+CUST2444,22,Female,Chennai,Morning,Friday,Dal Makhani,North Indian,100.64,26,1,UPI,2.3,13,88,103.06,0,0,0,2.4,0
+CUST2445,37,Male,Coimbatore,Evening,Tuesday,Dal Makhani,North Indian,473.99,87,0,Cash,4.9,14,32,513.51,0,0,1,1.9,0
+CUST2446,38,Female,Mumbai,Evening,Thursday,Uttapam,South Indian,626.9,82,1,Wallet,2.6,8,74,753.5,0,0,1,4.4,0
+CUST2447,25,Male,Hyderabad,Evening,Wednesday,Pav Bhaji,Street Food,598.22,86,1,Wallet,4.8,13,42,599.44,0,0,1,3.7,1
+CUST2448,48,Male,Bangalore,Evening,Saturday,Pasta,Italian,217.49,27,1,Credit Card,1.1,35,34,271.05,1,0,0,2.7,1
+CUST2449,48,Male,Hyderabad,Afternoon,Saturday,Idli,South Indian,296.51,66,0,UPI,1.7,44,18,247.23,1,0,1,2.3,0
+CUST2450,55,Male,Delhi,Afternoon,Thursday,Vada Pav,Street Food,475.72,35,0,Wallet,4.5,17,22,407.51,0,0,0,1.2,1
+CUST2451,18,Male,Bangalore,Evening,Friday,Biryani,Rice,256.49,37,1,Debit Card,1.6,28,79,232.23,0,0,0,3.0,1
+CUST2452,18,Female,Madurai,Morning,Tuesday,Sandwich,Fast Food,655.09,49,1,Credit Card,4.6,22,42,703.41,0,1,0,4.7,1
+CUST2453,22,Male,Delhi,Afternoon,Saturday,Thali,Veg,149.9,65,1,Credit Card,1.9,36,29,187.02,1,0,1,1.7,0
+CUST2454,47,Male,Bangalore,Night,Thursday,Idli,South Indian,425.17,19,1,Cash,4.7,14,10,389.92,0,0,0,1.1,0
+CUST2455,33,Female,Coimbatore,Morning,Friday,Pizza,Fast Food,459.97,79,1,Credit Card,3.5,3,43,530.05,0,0,1,3.9,1
+CUST2456,26,Female,Kochi,Night,Wednesday,Uttapam,South Indian,657.22,75,1,Debit Card,3.0,18,3,572.78,0,0,1,2.8,1
+CUST2457,28,Male,Madurai,Night,Sunday,Biryani,Rice,521.09,80,1,Debit Card,3.5,3,32,594.61,1,1,1,4.5,0
+CUST2458,46,Female,Delhi,Night,Monday,Dhokla,Snacks,455.16,28,1,Credit Card,4.9,21,77,439.99,0,0,0,4.0,0
+CUST2459,56,Female,Pune,Afternoon,Sunday,Poha,Snacks,714.17,55,0,Debit Card,3.4,3,76,618.06,1,0,1,1.6,0
+CUST2460,32,Female,Delhi,Morning,Tuesday,Noodles,Chinese,165.25,85,1,Wallet,4.2,25,13,191.53,0,0,1,3.6,0
+CUST2461,39,Male,Mumbai,Afternoon,Wednesday,Poha,Snacks,85.3,72,1,Credit Card,1.5,17,3,102.86,0,0,1,4.3,0
+CUST2462,58,Male,Pune,Afternoon,Wednesday,Shawarma,Non-Veg,659.81,77,0,Wallet,4.1,22,51,600.59,0,0,1,4.6,1
+CUST2463,48,Male,Kochi,Morning,Saturday,Sandwich,Fast Food,549.81,23,0,UPI,2.5,22,85,482.66,1,0,0,4.9,1
+CUST2464,37,Female,Pune,Night,Saturday,Thali,Veg,617.82,49,0,Debit Card,3.1,48,74,519.62,1,0,0,3.5,0
+CUST2465,18,Female,Delhi,Night,Saturday,Pizza,Fast Food,319.15,84,0,Credit Card,2.7,10,26,376.48,1,0,1,2.6,1
+CUST2466,46,Female,Delhi,Evening,Wednesday,Chole Bhature,North Indian,526.21,66,0,Debit Card,4.6,18,43,449.48,0,1,1,1.4,0
+CUST2467,18,Male,Pune,Morning,Thursday,Shawarma,Non-Veg,415.96,68,1,Credit Card,2.2,25,68,412.49,0,0,1,2.4,0
+CUST2468,29,Female,Mumbai,Afternoon,Wednesday,Fried Rice,Chinese,148.83,75,1,UPI,1.6,20,34,148.1,0,0,1,1.8,0
+CUST2469,32,Female,Mysore,Evening,Monday,Pav Bhaji,Street Food,599.55,46,1,UPI,4.5,31,6,611.13,0,0,0,4.2,1
+CUST2470,29,Male,Hyderabad,Evening,Saturday,Sandwich,Fast Food,621.86,83,0,Wallet,4.1,45,43,611.93,1,0,1,4.0,1
+CUST2471,58,Male,Madurai,Evening,Friday,Biryani,Rice,593.63,88,1,Credit Card,4.4,39,61,517.46,0,0,1,5.0,1
+CUST2472,35,Male,Chennai,Night,Wednesday,Pizza,Fast Food,729.41,60,1,Cash,4.0,20,41,740.06,0,0,1,2.2,0
+CUST2473,58,Male,Coimbatore,Night,Wednesday,Thali,Veg,662.89,89,1,Wallet,1.2,37,33,573.78,0,0,1,1.0,0
+CUST2474,20,Male,Pune,Morning,Tuesday,Fried Rice,Chinese,767.59,32,0,Debit Card,3.4,6,46,737.94,0,0,0,2.9,0
+CUST2475,46,Female,Bangalore,Morning,Tuesday,Butter Chicken,Non-Veg,465.3,61,1,UPI,3.6,31,37,472.81,0,0,1,3.1,0
+CUST2476,30,Male,Pune,Evening,Friday,Paratha,North Indian,535.03,55,1,Wallet,4.5,33,67,628.23,0,0,1,1.4,0
+CUST2477,45,Male,Hyderabad,Evening,Sunday,Upma,South Indian,359.28,50,0,Cash,4.4,48,83,352.42,1,0,0,4.7,1
+CUST2478,43,Male,Kochi,Morning,Saturday,Pizza,Fast Food,591.9,26,0,Wallet,4.7,38,28,560.04,1,0,0,2.9,1
+CUST2479,41,Female,Pune,Night,Tuesday,Misal Pav,Street Food,397.63,17,1,Credit Card,1.9,37,40,390.02,0,1,0,3.9,1
+CUST2480,55,Male,Kochi,Evening,Thursday,Dosa,South Indian,278.22,88,0,Cash,2.3,10,22,259.6,0,0,1,4.5,0
+CUST2481,35,Female,Kochi,Morning,Saturday,Butter Chicken,Non-Veg,294.7,71,1,Debit Card,2.3,29,75,326.07,1,1,1,5.0,0
+CUST2482,46,Male,Mysore,Evening,Friday,Wrap,Fast Food,151.29,56,1,UPI,3.2,30,66,146.42,0,0,1,2.5,0
+CUST2483,31,Female,Delhi,Night,Thursday,Burger,Fast Food,361.95,17,1,UPI,3.7,36,66,410.31,0,1,0,1.3,1
+CUST2484,58,Male,Delhi,Night,Monday,Paratha,North Indian,628.4,84,0,Wallet,3.6,41,43,616.76,0,0,1,4.4,0
+CUST2485,19,Female,Chennai,Afternoon,Sunday,Sandwich,Fast Food,410.33,19,1,UPI,2.8,1,52,371.62,1,0,0,1.9,0
+CUST2486,56,Male,Madurai,Morning,Tuesday,Wrap,Fast Food,737.04,70,1,Wallet,4.6,15,36,733.7,0,0,1,2.0,1
+CUST2487,57,Female,Delhi,Night,Wednesday,Shawarma,Non-Veg,699.0,60,1,UPI,4.2,34,29,797.58,0,0,1,1.9,1
+CUST2488,39,Female,Bangalore,Morning,Tuesday,Paratha,North Indian,638.7,71,1,UPI,2.4,41,6,576.94,0,0,1,3.1,0
+CUST2489,35,Female,Hyderabad,Evening,Wednesday,Sandwich,Fast Food,358.65,41,0,UPI,2.2,3,40,357.35,0,0,0,4.6,0
+CUST2490,59,Female,Chennai,Morning,Tuesday,Misal Pav,Street Food,455.06,29,0,Cash,4.3,4,26,380.42,0,1,0,4.0,1
+CUST2491,21,Male,Kochi,Night,Friday,Vada Pav,Street Food,876.59,49,0,Wallet,2.2,15,82,781.47,0,0,0,4.9,0
+CUST2492,45,Female,Pune,Night,Sunday,Biryani,Rice,129.95,32,1,Cash,1.9,20,3,146.48,1,1,0,3.0,1
+CUST2493,41,Female,Chennai,Night,Friday,Dal Makhani,North Indian,563.36,33,1,Credit Card,1.4,46,21,520.99,0,1,0,4.8,0
+CUST2494,23,Female,Hyderabad,Evening,Monday,Uttapam,South Indian,793.5,35,1,Credit Card,1.9,36,48,745.24,0,0,0,1.4,0
+CUST2495,34,Male,Mumbai,Night,Friday,Paneer Tikka,Veg,532.68,74,1,Debit Card,2.2,38,56,657.97,0,0,1,4.4,0
+CUST2496,58,Female,Delhi,Morning,Saturday,Burger,Fast Food,648.84,77,0,Wallet,1.5,35,37,555.21,1,0,1,2.8,0
+CUST2497,24,Female,Bangalore,Evening,Monday,Burger,Fast Food,170.34,51,1,UPI,1.9,37,71,150.26,0,0,1,4.4,0
+CUST2498,34,Male,Delhi,Evening,Monday,Uttapam,South Indian,610.93,31,1,Credit Card,3.1,45,63,667.6,0,0,0,3.7,0
+CUST2499,45,Female,Hyderabad,Afternoon,Monday,Misal Pav,Street Food,531.91,64,1,Credit Card,1.5,48,4,502.6,0,1,1,2.7,1
